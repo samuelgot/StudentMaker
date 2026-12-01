@@ -1,0 +1,1939 @@
+fileFormatVersion: 2
+guid: 35439a4be14bde641823f0d5f8277119
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3790873560637513686
+    second: study_0
+  - first:
+      213: -6327613941373397149
+    second: study_1
+  - first:
+      213: 6662242469398226202
+    second: study_2
+  - first:
+      213: 3806594507662955551
+    second: study_3
+  - first:
+      213: -1860986913309847372
+    second: study_4
+  - first:
+      213: -3940474281950420328
+    second: study_5
+  - first:
+      213: 5897788382933793376
+    second: study_6
+  - first:
+      213: -8439644778685195744
+    second: study_7
+  - first:
+      213: 2732664208060679538
+    second: study_8
+  - first:
+      213: 4426943583102413849
+    second: study_9
+  - first:
+      213: -2395414145689671530
+    second: study_10
+  - first:
+      213: 1500566587993700513
+    second: study_11
+  - first:
+      213: -5596711974126792321
+    second: study_12
+  - first:
+      213: -7816663534003194924
+    second: study_13
+  - first:
+      213: 4532581509523097199
+    second: study_14
+  - first:
+      213: 4869122234983951423
+    second: study_15
+  - first:
+      213: -1409634802083243627
+    second: study_16
+  - first:
+      213: 5617358690331346746
+    second: study_17
+  - first:
+      213: -217802174165414266
+    second: study_18
+  - first:
+      213: 8877734398920783996
+    second: study_19
+  - first:
+      213: 2345056414216170594
+    second: study_20
+  - first:
+      213: 1555024469701263017
+    second: study_21
+  - first:
+      213: 2129878941462723140
+    second: study_22
+  - first:
+      213: -3728054287324013526
+    second: study_23
+  - first:
+      213: -2285567792330897937
+    second: study_24
+  - first:
+      213: -6331797620296116701
+    second: study_25
+  - first:
+      213: -2501456706568242770
+    second: study_26
+  - first:
+      213: 3550994695660376985
+    second: study_27
+  - first:
+      213: -4690036635415158116
+    second: study_28
+  - first:
+      213: 1307570472081169091
+    second: study_29
+  - first:
+      213: 796989821899613904
+    second: study_30
+  - first:
+      213: 1405916069402901500
+    second: study_31
+  - first:
+      213: -7736553861496588536
+    second: study_32
+  - first:
+      213: 8502703289901460699
+    second: study_33
+  - first:
+      213: -7968995689268726798
+    second: study_34
+  - first:
+      213: -903977095796168984
+    second: study_35
+  - first:
+      213: 767793300298664207
+    second: study_36
+  - first:
+      213: 4263104074824214334
+    second: study_37
+  - first:
+      213: 1059421895287603620
+    second: study_38
+  - first:
+      213: -7539092119745478752
+    second: study_39
+  - first:
+      213: 571108859934586490
+    second: study_40
+  - first:
+      213: -3198307374327000691
+    second: study_41
+  - first:
+      213: 893895178100364619
+    second: study_42
+  - first:
+      213: 8467604997461200905
+    second: study_43
+  - first:
+      213: -6304798974537331464
+    second: study_44
+  - first:
+      213: -5252797918599288621
+    second: study_45
+  - first:
+      213: -5953251119859039498
+    second: study_46
+  - first:
+      213: -6437847637186001280
+    second: study_47
+  - first:
+      213: -4982357035152363060
+    second: study_48
+  - first:
+      213: -5903207524321972281
+    second: study_49
+  - first:
+      213: -7471652869966348828
+    second: study_50
+  - first:
+      213: -1148494618971597257
+    second: study_51
+  - first:
+      213: -5223871238373034313
+    second: study_52
+  - first:
+      213: -8075293942433728228
+    second: study_53
+  - first:
+      213: 2244001563989026488
+    second: study_54
+  - first:
+      213: -6469299585129964400
+    second: study_55
+  - first:
+      213: 4680704661176490016
+    second: study_56
+  - first:
+      213: 4605925648860307691
+    second: study_57
+  - first:
+      213: 8351648576193819668
+    second: study_58
+  - first:
+      213: -659204881457815170
+    second: study_59
+  - first:
+      213: 1580208432762872125
+    second: study_60
+  - first:
+      213: 8989509675792900899
+    second: study_61
+  - first:
+      213: 739325506248212064
+    second: study_62
+  - first:
+      213: 6935037450806965768
+    second: study_63
+  - first:
+      213: -6013160277715803434
+    second: study_64
+  - first:
+      213: 5136727393327912325
+    second: study_65
+  - first:
+      213: -5710615335294430610
+    second: study_66
+  - first:
+      213: -1328748154728309850
+    second: study_67
+  - first:
+      213: -4144341465731014133
+    second: study_68
+  - first:
+      213: 794177663540592339
+    second: study_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: study_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 538
+        height: 673
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df18322b63eb9430800000000000000
+      internalID: 3790873560637513686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1150
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36711ac35accf28a0800000000000000
+      internalID: -6327613941373397149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_2
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 419
+        width: 707
+        height: 815
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15a0045a3a057c50800000000000000
+      internalID: 6662242469398226202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_3
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 1142
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f141439598db3d430800000000000000
+      internalID: 3806594507662955551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_4
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1138
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0148423427c26e0800000000000000
+      internalID: -1860986913309847372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_5
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 1102
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89268c1a48f9059c0800000000000000
+      internalID: -3940474281950420328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_6
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1062
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ab135594729d150800000000000000
+      internalID: 5897788382933793376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_7
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1052
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a1df7f9cb50ea80800000000000000
+      internalID: -8439644778685195744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_8
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1052
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27581e37e9f5ce520800000000000000
+      internalID: 2732664208060679538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_9
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1020
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ca38fdbb9af6d30800000000000000
+      internalID: 4426943583102413849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_10
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1016
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698a834a687c1ced0800000000000000
+      internalID: -2395414145689671530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_11
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1014
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a83f278c5513d410800000000000000
+      internalID: 1500566587993700513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_12
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1002
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f715ff7bc1c7452b0800000000000000
+      internalID: -5596711974126792321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_13
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 950
+        width: 44
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d37df62ee1a58390800000000000000
+      internalID: -7816663534003194924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_14
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 965
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66c0a64ed6f6ee30800000000000000
+      internalID: 4532581509523097199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_15
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 996
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3cac2000e8929340800000000000000
+      internalID: 4869122234983951423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_16
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 986
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599dcc6bd98ff6ce0800000000000000
+      internalID: -1409634802083243627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_17
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 980
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37472187fdd4fd40800000000000000
+      internalID: 5617358690331346746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_18
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 951
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e009993163afcf0800000000000000
+      internalID: -217802174165414266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_19
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 947
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7870f9466c043b70800000000000000
+      internalID: 8877734398920783996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_20
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 949
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c2b9352605b8020800000000000000
+      internalID: 2345056414216170594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_21
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 891
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae759d248e849510800000000000000
+      internalID: 1555024469701263017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_22
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 890
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a7878dc99de8d10800000000000000
+      internalID: 2129878941462723140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_23
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 891
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c1ea4b06a434cc0800000000000000
+      internalID: -3728054287324013526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_24
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 869
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe50b0cc3380840e0800000000000000
+      internalID: -2285567792330897937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_25
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 762
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32616949c9fe028a0800000000000000
+      internalID: -6331797620296116701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_26
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 754
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea93bffe06a094dd0800000000000000
+      internalID: -2501456706568242770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_27
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 746
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993122a9cdaa74130800000000000000
+      internalID: 3550994695660376985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_28
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 713
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92e28a6784a9eeb0800000000000000
+      internalID: -4690036635415158116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_29
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 730
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca1033aa6c652210800000000000000
+      internalID: 1307570472081169091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_30
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 610
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6ade7350a7f0b00800000000000000
+      internalID: 796989821899613904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_31
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 628
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbf5cc5731d28310800000000000000
+      internalID: 1405916069402901500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_32
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 628
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807b1d3c04d32a490800000000000000
+      internalID: -7736553861496588536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 592
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc2f19c79baff570800000000000000
+      internalID: 8502703289901460699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_34
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 613
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3b48464a0786190800000000000000
+      internalID: -7968995689268726798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_35
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 600
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6eaffee9d6473f0800000000000000
+      internalID: -903977095796168984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 570
+        height: 603
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f090a3d40ffb7aa00800000000000000
+      internalID: 767793300298664207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_37
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 596
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37ea64b196992b30800000000000000
+      internalID: 4263104074824214334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_38
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 23
+        width: 614
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a183e7c992d3be00800000000000000
+      internalID: 1059421895287603620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_39
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 562
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afbf9139a3cf5790800000000000000
+      internalID: -7539092119745478752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_40
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 568
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76ba747b7cfce700800000000000000
+      internalID: 571108859934586490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_41
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 497
+        width: 33
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d811abe63645d93d0800000000000000
+      internalID: -3198307374327000691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_42
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 489
+        width: 46
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b455b1dade0c76c00800000000000000
+      internalID: 893895178100364619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_43
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 531
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9005ff3c1e9f28570800000000000000
+      internalID: 8467604997461200905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_44
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 508
+        width: 43
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc8476acbad088a0800000000000000
+      internalID: -6304798974537331464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_45
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 544
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d86af0af105a17b0800000000000000
+      internalID: -5252797918599288621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_46
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 527
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f20b1ee5adc16da0800000000000000
+      internalID: -5953251119859039498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_47
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 529
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086c073eeab28a6a0800000000000000
+      internalID: -6437847637186001280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 481
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc133979cac1bdab0800000000000000
+      internalID: -4982357035152363060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_49
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 497
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf206d7808931ea0800000000000000
+      internalID: -5903207524321972281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_50
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 465
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edb0a02d4b5f4890800000000000000
+      internalID: -7471652869966348828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_51
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 447
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73610c1aa3abf00f0800000000000000
+      internalID: -1148494618971597257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_52
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 465
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6356439c41187b0800000000000000
+      internalID: -5223871238373034313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_53
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 453
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19bf50b1faceef80800000000000000
+      internalID: -8075293942433728228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_54
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 440
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6acf0888b442f10800000000000000
+      internalID: 2244001563989026488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_55
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 435
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c1fba9d4e6836a0800000000000000
+      internalID: -6469299585129964400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_56
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 393
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02890f3071435f040800000000000000
+      internalID: 4680704661176490016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_57
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 355
+        width: 82
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0ed2279f88bef30800000000000000
+      internalID: 4605925648860307691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_58
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 415
+        width: 42
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414fde0912407e370800000000000000
+      internalID: 8351648576193819668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_59
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 349
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71e08627a80ad6f0800000000000000
+      internalID: -659204881457815170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_60
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 377
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3168e182370ee510800000000000000
+      internalID: 1580208432762872125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_61
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 369
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323a292fb6721cc70800000000000000
+      internalID: 8989509675792900899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_62
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 356
+        width: 15
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e7f4d71ac924a00800000000000000
+      internalID: 739325506248212064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_63
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 296
+        width: 80
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806316f61d33e3060800000000000000
+      internalID: 6935037450806965768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_64
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 363
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2a2452696fc8ca0800000000000000
+      internalID: -6013160277715803434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_65
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 353
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58514534952594740800000000000000
+      internalID: 5136727393327912325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_66
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 314
+        width: 56
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6290e2db91dfb0b0800000000000000
+      internalID: -5710615335294430610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_67
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 340
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab9671e7965f8de0800000000000000
+      internalID: -1328748154728309850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_68
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 337
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b026e2305675c76c0800000000000000
+      internalID: -4144341465731014133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: study_69
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 70
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3def2e3906c750b00800000000000000
+      internalID: 794177663540592339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      study_0: 3790873560637513686
+      study_1: -6327613941373397149
+      study_10: -2395414145689671530
+      study_11: 1500566587993700513
+      study_12: -5596711974126792321
+      study_13: -7816663534003194924
+      study_14: 4532581509523097199
+      study_15: 4869122234983951423
+      study_16: -1409634802083243627
+      study_17: 5617358690331346746
+      study_18: -217802174165414266
+      study_19: 8877734398920783996
+      study_2: 6662242469398226202
+      study_20: 2345056414216170594
+      study_21: 1555024469701263017
+      study_22: 2129878941462723140
+      study_23: -3728054287324013526
+      study_24: -2285567792330897937
+      study_25: -6331797620296116701
+      study_26: -2501456706568242770
+      study_27: 3550994695660376985
+      study_28: -4690036635415158116
+      study_29: 1307570472081169091
+      study_3: 3806594507662955551
+      study_30: 796989821899613904
+      study_31: 1405916069402901500
+      study_32: -7736553861496588536
+      study_33: 8502703289901460699
+      study_34: -7968995689268726798
+      study_35: -903977095796168984
+      study_36: 767793300298664207
+      study_37: 4263104074824214334
+      study_38: 1059421895287603620
+      study_39: -7539092119745478752
+      study_4: -1860986913309847372
+      study_40: 571108859934586490
+      study_41: -3198307374327000691
+      study_42: 893895178100364619
+      study_43: 8467604997461200905
+      study_44: -6304798974537331464
+      study_45: -5252797918599288621
+      study_46: -5953251119859039498
+      study_47: -6437847637186001280
+      study_48: -4982357035152363060
+      study_49: -5903207524321972281
+      study_5: -3940474281950420328
+      study_50: -7471652869966348828
+      study_51: -1148494618971597257
+      study_52: -5223871238373034313
+      study_53: -8075293942433728228
+      study_54: 2244001563989026488
+      study_55: -6469299585129964400
+      study_56: 4680704661176490016
+      study_57: 4605925648860307691
+      study_58: 8351648576193819668
+      study_59: -659204881457815170
+      study_6: 5897788382933793376
+      study_60: 1580208432762872125
+      study_61: 8989509675792900899
+      study_62: 739325506248212064
+      study_63: 6935037450806965768
+      study_64: -6013160277715803434
+      study_65: 5136727393327912325
+      study_66: -5710615335294430610
+      study_67: -1328748154728309850
+      study_68: -4144341465731014133
+      study_69: 794177663540592339
+      study_7: -8439644778685195744
+      study_8: 2732664208060679538
+      study_9: 4426943583102413849
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

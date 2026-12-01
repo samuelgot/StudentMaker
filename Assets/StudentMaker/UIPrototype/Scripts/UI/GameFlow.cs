@@ -35,6 +35,8 @@ namespace StudentMaker.UI
         public TMP_Text contextTitle, contextTerm;
         public RectTransform contextBody;
         public ScrollRect contextScroll;
+        public RectTransform activityRect;
+        public ActivityDot activityDot;
 
         [Header("Overlay")]
         public ModalHost modal;
@@ -53,7 +55,7 @@ namespace StudentMaker.UI
         public static readonly string[] NavLabels = { "메인", "일정표", "내 정보", "퀘스트", "기록", "결과", "데이터 관리" };
 
         bool busy;
-        float lastCanvasWidth = -1;
+        Vector2 lastCanvasSize = new Vector2(-1, -1);
         public event Action<ScreenId> Shown;
 
         void Awake()
@@ -78,7 +80,32 @@ namespace StudentMaker.UI
             WireShell();
             foreach (var v in views) v.gameObject.SetActive(false);
             modal.Hide();
-            Screen.fullScreen = store.Settings.fullscreen;
+            ApplyDisplay(store.Settings);
+        }
+
+        /// <summary>설정 화면의 화면 옵션. 창 모드는 16:9 크기만 쓴다.</summary>
+        public static readonly (string key, string label, bool full, int w, int h)[] DisplayOptions =
+        {
+            ("full", "전체 화면 (모니터 해상도)", true, 0, 0),
+            ("w1280", "창 1280 × 720", false, 1280, 720),
+            ("w1600", "창 1600 × 900", false, 1600, 900),
+            ("w1920", "창 1920 × 1080 (기본)", false, 1920, 1080),
+            ("w2560", "창 2560 × 1440", false, 2560, 1440),
+        };
+
+        public static void ApplyDisplay(AppSettings s)
+        {
+            if (s.fullscreen)
+            {
+                var r = Screen.currentResolution;
+                Screen.SetResolution(r.width, r.height, FullScreenMode.FullScreenWindow);
+            }
+            else
+            {
+                int w = s.windowWidth > 0 ? s.windowWidth : 1920;
+                int h = s.windowHeight > 0 ? s.windowHeight : 1080;
+                Screen.SetResolution(w, h, FullScreenMode.Windowed);
+            }
         }
 
         void OnDestroy() { if (Instance == this) Instance = null; }
@@ -257,21 +284,45 @@ namespace StudentMaker.UI
             else if (run != null)
                 contextTerm.text = $"{Rules.TermLabel(run.term)} · {run.week}주차 / {Rules.WeeksPerTerm(run.mode)}주\n{Rules.ModeName(run.mode)} · {run.term}/{Rules.TermCount(run.mode)}학기";
             else contextTerm.text = "진행 중인 회차 없음";
+            if (activityDot) activityDot.Show(ActivityKeyFor(run));
             ApplyResponsive(true);
         }
+
+        /// <summary>확정된 활동이 있는 결과 화면에서만 해당 애니메이션, 그 밖(선택 중·다음 주 이동 후)은 대기.</summary>
+        static string ActivityKeyFor(RunState run)
+        {
+            if (run == null || run.phase != RunPhase.Outcome || !run.hasPending) return ActivityKey.Idle;
+            return ActivityKey.From(run.pending.activity);
+        }
+
+        const float ShellGap = 20f;        // 안내 패널과 도트 정사각형 사이 간격
+        const float MinInfoHeight = 260f;  // 안내 패널이 줄어들 수 있는 최소 높이 (제목 + 몇 줄)
+        const float MinSquare = 120f;      // 정사각형 최소 한 변
 
         void ApplyResponsive(bool force)
         {
             var crt = (RectTransform)canvas.transform;
+            if (!force && crt.rect.size == lastCanvasSize) return;
+            lastCanvasSize = crt.rect.size;
             float w = crt.rect.width;
-            if (!force && Mathf.Approximately(w, lastCanvasWidth)) return;
-            lastCanvasWidth = w;
+            float shellH = crt.rect.height - 192f;   // 상단 160 + 하단 32 (Shell 영역)
             bool compact = w < 1700f;   // 4:3 등 좁은 화면: 좌측 180, 우측 270
             float navW = compact ? 180 : 248, ctxW = compact ? 270 : 412;
             navRect.offsetMax = new Vector2(32 + navW, navRect.offsetMax.y);
             contextRect.offsetMin = new Vector2(-(32 + ctxW), contextRect.offsetMin.y);
             contentRect.offsetMin = new Vector2(32 + navW + 20, contentRect.offsetMin.y);
             contentRect.offsetMax = new Vector2(-(32 + ctxW + 20), contentRect.offsetMax.y);
+
+            // 정사각형: 열 너비까지 키우되, 높이가 부족하면 안내 패널을 먼저 줄이고 그다음 정사각형을 비율 유지하며 줄인다.
+            float square = Mathf.Min(ctxW, shellH - MinInfoHeight - ShellGap);
+            square = Mathf.Clamp(square, MinSquare, ctxW);
+            if (activityRect)
+            {
+                activityRect.sizeDelta = new Vector2(square, square);
+                activityRect.anchoredPosition = new Vector2(-32, 32);
+            }
+            // 안내 패널: 도트 위쪽 영역 전체 (내용이 길면 패널 안의 ScrollView에서 스크롤)
+            contextRect.offsetMin = new Vector2(contextRect.offsetMin.x, 32 + square + ShellGap);
         }
 
         // ── 입력 ──
@@ -363,7 +414,7 @@ namespace StudentMaker.UI
         {
             var s = store.Settings;
             int font = s.fontScalePercent;
-            bool full = s.fullscreen;
+            int disp = DisplayIndexOf(s);
             modal.Open("환경 설정", bodyRoot =>
             {
                 UIKit.Text(bodyRoot, "글자 크기", UIKit.BodySize, UIKit.TitleC, true);
@@ -372,23 +423,43 @@ namespace StudentMaker.UI
                 UIKit.ChoiceRow(bodyRoot, g, "font100", "100% (기본)", null, font == 100, on => { if (on) font = 100; });
                 UIKit.ChoiceRow(bodyRoot, g, "font115", "115% (크게)", null, font == 115, on => { if (on) font = 115; });
                 UIKit.Text(bodyRoot, "화면", UIKit.BodySize, UIKit.TitleC, true);
-                var tg = UIKit.ChoiceRow(bodyRoot, null, "fullscreen", "전체 화면", "적용 시 창/전체 화면이 전환됩니다.", full, on => full = on);
+                var dg = UIKit.Rect("DisplayGroup", bodyRoot);
+                UIKit.VStack(dg, UIKit.RowGap);
+                var dgroup = dg.gameObject.AddComponent<ToggleGroup>();
+                dgroup.allowSwitchOff = false;
+                for (int i = 0; i < DisplayOptions.Length; i++)
+                {
+                    int cap = i;
+                    UIKit.ChoiceRow(dg, dgroup, "disp_" + DisplayOptions[i].key, DisplayOptions[i].label, null, disp == i, on => { if (on) disp = cap; });
+                }
+                UIKit.Text(bodyRoot, "창 크기는 16:9 기준입니다. 전체 화면은 모니터 해상도를 사용합니다.", UIKit.SubSize, UIKit.Muted);
                 UIKit.Text(bodyRoot, "설정은 회차와 별도로 저장됩니다. 취소 또는 Esc는 변경을 버립니다.", UIKit.SubSize, UIKit.Muted);
             }, new[]
             {
                 ("취소", (Func<bool>)(() => true), false),
                 ("적용", (Func<bool>)(() =>
                 {
-                    var ns = new AppSettings { fontScalePercent = font, fullscreen = full };
+                    var opt = DisplayOptions[Mathf.Clamp(disp, 0, DisplayOptions.Length - 1)];
+                    // 전체 화면을 골라도 마지막 창 크기는 보존한다
+                    int ww = opt.full ? s.windowWidth : opt.w, wh = opt.full ? s.windowHeight : opt.h;
+                    var ns = new AppSettings { fontScalePercent = font, fullscreen = opt.full, windowWidth = ww, windowHeight = wh };
                     if (!store.SaveSettings(ns)) { ShowToast("설정 저장 실패: " + SaveService.LastError); return false; }
                     UIKit.Scale = font / 100f;
-                    Screen.fullScreen = full;
+                    ApplyDisplay(ns);
                     UIKit.ApplyFontAndScale(canvas.transform);
                     Rebuild();
-                    ShowToast($"설정을 적용했습니다 (글자 {font}%, {(full ? "전체 화면" : "창 모드")}).");
+                    ShowToast($"설정을 적용했습니다 (글자 {font}%, {opt.label}).");
                     return true;
                 }), true)
             }, caller ? caller.gameObject : null, 0);
+        }
+
+        static int DisplayIndexOf(AppSettings s)
+        {
+            if (s.fullscreen) return 0;
+            for (int i = 1; i < DisplayOptions.Length; i++)
+                if (DisplayOptions[i].w == s.windowWidth && DisplayOptions[i].h == s.windowHeight) return i;
+            return 3;   // 기본 1920×1080 창 모드
         }
     }
 }

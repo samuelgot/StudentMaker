@@ -118,11 +118,24 @@ namespace StudentMaker.UI
                 flow.views.Add(view);
             }
 
-            // Context (1476,160,412,888)
+            // Context: 오른쪽 열 위쪽 '안내 / 진행 정보' (아래는 활동 도트 정사각형 위까지)
+            // 크기·위치는 GameFlow.ApplyResponsive가 화면 높이에 맞춰 다시 계산한다.
             var ctx = UIKit.Framed(shell, "Context", UIKit.Panel, UIKit.BorderC, out _, out _);
             ctx.anchorMin = new Vector2(1, 0); ctx.anchorMax = new Vector2(1, 1); ctx.pivot = new Vector2(1, 1);
-            ctx.offsetMin = new Vector2(-(32 + 412), 32); ctx.offsetMax = new Vector2(-32, -160);
+            ctx.offsetMin = new Vector2(-(32 + 412), 32 + 412 + 20); ctx.offsetMax = new Vector2(-32, -160);
             flow.contextRect = ctx;
+
+            // ActivityDot: 오른쪽 열 아래 고정 1:1 정사각형 (활동 상태 애니메이션)
+            var dotPanel = UIKit.Framed(shell, "ActivityDot", UIKit.Panel, UIKit.BorderC, out _, out _);
+            dotPanel.anchorMin = dotPanel.anchorMax = new Vector2(1, 0); dotPanel.pivot = new Vector2(1, 0);
+            dotPanel.anchoredPosition = new Vector2(-32, 32); dotPanel.sizeDelta = new Vector2(412, 412);
+            flow.activityRect = dotPanel;
+            var dotSprite = UIKit.Rect("Sprite", dotPanel); UIKit.Stretch(dotSprite, 24, 24, 24, 24);
+            var dotImg = dotSprite.gameObject.AddComponent<Image>();
+            dotImg.color = Color.white; dotImg.preserveAspect = true; dotImg.raycastTarget = false;
+            var dot = dotSprite.gameObject.AddComponent<ActivityDot>();
+            dot.image = dotImg;
+            flow.activityDot = dot;
             flow.contextTitle = UIKit.Text(ctx, "안내 / 진행 정보", 32, UIKit.TitleC, true, TextAlignmentOptions.TopLeft, "ContextTitle");
             var ctt = (RectTransform)flow.contextTitle.transform;
             ctt.anchorMin = new Vector2(0, 1); ctt.anchorMax = new Vector2(1, 1); ctt.pivot = new Vector2(0.5f, 1);

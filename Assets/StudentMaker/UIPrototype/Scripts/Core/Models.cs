@@ -174,5 +174,8 @@ namespace StudentMaker.Core
         public int schemaVersion = 1;
         public int fontScalePercent = 100;
         public bool fullscreen;
+        // 창 모드 크기 (16:9). 기본 1920×1080 창 모드. 전체 화면일 때는 모니터 해상도를 쓴다.
+        public int windowWidth = 1920;
+        public int windowHeight = 1080;
     }
 }
