@@ -7,30 +7,6 @@ using UnityEngine.UI;
 
 namespace StudentMaker.UI
 {
-    /// <summary>위젯 내부 참조 (프리팹과 코드 생성 위젯이 같은 구조를 공유).</summary>
-    public class WidgetRefs : MonoBehaviour
-    {
-        public TMP_Text label;
-        public TMP_Text sub;
-        public TMP_Text mark;
-        public Image border;
-        public Image fill;
-        public RectTransform cells;
-    }
-
-    /// <summary>글자 크기 100/115% 적용을 위한 기준 크기.</summary>
-    public class FontTag : MonoBehaviour
-    {
-        public float baseSize = 28;
-    }
-
-    /// <summary>생성기가 저장한 프리팹 참조.</summary>
-    public class UIPrefabLibrary : MonoBehaviour
-    {
-        public TMP_FontAsset font;
-        public GameObject statCell, navButton, choiceRow, dataRow, actionButton, emptyState;
-    }
-
     public static class UIKit
     {
         // ── 색상 (실행서 2장) ──
@@ -200,6 +176,7 @@ namespace StudentMaker.UI
             else b = RawButton(parent, label, true);
             var refs = b.GetComponent<WidgetRefs>();
             refs.label.text = label;
+            refs.label.textWrappingMode = TextWrappingModes.NoWrap;   // 버튼 글자는 줄바꿈하지 않는다
             StylePrimary(b, primary);
             b.name = name ?? "Btn_" + label;
             b.interactable = interactable;
@@ -491,5 +468,4 @@ namespace StudentMaker.UI
 
         public static string ColorTag(string s, Color c) => $"<color=#{ColorUtility.ToHtmlStringRGB(c)}>{s}</color>";
     }
-
 }

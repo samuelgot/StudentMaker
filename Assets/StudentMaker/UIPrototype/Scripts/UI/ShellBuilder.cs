@@ -156,8 +156,9 @@ namespace StudentMaker.UI
 
             // Toast
             var toastRt = UIKit.Framed(root, "Toast", UIKit.TitleC, UIKit.TitleC, out _, out _);
-            toastRt.anchorMin = toastRt.anchorMax = new Vector2(0.5f, 0); toastRt.pivot = new Vector2(0.5f, 0);
-            toastRt.anchoredPosition = new Vector2(0, 48); toastRt.sizeDelta = new Vector2(900, 64);
+            // 하단 CTA 버튼을 가리지 않도록 헤더 아래 상단 중앙에 표시
+            toastRt.anchorMin = toastRt.anchorMax = new Vector2(0.5f, 1); toastRt.pivot = new Vector2(0.5f, 1);
+            toastRt.anchoredPosition = new Vector2(0, -150); toastRt.sizeDelta = new Vector2(900, 64);
             var hlay = UIKit.HStack(toastRt, 0, 0, TextAnchor.MiddleCenter, true); hlay.padding = new RectOffset(24, 24, 14, 14);
             var fitter = toastRt.gameObject.AddComponent<ContentSizeFitter>(); fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
             var toast = toastRt.gameObject.AddComponent<Toast>();
