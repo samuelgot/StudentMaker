@@ -1,0 +1,394 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using StudentMaker.Core;
+using TMPro;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.Events;
+using UnityEngine.InputSystem;
+using UnityEngine.UI;
+
+namespace StudentMaker.UI
+{
+    /// <summary>화면 전환·셸 갱신·키보드·모달 담당. 능력치 변경은 RunStore가 담당.</summary>
+    public class GameFlow : MonoBehaviour
+    {
+        public static GameFlow Instance { get; private set; }
+
+        [Header("Services")]
+        public RunStore store;
+        public QuestCatalog catalog;
+        public UIPrefabLibrary library;
+
+        [Header("Shell")]
+        public Canvas canvas;
+        public CanvasGroup shellGroup;
+        public RectTransform headerRect, navRect, contentRect, contextRect;
+        public TMP_Text gameTitle;
+        public TMP_Text[] statValues = new TMP_Text[4];
+        public Button[] navButtons = new Button[7];
+        public Button settingsButton;
+        public TMP_Text navLockText;
+        public RectTransform screenHost;
+        public List<ScreenView> views = new List<ScreenView>();
+        public TMP_Text contextTitle, contextTerm;
+        public RectTransform contextBody;
+        public ScrollRect contextScroll;
+
+        [Header("Overlay")]
+        public ModalHost modal;
+        public Toast toast;
+
+        public RunStore Store => store;
+        public RectTransform ContextBody => contextBody;
+        public ScreenView Current { get; private set; }
+        public ScreenId CurrentId => Current ? Current.id : ScreenId.None;
+        public QuestCatalog.ImportBatch Staging { get; set; }
+        public static bool AdminEnabled => Debug.isDebugBuild || Environment.GetCommandLineArgs().Contains("-admin");
+
+        readonly Stack<(ScreenId id, object payload)> backStack = new Stack<(ScreenId, object)>();
+        static readonly ScreenId[] NavTargets =
+            { ScreenId.Week, ScreenId.Schedule, ScreenId.Profile, ScreenId.Quests, ScreenId.History, ScreenId.ResultsIndex, ScreenId.Import };
+        public static readonly string[] NavLabels = { "메인", "일정표", "내 정보", "퀘스트", "기록", "결과", "데이터 관리" };
+
+        bool busy;
+        float lastCanvasWidth = -1;
+        public event Action<ScreenId> Shown;
+
+        void Awake()
+        {
+            if (Instance && Instance != this) { Destroy(gameObject); return; }
+            Instance = this;
+            if (!store) store = GetComponent<RunStore>() ?? gameObject.AddComponent<RunStore>();
+            if (!catalog) catalog = GetComponent<QuestCatalog>() ?? gameObject.AddComponent<QuestCatalog>();
+            if (!library) library = GetComponent<UIPrefabLibrary>();
+            store.Init(catalog);
+
+            UIKit.Lib = library;
+            UIKit.Font = FontService.Resolve(library ? library.font : null);
+            UIKit.Scale = store.Settings.fontScalePercent / 100f;
+
+            if (screenHost == null || views.Count == 0)
+                ShellBuilder.Build(this, canvas ? canvas.transform : null);   // 직렬화 참조가 없으면 런타임 생성
+            RefreshViewList();
+
+            if (EventSystem.current == null) EnsureEventSystem();
+            UIKit.ApplyFontAndScale(canvas.transform);
+            WireShell();
+            foreach (var v in views) v.gameObject.SetActive(false);
+            modal.Hide();
+            Screen.fullScreen = store.Settings.fullscreen;
+        }
+
+        void OnDestroy() { if (Instance == this) Instance = null; }
+
+        /// <summary>장면당 EventSystem 1개. 새 Input System UI 모듈 사용.</summary>
+        static void EnsureEventSystem()
+        {
+            var go = new GameObject("EventSystem", typeof(EventSystem));
+            go.AddComponent<UnityEngine.InputSystem.UI.InputSystemUIInputModule>();
+        }
+
+        void Start() => Show(ScreenId.Title, null, false);
+
+        void WireShell()
+        {
+            for (int i = 0; i < navButtons.Length; i++)
+            {
+                int idx = i;
+                navButtons[i].onClick.RemoveAllListeners();
+                navButtons[i].onClick.AddListener(() => Guard(() => NavTo(idx)));
+            }
+            settingsButton.onClick.RemoveAllListeners();
+            settingsButton.onClick.AddListener(() => OpenSettings(settingsButton));
+            navButtons[6].gameObject.SetActive(AdminEnabled);
+        }
+
+        void NavTo(int idx)
+        {
+            var target = NavTargets[idx];
+            if (target == ScreenId.Week && store.Run != null)
+            {
+                ResumeRun(); return;
+            }
+            Show(target);
+        }
+
+        /// <summary>이어하기 → 저장된 진행 단계.</summary>
+        public void ResumeRun()
+        {
+            var r = store.Run;
+            if (r == null) { Show(ScreenId.Title); return; }
+            backStack.Clear();
+            switch (r.phase)
+            {
+                case RunPhase.Tutorial: Show(ScreenId.Tutorial, null, false); break;
+                case RunPhase.Outcome: Show(ScreenId.Outcome, null, false); break;
+                case RunPhase.TermResult: Show(ScreenId.Semester, null, false); break;
+                default: Show(ScreenId.Week, null, false); break;
+            }
+        }
+
+        /// <summary>직렬화된 목록은 일부 참조가 null이 될 수 있어, ScreenHost 아래 실제 컴포넌트에서 다시 수집한다.</summary>
+        public void RefreshViewList()
+        {
+            if (screenHost == null) return;
+            views = screenHost.GetComponentsInChildren<ScreenView>(true).ToList();
+        }
+
+        public ScreenView View(ScreenId id) => views.FirstOrDefault(v => v != null && v.id == id);
+
+        /// <summary>화면 전환만 담당.</summary>
+        public void Show(ScreenId id, object payload = null, bool pushBack = true)
+        {
+            if (id == ScreenId.Settings) { OpenSettings(null); return; }
+            var v = View(id);
+            if (v == null) { Debug.LogError("[GameFlow] 화면 없음: " + id); return; }
+            if (modal.IsOpen) modal.Close(false);
+            if (Current && pushBack && Current != v) backStack.Push((Current.id, Current.Payload));
+            if (Current) Current.gameObject.SetActive(false);
+            Current = v;
+            v.Payload = payload;
+            v.gameObject.SetActive(true);
+            Rebuild(true);
+            v.OnShown();
+            Shown?.Invoke(id);
+        }
+
+        public bool CanGoBack => backStack.Count > 0;
+
+        public void GoBack(ScreenId fallback = ScreenId.Title)
+        {
+            if (backStack.Count > 0) { var (id, p) = backStack.Pop(); Show(id, p, false); }
+            else Show(fallback, null, false);
+        }
+
+        public void ClearBack() => backStack.Clear();
+
+        public void Rebuild() => Rebuild(false);
+
+        void Rebuild(bool resetScroll)
+        {
+            var v = Current;
+            if (!v) return;
+            string selName = EventSystem.current && EventSystem.current.currentSelectedGameObject ? EventSystem.current.currentSelectedGameObject.name : null;
+            float scrollPos = v.scroll ? v.scroll.verticalNormalizedPosition : 1;
+            v.titleText.text = v.Heading;
+            UIKit.ClearChildren(v.body);
+            v.BuildBody();
+            BuildSide(v);
+            UIKit.ApplyFontAndScale(v.transform);
+            Canvas.ForceUpdateCanvases();
+            LayoutRebuilder.ForceRebuildLayoutImmediate(v.body);
+            if (v.scroll) v.scroll.verticalNormalizedPosition = resetScroll ? 1 : scrollPos;
+            UpdateShell();
+            if (resetScroll || !Reselect(selName)) SelectFirst();
+        }
+
+        public void RefreshSide()
+        {
+            if (!Current) return;
+            string selName = EventSystem.current && EventSystem.current.currentSelectedGameObject ? EventSystem.current.currentSelectedGameObject.name : null;
+            var selGo = EventSystem.current ? EventSystem.current.currentSelectedGameObject : null;
+            BuildSide(Current);
+            UpdateShell();
+            if (selGo == null || !selGo.activeInHierarchy) Reselect(selName);
+        }
+
+        void BuildSide(ScreenView v)
+        {
+            UIKit.ClearChildren(v.footer);
+            v.BuildFooter();
+            UIKit.ClearChildren(contextBody);
+            v.BuildContext();
+            UIKit.ApplyFontAndScale(v.footer);
+            UIKit.ApplyFontAndScale(contextBody);
+        }
+
+        bool Reselect(string name)
+        {
+            if (string.IsNullOrEmpty(name) || EventSystem.current == null) return false;
+            var root = modal.IsOpen ? modal.transform : canvas.transform;
+            var found = root.GetComponentsInChildren<Selectable>(false).FirstOrDefault(s => s.name == name && s.IsInteractable());
+            if (found) { EventSystem.current.SetSelectedGameObject(found.gameObject); return true; }
+            return false;
+        }
+
+        public void SelectFirst()
+        {
+            if (EventSystem.current == null || !Current) return;
+            var first = Current.body.GetComponentsInChildren<Selectable>(false).FirstOrDefault(s => s.IsInteractable() && s.navigation.mode != Navigation.Mode.None)
+                     ?? Current.footer.GetComponentsInChildren<Selectable>(false).FirstOrDefault(s => s.IsInteractable());
+            EventSystem.current.SetSelectedGameObject(first ? first.gameObject : null);
+        }
+
+        // ── 셸 ──
+        public void UpdateShell()
+        {
+            var v = Current;
+            gameTitle.text = "대학생 키우기";
+            var run = store.Run;
+            Stats? s = v ? v.HeaderOverride : null;
+            bool hide = v && v.HideStats;
+            if (s == null && run != null && !hide) s = run.stats;
+            statValues[0].text = s.HasValue ? Rules.Gpa(s.Value.gpa10) : "—";
+            statValues[1].text = s.HasValue ? s.Value.hp.ToString() : "—";
+            statValues[2].text = s.HasValue ? s.Value.stress.ToString() : "—";
+            statValues[3].text = s.HasValue ? Rules.Won(s.Value.money) : "—";
+
+            string lockReason = v ? v.NavLockReason : null;
+            if (lockReason == null && run == null) lockReason = "진행 중인 회차가 없어 진행 메뉴를 사용할 수 없습니다.";
+            for (int i = 0; i < navButtons.Length; i++)
+            {
+                bool admin = i == 6;
+                bool enabled = admin ? (v == null || v.NavLockReason == null) : lockReason == null;
+                navButtons[i].interactable = enabled;
+                var refs = navButtons[i].GetComponent<WidgetRefs>();
+                bool cur = v && NavTargets[i] == v.id;
+                refs.border.color = cur ? UIKit.Selected : UIKit.Panel;
+                refs.label.text = (cur ? "● " : "") + NavLabels[i];
+                refs.label.color = enabled ? UIKit.TitleC : UIKit.Muted;
+            }
+            navLockText.text = lockReason ?? "";
+
+            contextTitle.text = "안내 / 진행 정보";
+            if (v && v.TermOverride != null) contextTerm.text = v.TermOverride;
+            else if (run != null)
+                contextTerm.text = $"{Rules.TermLabel(run.term)} · {run.week}주차 / {Rules.WeeksPerTerm(run.mode)}주\n{Rules.ModeName(run.mode)} · {run.term}/{Rules.TermCount(run.mode)}학기";
+            else contextTerm.text = "진행 중인 회차 없음";
+            ApplyResponsive(true);
+        }
+
+        void ApplyResponsive(bool force)
+        {
+            var crt = (RectTransform)canvas.transform;
+            float w = crt.rect.width;
+            if (!force && Mathf.Approximately(w, lastCanvasWidth)) return;
+            lastCanvasWidth = w;
+            bool compact = w < 1700f;   // 4:3 등 좁은 화면: 좌측 180, 우측 270
+            float navW = compact ? 180 : 248, ctxW = compact ? 270 : 412;
+            navRect.offsetMax = new Vector2(32 + navW, navRect.offsetMax.y);
+            contextRect.offsetMin = new Vector2(-(32 + ctxW), contextRect.offsetMin.y);
+            contentRect.offsetMin = new Vector2(32 + navW + 20, contentRect.offsetMin.y);
+            contentRect.offsetMax = new Vector2(-(32 + ctxW + 20), contentRect.offsetMax.y);
+        }
+
+        // ── 입력 ──
+        void Update()
+        {
+            ApplyResponsive(false);
+            var kb = Keyboard.current;
+            if (kb == null) return;
+            if (kb.escapeKey.wasPressedThisFrame) Back();
+            else if (kb.tabKey.wasPressedThisFrame) MoveFocus(kb.shiftKey.isPressed ? -1 : 1);
+            else if ((kb.upArrowKey.wasPressedThisFrame || kb.downArrowKey.wasPressedThisFrame) && EventSystem.current && EventSystem.current.currentSelectedGameObject == null)
+                SelectFirst();
+            KeepSelectedVisible();
+        }
+
+        public void Back()
+        {
+            if (modal.IsOpen) { modal.Close(false); return; }
+            if (EventSystem.current && EventSystem.current.currentSelectedGameObject is GameObject g && g.GetComponent<TMP_Dropdown>() is TMP_Dropdown dd && dd.IsExpanded) { dd.Hide(); return; }
+            if (Current && Current.OnBack()) return;
+            if (Current && Current.NavLockReason != null) return;
+            if (CanGoBack) GoBack();
+        }
+
+        void MoveFocus(int dir)
+        {
+            if (EventSystem.current == null) return;
+            Transform root = modal.IsOpen ? modal.transform : canvas.transform;
+            var list = root.GetComponentsInChildren<Selectable>(false)
+                .Where(s => s.IsInteractable() && s.navigation.mode != Navigation.Mode.None && (modal.IsOpen || !s.transform.IsChildOf(modal.transform)))
+                .ToList();
+            if (list.Count == 0) return;
+            var cur = EventSystem.current.currentSelectedGameObject;
+            int i = cur ? list.FindIndex(s => s.gameObject == cur) : -1;
+            i = (i + dir + list.Count) % list.Count;
+            EventSystem.current.SetSelectedGameObject(list[i].gameObject);
+        }
+
+        GameObject lastVisible;
+        void KeepSelectedVisible()
+        {
+            var es = EventSystem.current;
+            if (es == null) return;
+            var g = es.currentSelectedGameObject;
+            if (g == null || g == lastVisible) return;
+            lastVisible = g;
+            var sr = g.GetComponentInParent<ScrollRect>();
+            if (sr == null || sr.content == null || g.GetComponent<Scrollbar>()) return;
+            var item = (RectTransform)g.transform;
+            var vp = sr.viewport;
+            Canvas.ForceUpdateCanvases();
+            var b = RectTransformUtility.CalculateRelativeRectTransformBounds(vp, item);
+            float vpTop = vp.rect.yMax, vpBot = vp.rect.yMin;
+            float delta = 0;
+            if (b.max.y > vpTop) delta = b.max.y - vpTop + 8;
+            else if (b.min.y < vpBot) delta = b.min.y - vpBot - 8;
+            if (Mathf.Abs(delta) > 0.5f) sr.content.anchoredPosition -= new Vector2(0, delta);
+        }
+
+        /// <summary>로딩 중 확인 버튼 중복 입력 방지.</summary>
+        public void Guard(UnityAction a)
+        {
+            if (busy || a == null) return;
+            busy = true;
+            try { a(); }
+            catch (Exception e) { Debug.LogException(e); ShowToast("오류가 발생했습니다: " + e.Message); }
+            finally { busy = false; }
+        }
+
+        // ── 저장 결과 처리 ──
+        /// <summary>OpResult 처리. 저장 실패 시 재시도 모달.</summary>
+        public bool Handle(OpResult r, Action retry, Action onOk)
+        {
+            switch (r)
+            {
+                case OpResult.Ok: onOk?.Invoke(); return true;
+                case OpResult.Rejected: ShowToast(store.LastReject ?? "처리할 수 없습니다."); RefreshSide(); return false;
+                default:
+                    modal.Confirm("저장 실패", $"저장하지 못해 변경을 되돌렸습니다.\n{SaveService.LastError}\n다시 시도할까요?", "다시 시도", "취소",
+                        () => retry?.Invoke(), () => Rebuild());
+                    return false;
+            }
+        }
+
+        public void ShowToast(string msg) { if (toast) toast.Show(msg); Debug.Log("[Toast] " + msg); }
+
+        // ── 설정 모달 (24) ──
+        public void OpenSettings(Selectable caller)
+        {
+            var s = store.Settings;
+            int font = s.fontScalePercent;
+            bool full = s.fullscreen;
+            modal.Open("환경 설정", bodyRoot =>
+            {
+                UIKit.Text(bodyRoot, "글자 크기", UIKit.BodySize, UIKit.TitleC, true);
+                var g = bodyRoot.gameObject.AddComponent<ToggleGroup>();
+                g.allowSwitchOff = false;
+                UIKit.ChoiceRow(bodyRoot, g, "font100", "100% (기본)", null, font == 100, on => { if (on) font = 100; });
+                UIKit.ChoiceRow(bodyRoot, g, "font115", "115% (크게)", null, font == 115, on => { if (on) font = 115; });
+                UIKit.Text(bodyRoot, "화면", UIKit.BodySize, UIKit.TitleC, true);
+                var tg = UIKit.ChoiceRow(bodyRoot, null, "fullscreen", "전체 화면", "적용 시 창/전체 화면이 전환됩니다.", full, on => full = on);
+                UIKit.Text(bodyRoot, "설정은 회차와 별도로 저장됩니다. 취소 또는 Esc는 변경을 버립니다.", UIKit.SubSize, UIKit.Muted);
+            }, new[]
+            {
+                ("취소", (Func<bool>)(() => true), false),
+                ("적용", (Func<bool>)(() =>
+                {
+                    var ns = new AppSettings { fontScalePercent = font, fullscreen = full };
+                    if (!store.SaveSettings(ns)) { ShowToast("설정 저장 실패: " + SaveService.LastError); return false; }
+                    UIKit.Scale = font / 100f;
+                    Screen.fullScreen = full;
+                    UIKit.ApplyFontAndScale(canvas.transform);
+                    Rebuild();
+                    ShowToast($"설정을 적용했습니다 (글자 {font}%, {(full ? "전체 화면" : "창 모드")}).");
+                    return true;
+                }), true)
+            }, caller ? caller.gameObject : null, 0);
+        }
+    }
+}
