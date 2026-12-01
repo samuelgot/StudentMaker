@@ -33,6 +33,26 @@ namespace StudentMaker.UI
                 var dd = UIKit.Dropdown(row, "Plan_" + i, Rules.ScheduleOptions, draft[i], v => { draft[day] = v; RefreshSide(); });
                 UIKit.LE(dd, 56, 56, 260, 320, 1);
             }
+            DeadlineSection();
+        }
+
+        /// <summary>승인된 퀘스트 중 마감일이 있는 항목. 같은 id는 한 번만 표시하고, 실제 날짜 기준 남은 기간과 상태를 보여준다.</summary>
+        void DeadlineSection()
+        {
+            var quests = Store.Catalog.All()
+                .GroupBy(q => q.id).Select(g => g.First())
+                .Where(q => Rules.TryParseDate(q.deadline, out _))
+                .OrderBy(q => q.deadline, StringComparer.Ordinal).ToList();
+            UIKit.Text(body, "퀘스트 마감 일정 (실제 날짜 기준)", UIKit.BodySize, UIKit.TitleC, true);
+            if (Run != null) UIKit.Text(body, $"현재 게임 시점: {Rules.TermLabel(Run.term)} {Run.week}주차 · 마감은 실제 날짜(한국 시간)로 판정합니다.", UIKit.SubSize, UIKit.Muted);
+            if (quests.Count == 0) { UIKit.Text(body, "표시할 마감 일정이 없습니다.", UIKit.SubSize, UIKit.Muted); return; }
+            var w = new float[] { -2.4f, 190, 190 };
+            UIKit.DataRow(body, "dl_hdr", new[] { "제목", "마감일 · 남은 기간", "상태" }, w, null, false, true);
+            foreach (var q in quests)
+            {
+                string title = (q.sample ? "[가상] " : "") + q.title;
+                UIKit.DataRow(body, "dl_" + q.id, new[] { title, $"{q.deadline} · {Rules.DDayLabel(q.deadline)}", QuestUI.Status(Store, q) }, w, null, false);
+            }
         }
 
         public override void BuildFooter()

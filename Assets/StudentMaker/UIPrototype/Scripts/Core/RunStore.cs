@@ -113,6 +113,7 @@ namespace StudentMaker.Core
             if (Run == null) return "진행 중인 회차가 없습니다.";
             var p = Progress(q.id);
             if (p != null && p.status == QuestStatus.Completed) return "이미 완료한 퀘스트입니다. 다시 수락할 수 없습니다.";
+            if (p != null && p.status == QuestStatus.Failed) return "기한이 지나 실패한 퀘스트입니다. 다시 수락할 수 없습니다.";
             if (p != null && p.status == QuestStatus.Active) return "이미 수락해 진행 중입니다.";
             if (Rules.IsExpired(q)) return "신청 기한이 지나 새로 수락할 수 없습니다.";
             if (!Rules.TryParseActivity(q.goalActivity, out _) || q.goalCount < 1) return "퀘스트 목표 데이터가 올바르지 않습니다.";
@@ -120,6 +121,28 @@ namespace StudentMaker.Core
         }
 
         public OpResult AcceptQuest(QuestDef q, string form = null) => Transact(() => AcceptInternal(q, form));
+
+        /// <summary>진행 중인데 마감(실제 날짜 기준)이 지난 퀘스트를 실패로 바꾼다. 변경이 있을 때만 저장한다.</summary>
+        public OpResult SyncDeadlines()
+        {
+            if (Run == null || !Run.quests.Any(q => q.status == QuestStatus.Active && Catalog.Find(q.id) is QuestDef d && Rules.IsExpired(d)))
+                return OpResult.Ok;
+            return Transact(() => ExpireInternal());
+        }
+
+        bool ExpireInternal()
+        {
+            if (Run == null) return true;
+            foreach (var qp in Run.quests)
+            {
+                if (qp.status != QuestStatus.Active) continue;
+                var def = Catalog.Find(qp.id);
+                if (def == null || !Rules.IsExpired(def)) continue;
+                qp.status = QuestStatus.Failed;
+                qp.endedTerm = Run.term; qp.endedWeek = Run.week;
+            }
+            return true;
+        }
 
         bool AcceptInternal(QuestDef q, string form)
         {
@@ -152,6 +175,7 @@ namespace StudentMaker.Core
         {
             return Transact(() =>
             {
+                ExpireInternal();   // 기한이 지난 진행 퀘스트는 이 활동으로 완료할 수 없다
                 var why = CommitBlockReason();
                 if (why != null) return Reject(why);
                 if (act == Activity.Career && Run.stats.hp < Rules.CareerTalkMinHp)
@@ -288,6 +312,8 @@ namespace StudentMaker.Core
         {
             if (Root.approvedCatalog.Any(q => q.id == def.id) || QuestCatalog.BuiltInSamples().Any(q => q.id == def.id))
                 return Reject("중복 ID는 자동으로 덮어쓰지 않습니다.");
+            var invalid = QuestCatalog.ApprovalError(def);
+            if (invalid != null) return Reject("승인 거부: " + invalid);
             var copy = JsonUtility.FromJson<QuestDef>(JsonUtility.ToJson(def));
             copy.kind = QuestKind.Linked;
             copy.approvedDate = Rules.TodayKst.ToString("yyyy-MM-dd");

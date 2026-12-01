@@ -214,6 +214,16 @@ namespace StudentMaker.Core
             return d < TodayKst; // 한국 날짜 기준 당일까지 유효
         }
 
+        /// <summary>실제 날짜(KST) 기준 마감 표시. 게임 주차와는 별개.</summary>
+        public static string DDayLabel(string deadline)
+        {
+            if (!TryParseDate(deadline, out var d)) return "기한 형식 오류";
+            int diff = (d - TodayKst).Days;
+            if (diff < 0) return "기한 경과";
+            if (diff == 0) return "오늘 마감";
+            return "D-" + diff;
+        }
+
         public static bool IsOpenableUrl(QuestDef q) =>
             !q.sample && Uri.TryCreate(q.sourceUrl, UriKind.Absolute, out var u) && u.Scheme == Uri.UriSchemeHttps;
     }

@@ -8,7 +8,7 @@ namespace StudentMaker.Core
     public enum Activity { Study = 0, Work = 1, Rest = 2, Career = 3 }
     public enum RunPhase { Tutorial = 0, Week = 1, Outcome = 2, TermResult = 3 }
     public enum QuestKind { Scholarship = 0, CareerTalk = 1, Contest = 2, Linked = 3 }
-    public enum QuestStatus { None = 0, Active = 1, Completed = 2 }
+    public enum QuestStatus { None = 0, Active = 1, Completed = 2, Failed = 3 }
     public enum EntryKind { Activity = 0, QuestReward = 1 }
 
     [Serializable]
@@ -56,6 +56,7 @@ namespace StudentMaker.Core
         public string form;
         public int acceptedTerm, acceptedWeek;
         public int completedTerm, completedWeek;
+        public int endedTerm, endedWeek;   // 실패(기한 경과) 시점의 게임 학기·주차 (참고용)
     }
 
     [Serializable]

@@ -170,6 +170,7 @@ namespace StudentMaker.UI
         public void Show(ScreenId id, object payload = null, bool pushBack = true)
         {
             if (id == ScreenId.Settings) { OpenSettings(null); return; }
+            if (store != null && store.HasRun) store.SyncDeadlines();   // 마감 지난 진행 퀘스트를 실패로 갱신
             var v = View(id);
             if (v == null) { Debug.LogError("[GameFlow] 화면 없음: " + id); return; }
             if (modal.IsOpen) modal.Close(false);

@@ -43,6 +43,23 @@ namespace StudentMaker.Core
             };
         }
 
+        /// <summary>승인 직전 최종 검사(서버 쪽 방어). 통과하면 null, 실패하면 첫 번째 사유.</summary>
+        public static string ApprovalError(QuestDef q)
+        {
+            if (q == null) return "퀘스트 데이터가 없습니다.";
+            if (string.IsNullOrWhiteSpace(q.id)) return "id가 비어 있습니다.";
+            if (string.IsNullOrWhiteSpace(q.title)) return "title이 비어 있습니다.";
+            if (!Rules.QuestCategories.Contains(q.category)) return "분류가 올바르지 않습니다.";
+            if (string.IsNullOrWhiteSpace(q.audience) || string.IsNullOrWhiteSpace(q.sourceName) || string.IsNullOrWhiteSpace(q.sourceUrl))
+                return "대상·출처명·출처 주소 중 비어 있는 항목이 있습니다.";
+            if (!Rules.TryParseActivity(q.goalActivity, out _)) return "goalActivity가 올바르지 않습니다.";
+            if (q.goalCount < 1) return "goalCount는 1 이상이어야 합니다.";
+            if (!Rules.TryParseDate(q.deadline, out _)) return "deadline 형식이 올바르지 않습니다.";
+            if (Rules.IsExpired(q)) return "기한이 지난 공고는 승인할 수 없습니다.";
+            if (!(Uri.TryCreate(q.sourceUrl, UriKind.Absolute, out var u) && u.Scheme == Uri.UriSchemeHttps)) return "출처 주소는 절대 HTTPS 주소여야 합니다.";
+            return null;
+        }
+
         public static string BuiltInImportSample =>
             "id,title,category,audience,deadline,sourceName,sourceUrl,goalActivity,goalCount\n" +
             "Q101,교내 진로 탐색 주간,취업,재학생,2027-12-31,시연용 가상 대학,https://example.org/events/Q101,study,1\n" +
@@ -91,6 +108,7 @@ namespace StudentMaker.Core
                 path = (path ?? "").Trim().Trim('"');
                 if (string.IsNullOrEmpty(path)) { b.batchError = "파일 경로를 입력하세요."; return b; }
                 if (!File.Exists(path)) { b.batchError = "파일을 찾을 수 없습니다: " + path; return b; }
+                if (Path.GetExtension(path).ToLowerInvariant() == ".xlsx") return ReadXlsx(path, b, approved);
                 text = File.ReadAllText(path, Encoding.UTF8); // UTF-8 BOM 허용
             }
             catch (Exception e) { b.batchError = "파일 읽기 실패: " + e.Message; return b; }
@@ -98,6 +116,16 @@ namespace StudentMaker.Core
             string ext = Path.GetExtension(path).ToLowerInvariant();
             string fmt = ext == ".json" ? "JSON" : ext == ".txt" || ext == ".tsv" ? "TXT" : ext == ".csv" ? "CSV" : DetectFormat(text);
             return Parse(text, fmt, b, approved);
+        }
+
+        /// <summary>.xlsx 첫 시트를 읽어 TXT/CSV와 같은 표 검증을 거친다. 외부 패키지 없이 XlsxReader로 읽는다.</summary>
+        static ImportBatch ReadXlsx(string path, ImportBatch b, IEnumerable<QuestDef> approved)
+        {
+            b.format = "XLSX";
+            List<List<string>> table;
+            try { table = XlsxReader.ReadFirstSheet(path); }
+            catch (Exception e) { b.batchError = "XLSX 읽기 실패: " + e.Message; return b; }
+            return ParseTable(table, "XLSX", b, approved);
         }
 
         public static ImportBatch ReadText(string text, string sourceType, IEnumerable<QuestDef> approved, bool markSample)
@@ -149,23 +177,44 @@ namespace StudentMaker.Core
                 List<List<string>> table;
                 try { table = SplitDelimited(text, sep); }
                 catch (Exception e) { b.batchError = "구문 오류: " + e.Message; return b; }
-                table = table.Where(r => r.Any(c => !string.IsNullOrWhiteSpace(c))).ToList();
-                if (table.Count == 0) { b.batchError = "헤더가 없습니다."; return b; }
-                var header = table[0].Select(h => h.Trim()).ToList();
-                var missing = RequiredFields.Where(f => !header.Contains(f)).ToList();
-                if (missing.Count > 0) { b.batchError = "헤더 누락: " + string.Join(", ", missing); return b; }
-                int sampleCol = header.IndexOf("sample");
-                for (int i = 1; i < table.Count; i++)
-                {
-                    var d = new Dictionary<string, string>();
-                    for (int c = 0; c < header.Count; c++) d[header[c]] = c < table[i].Count ? table[i][c] : "";
-                    bool sample = sampleCol >= 0 && sampleCol < table[i].Count && table[i][sampleCol].Trim().ToLowerInvariant() == "true";
-                    raw.Add((i + 1, d, sample));
-                }
+                return ParseTable(table, format, b, approved);
             }
 
             if (raw.Count == 0) { b.batchError = "데이터 행이 없습니다 (빈 목록)."; return b; }
+            return Validate(raw, b, approved);
+        }
 
+        /// <summary>행·열 표(TXT/CSV/XLSX 공통)를 가져오기 행으로 바꿔 검증한다. 첫 행은 헤더.</summary>
+        public static ImportBatch ParseTable(List<List<string>> table, string format, ImportBatch b, IEnumerable<QuestDef> approved)
+        {
+            b.format = format;
+            var raw = TableToRaw(table, b);
+            if (raw == null) return b;
+            return Validate(raw, b, approved);
+        }
+
+        static List<(int row, Dictionary<string, string> f, bool sample)> TableToRaw(List<List<string>> table, ImportBatch b)
+        {
+            table = table.Where(r => r.Any(c => !string.IsNullOrWhiteSpace(c))).ToList();
+            if (table.Count == 0) { b.batchError = "헤더가 없습니다."; return null; }
+            var header = table[0].Select(h => h.Trim()).ToList();
+            var missing = RequiredFields.Where(f => !header.Contains(f)).ToList();
+            if (missing.Count > 0) { b.batchError = "헤더 누락: " + string.Join(", ", missing); return null; }
+            var raw = new List<(int row, Dictionary<string, string> f, bool sample)>();
+            int sampleCol = header.IndexOf("sample");
+            for (int i = 1; i < table.Count; i++)
+            {
+                var d = new Dictionary<string, string>();
+                for (int c = 0; c < header.Count; c++) d[header[c]] = c < table[i].Count ? table[i][c] : "";
+                bool sample = sampleCol >= 0 && sampleCol < table[i].Count && table[i][sampleCol].Trim().ToLowerInvariant() == "true";
+                raw.Add((i + 1, d, sample));
+            }
+            if (raw.Count == 0) { b.batchError = "데이터 행이 없습니다 (빈 목록)."; return null; }
+            return raw;
+        }
+
+        static ImportBatch Validate(List<(int row, Dictionary<string, string> f, bool sample)> raw, ImportBatch b, IEnumerable<QuestDef> approved)
+        {
             var approvedIds = new HashSet<string>((approved ?? Enumerable.Empty<QuestDef>()).Select(q => q.id));
             approvedIds.UnionWith(BuiltInSamples().Select(q => q.id));
             var seen = new HashSet<string>();

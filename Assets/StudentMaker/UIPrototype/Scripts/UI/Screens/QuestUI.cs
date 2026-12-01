@@ -13,6 +13,7 @@ namespace StudentMaker.UI
         {
             var p = store.Progress(q.id);
             if (p != null && p.status == QuestStatus.Completed) return "완료" + (string.IsNullOrEmpty(p.form) ? "" : $" ({p.form})");
+            if (p != null && p.status == QuestStatus.Failed) return "실패 (기한 경과)";
             if (p != null && p.status == QuestStatus.Active) return $"진행 중 {p.count}/{p.goalCount}";
             if (Rules.IsExpired(q)) return "만료";
             return "모집 중";

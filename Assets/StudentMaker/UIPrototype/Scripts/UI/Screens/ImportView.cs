@@ -21,7 +21,7 @@ namespace StudentMaker.UI
             var g = body.gameObject.GetComponent<ToggleGroup>() ?? body.gameObject.AddComponent<ToggleGroup>();
             g.allowSwitchOff = false;
             UIKit.ChoiceRow(body, g, "m0", "내장 샘플", "시연용 가상 공지 6행 (오류 예시 포함)", mode == 0, on => { if (on) { mode = 0; Rebuild(); } });
-            UIKit.ChoiceRow(body, g, "m1", "로컬 파일", "TXT(탭 구분)·CSV·JSON(UTF-8, BOM 허용). 경로 입력 또는 내용 붙여넣기", mode == 1, on => { if (on) { mode = 1; Rebuild(); } });
+            UIKit.ChoiceRow(body, g, "m1", "로컬 파일", "TXT(탭 구분)·CSV·JSON(UTF-8, BOM 허용)·XLSX(첫 시트). 경로 입력 또는 내용 붙여넣기", mode == 1, on => { if (on) { mode = 1; Rebuild(); } });
             if (mode == 1)
             {
                 UIKit.Label(body, "파일 경로");
@@ -55,7 +55,7 @@ namespace StudentMaker.UI
             if (mode == 0) b = QuestCatalog.ReadText(QuestCatalog.BuiltInImportSample, "내장 샘플", Store.Root.approvedCatalog, true);
             else if (!string.IsNullOrWhiteSpace(path)) b = QuestCatalog.ReadFile(path, Store.Root.approvedCatalog);
             else b = QuestCatalog.ReadText(paste, "붙여넣기", Store.Root.approvedCatalog, false);
-            if (b.batchError != null) { lastError = b.batchError; Flow.ShowToast("배치 거부: " + b.batchError); }
+            if (b.batchError != null) { lastError = b.batchError; Flow.Staging = null; Flow.ShowToast("배치 거부: " + b.batchError); }   // 실패한 읽기는 이전 목록을 지운다
             else { lastError = null; Flow.Staging = b; Flow.ShowToast($"{b.rows.Count}행을 읽었습니다. 검토하세요."); }
             Rebuild();
         }
