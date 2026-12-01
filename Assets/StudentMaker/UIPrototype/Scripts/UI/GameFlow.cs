@@ -417,11 +417,14 @@ namespace StudentMaker.UI
             int disp = DisplayIndexOf(s);
             modal.Open("환경 설정", bodyRoot =>
             {
+                // 토글 그룹은 매번 새 자식 오브젝트에 만든다. 모달 body는 재사용되어 두 번째 열기에서 AddComponent가 null을 반환한다.
                 UIKit.Text(bodyRoot, "글자 크기", UIKit.BodySize, UIKit.TitleC, true);
-                var g = bodyRoot.gameObject.AddComponent<ToggleGroup>();
+                var fontBox = UIKit.Rect("FontGroup", bodyRoot);
+                UIKit.VStack(fontBox, UIKit.RowGap);
+                var g = fontBox.gameObject.AddComponent<ToggleGroup>();
                 g.allowSwitchOff = false;
-                UIKit.ChoiceRow(bodyRoot, g, "font100", "100% (기본)", null, font == 100, on => { if (on) font = 100; });
-                UIKit.ChoiceRow(bodyRoot, g, "font115", "115% (크게)", null, font == 115, on => { if (on) font = 115; });
+                UIKit.ChoiceRow(fontBox, g, "font100", "100% (기본)", null, font == 100, on => { if (on) font = 100; });
+                UIKit.ChoiceRow(fontBox, g, "font115", "115% (크게)", null, font == 115, on => { if (on) font = 115; });
                 UIKit.Text(bodyRoot, "화면", UIKit.BodySize, UIKit.TitleC, true);
                 var dg = UIKit.Rect("DisplayGroup", bodyRoot);
                 UIKit.VStack(dg, UIKit.RowGap);
