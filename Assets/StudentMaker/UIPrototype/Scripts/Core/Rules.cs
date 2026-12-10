@@ -145,7 +145,7 @@ namespace StudentMaker.Core
             foreach (var c in PortfolioCategories)
             {
                 rep.categoryNames.Add(c);
-                rep.categoryCounts.Add(r.history.Count(h => h.term == term && h.category == c));
+                rep.categoryCounts.Add(r.history.Count(h => h.term == term && (c == "프로젝트" ? h.tag == "프로젝트" : h.category == c)));
             }
             switch (r.goal)
             {

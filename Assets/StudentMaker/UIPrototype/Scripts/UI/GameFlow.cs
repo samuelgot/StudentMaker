@@ -117,7 +117,12 @@ namespace StudentMaker.UI
             go.AddComponent<UnityEngine.InputSystem.UI.InputSystemUIInputModule>();
         }
 
-        void Start() => Show(ScreenId.Title, null, false);
+        void Start()
+        {
+            if (!TitleSceneController.ConsumeStartRequest()) Show(ScreenId.Title, null, false);
+            else if (store.HasRun) ResumeRun();
+            else Show(ScreenId.Admission, null, false);
+        }
 
         void WireShell()
         {

@@ -70,6 +70,8 @@ namespace StudentMaker.UI
         public override void BuildFooter()
         {
             FooterReason(selectedSeq < 0 ? "활동을 선택하면 이력 상세를 볼 수 있습니다." : "");
+            if (C == null && Run?.phase == RunPhase.TermResult)
+                FooterButton("학기 결과", () => Flow.Show(ScreenId.Semester, null, false), false);
             FooterButton("엔딩 도감", () => Flow.Show(ScreenId.Collection), false);
             FooterButton("이력 상세 보기", () => Flow.Show(ScreenId.History, new HistoryView.Focus { run = C, seq = selectedSeq }), true, selectedSeq >= 0);
         }

@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/StudentMaker/UIPrototype/Scenes/Title.unity
+    guid: f57b8f302033a344886fe242a607f884
+  - enabled: 1
     path: Assets/StudentMaker/UIPrototype/Scenes/StudentLifeUI.unity
     guid: 0666f58aa9e714945879b6b1e44d8332
   m_configObjects:

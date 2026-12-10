@@ -14,13 +14,12 @@ namespace StudentMaker.UI
         public override string NavLockReason => "입학 준비 중에는 진행 메뉴가 잠겨 있습니다.";
         public override bool HideStats => true;
 
-        string nameValue = "", majorValue = Rules.GameMajor, nameError;
+        const string DefaultName = "대학생";
+        string nameValue = DefaultName, majorValue = Rules.GameMajor, nameError;
         Goal goal = Goal.Balance;
         GameMode mode = GameMode.Standard;
         TMP_InputField nameField;
         TMP_Text errorText;
-
-        public override void OnShown() { if (nameField) { nameField.Select(); } }
 
         public override void BuildBody()
         {
@@ -61,10 +60,10 @@ namespace StudentMaker.UI
 
         void Submit()
         {
-            var n = (nameValue ?? "").Trim();
-            if (n.Length < 1 || n.Length > 12)
+            var n = string.IsNullOrWhiteSpace(nameValue) ? DefaultName : nameValue.Trim();
+            if (n.Length > 12)
             {
-                nameError = n.Length == 0 ? "이름을 입력하세요. 공백만으로는 만들 수 없습니다." : "이름은 12자 이하로 입력하세요.";
+                nameError = "이름은 12자 이하로 입력하세요.";
                 errorText.text = nameError;
                 nameField.Select();
                 return;
@@ -73,7 +72,7 @@ namespace StudentMaker.UI
             {
                 Flow.Handle(Store.NewRun(n, majorValue, goal, mode), Create, () =>
                 {
-                    nameValue = ""; majorValue = Rules.GameMajor; nameError = null;
+                    nameValue = DefaultName; majorValue = Rules.GameMajor; nameError = null;
                     Flow.ClearBack();
                     Flow.Show(ScreenId.Tutorial, null, false);
                 });

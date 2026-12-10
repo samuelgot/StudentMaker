@@ -1,0 +1,83 @@
+[
+  {
+    "name": "study",
+    "path": "C:\\GitHub\\StudentMaker\\docs\\final_presentation\\output\\media\\study.gif",
+    "duration_ms": 4800,
+    "frames": 48,
+    "loop": 0,
+    "source": "C:\\GitHub\\StudentMaker\\docs\\presentation_refresh\\build\\raw_play.mp4",
+    "start": 35.5
+  },
+  {
+    "name": "work",
+    "path": "C:\\GitHub\\StudentMaker\\docs\\final_presentation\\output\\media\\work.gif",
+    "duration_ms": 4800,
+    "frames": 48,
+    "loop": 0,
+    "source": "C:\\GitHub\\StudentMaker\\docs\\presentation_refresh\\build\\raw_play.mp4",
+    "start": 41.7
+  },
+  {
+    "name": "rest",
+    "path": "C:\\GitHub\\StudentMaker\\docs\\final_presentation\\output\\media\\rest.gif",
+    "duration_ms": 4800,
+    "frames": 48,
+    "loop": 0,
+    "source": "C:\\GitHub\\StudentMaker\\docs\\presentation_refresh\\build\\raw_play.mp4",
+    "start": 47.9
+  },
+  {
+    "name": "schedule",
+    "path": "C:\\GitHub\\StudentMaker\\docs\\final_presentation\\output\\media\\schedule.gif",
+    "duration_ms": 4800,
+    "frames": 48,
+    "loop": 0,
+    "source": "C:\\GitHub\\StudentMaker\\docs\\presentation_refresh\\build\\raw_play.mp4",
+    "start": 7.3
+  },
+  {
+    "name": "data_import",
+    "path": "C:\\GitHub\\StudentMaker\\docs\\final_presentation\\output\\media\\data_import.gif",
+    "duration_ms": 8800,
+    "frames": 88,
+    "loop": 0,
+    "source": "C:\\GitHub\\StudentMaker\\docs\\presentation_refresh\\build\\raw_play.mp4",
+    "start": 14.4
+  },
+  {
+    "name": "quests",
+    "path": "C:\\GitHub\\StudentMaker\\docs\\final_presentation\\output\\media\\quests.gif",
+    "duration_ms": 4800,
+    "frames": 48,
+    "loop": 0,
+    "source": "C:\\GitHub\\StudentMaker\\docs\\presentation_refresh\\build\\raw_play.mp4",
+    "start": 28.2
+  },
+  {
+    "name": "career",
+    "path": "C:\\GitHub\\StudentMaker\\docs\\final_presentation\\output\\media\\career.gif",
+    "duration_ms": 4800,
+    "frames": 48,
+    "loop": 0,
+    "source": "C:\\GitHub\\StudentMaker\\docs\\presentation_refresh\\build\\raw_play.mp4",
+    "start": 32.3
+  },
+  {
+    "name": "save_resume",
+    "path": "C:\\GitHub\\StudentMaker\\docs\\final_presentation\\output\\media\\save_resume.gif",
+    "duration_ms": 5800,
+    "frames": 58,
+    "loop": 0,
+    "source": "C:\\GitHub\\StudentMaker\\docs\\presentation_refresh\\build\\raw_play.mp4",
+    "start": 78.5
+  },
+  {
+    "name": "portfolio",
+    "path": "C:\\GitHub\\StudentMaker\\docs\\final_presentation\\output\\media\\portfolio.gif",
+    "duration_ms": 4800,
+    "frames": 48,
+    "loop": 0,
+    "source": "C:\\GitHub\\StudentMaker\\docs\\presentation_refresh\\build\\raw_play.mp4",
+    "start": 68.8
+  }
+]

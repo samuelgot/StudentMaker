@@ -1,0 +1,3 @@
+PASS: title, default admission, tutorial, settings apply, schedule edit/save, TXT/XLSX read/review/approve, duplicate guard, scholarship, team contest, linked quests, career lecture, study/work/rest, history/profile, 16 weekly activities, 7 completed quests, semester report, portfolio filters/details, result reopen, Work24 10 sample records, invalid-row validation, stat recomputation, save/reload/resume.
+PASS: simulated save failure did not exit or alter save; retry saved and requested quit.
+PASS: Play mode stopped; original semester 1 week 4 progress and 10 Work24 records restored.

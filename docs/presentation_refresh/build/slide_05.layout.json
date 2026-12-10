@@ -1,0 +1,9 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/b02fcc","index":4,"layout":{"id":"ly/4z2pgby1","name":"Actual game screen and character"},"backgroundColor":"rgba(248,245,239,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/6lgnmtsr","kind":"textbox","name":"Title","position":{"left":55,"top":72,"width":1170,"height":56},"text":"쉬어 가며 다음 주를 준비하다","style":{"fontSize":40,"typeface":"Malgun Gothic","color":"#173342","bold":true}},
+{"id":"sh/tor6h8ri","kind":"textbox","name":"Subtitle","position":{"left":56,"top":140,"width":1168,"height":40},"text":"체력 +15   스트레스 -12","style":{"fontSize":22.67,"typeface":"Malgun Gothic","color":"#173342"}},
+{"id":"im/1o3a94bu","kind":"image","name":"Actual gameplay screenshot","position":{"left":56,"top":212,"width":824,"height":463.5},"fit":"contain","alt":"실제 Unity 플레이 캡처: rest_result"},
+{"id":"im/mpcripsf","kind":"image","position":{"left":962,"top":397,"width":240,"height":267},"fit":"contain","alt":"게임에서 사용하는 캐릭터 스프라이트"},
+{"id":"sh/up07qd83","kind":"textbox","name":"Panel heading","position":{"left":932,"top":220,"width":310,"height":33},"text":"휴식도 전략","style":{"fontSize":20,"typeface":"Malgun Gothic","color":"#117D73","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/hsr6l8re","kind":"textbox","name":"Feature detail","position":{"left":933,"top":270,"width":307,"height":130},"text":"회복한 상태로\n다음 활동을 준비","style":{"fontSize":18.67,"typeface":"Malgun Gothic","color":"#173342"},"geometry":"rect","lineWidth":0}
+]}

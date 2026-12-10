@@ -1,0 +1,838 @@
+{
+    "runId": "1f1f4a0bd857",
+    "mode": 0,
+    "name": "대학생",
+    "major": "게임공학",
+    "goal": 2,
+    "term": 1,
+    "week": 16,
+    "phase": 3,
+    "tutorialStep": 3,
+    "stats": {
+        "gpa10": 40,
+        "hp": 100,
+        "stress": 0,
+        "money": 460000,
+        "career": 1
+    },
+    "weeklyPlan": [
+        2,
+        1,
+        0,
+        2,
+        5
+    ],
+    "quests": [
+        {
+            "id": "S-SCH01",
+            "status": 2,
+            "count": 1,
+            "goalCount": 1,
+            "goalActivity": 0,
+            "form": "",
+            "acceptedTerm": 1,
+            "acceptedWeek": 1,
+            "completedTerm": 1,
+            "completedWeek": 2,
+            "endedTerm": 0,
+            "endedWeek": 0
+        },
+        {
+            "id": "S-CON01",
+            "status": 2,
+            "count": 3,
+            "goalCount": 3,
+            "goalActivity": 0,
+            "form": "팀",
+            "acceptedTerm": 1,
+            "acceptedWeek": 1,
+            "completedTerm": 1,
+            "completedWeek": 8,
+            "endedTerm": 0,
+            "endedWeek": 0
+        },
+        {
+            "id": "S-ACA01",
+            "status": 2,
+            "count": 1,
+            "goalCount": 1,
+            "goalActivity": 2,
+            "form": "",
+            "acceptedTerm": 1,
+            "acceptedWeek": 1,
+            "completedTerm": 1,
+            "completedWeek": 4,
+            "endedTerm": 0,
+            "endedWeek": 0
+        },
+        {
+            "id": "SM-DEMO-001",
+            "status": 2,
+            "count": 1,
+            "goalCount": 1,
+            "goalActivity": 3,
+            "form": "",
+            "acceptedTerm": 1,
+            "acceptedWeek": 1,
+            "completedTerm": 1,
+            "completedWeek": 1,
+            "endedTerm": 0,
+            "endedWeek": 0
+        },
+        {
+            "id": "SM-DEMO-002",
+            "status": 2,
+            "count": 1,
+            "goalCount": 1,
+            "goalActivity": 0,
+            "form": "",
+            "acceptedTerm": 1,
+            "acceptedWeek": 1,
+            "completedTerm": 1,
+            "completedWeek": 2,
+            "endedTerm": 0,
+            "endedWeek": 0
+        },
+        {
+            "id": "SM-DEMO-003",
+            "status": 2,
+            "count": 3,
+            "goalCount": 3,
+            "goalActivity": 0,
+            "form": "",
+            "acceptedTerm": 1,
+            "acceptedWeek": 1,
+            "completedTerm": 1,
+            "completedWeek": 8,
+            "endedTerm": 0,
+            "endedWeek": 0
+        },
+        {
+            "id": "S-CAR01",
+            "status": 2,
+            "count": 1,
+            "goalCount": 1,
+            "goalActivity": 3,
+            "form": "",
+            "acceptedTerm": 1,
+            "acceptedWeek": 1,
+            "completedTerm": 1,
+            "completedWeek": 1,
+            "endedTerm": 0,
+            "endedWeek": 0
+        }
+    ],
+    "exposedQuestIds": [
+        "S-SCH01",
+        "S-CAR01",
+        "S-CON01",
+        "S-ACA01",
+        "SM-DEMO-001",
+        "SM-DEMO-002",
+        "SM-DEMO-003"
+    ],
+    "history": [
+        {
+            "seq": 1,
+            "kind": 0,
+            "term": 1,
+            "week": 1,
+            "activity": 3,
+            "label": "진로 특강",
+            "resultText": "직무 특강에 참여해 진로 방향을 구체화했다.",
+            "before": {
+                "gpa10": 30,
+                "hp": 100,
+                "stress": 0,
+                "money": 300000,
+                "career": 0
+            },
+            "after": {
+                "gpa10": 30,
+                "hp": 95,
+                "stress": 0,
+                "money": 300000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "진로",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 2,
+            "kind": 1,
+            "term": 1,
+            "week": 1,
+            "activity": 3,
+            "label": "퀘스트 완료",
+            "resultText": "'[가상] 게임 산업 진로 특강' 완료",
+            "before": {
+                "gpa10": 30,
+                "hp": 95,
+                "stress": 0,
+                "money": 300000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 30,
+                "hp": 95,
+                "stress": 0,
+                "money": 300000,
+                "career": 1
+            },
+            "questId": "SM-DEMO-001",
+            "questTitle": "[가상] 게임 산업 진로 특강",
+            "category": "진로",
+            "tag": "프로젝트",
+            "form": ""
+        },
+        {
+            "seq": 3,
+            "kind": 1,
+            "term": 1,
+            "week": 1,
+            "activity": 3,
+            "label": "퀘스트 완료",
+            "resultText": "'게임 기획 직무 특강 (시연용)' 완료",
+            "before": {
+                "gpa10": 30,
+                "hp": 95,
+                "stress": 0,
+                "money": 300000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 30,
+                "hp": 95,
+                "stress": 0,
+                "money": 300000,
+                "career": 1
+            },
+            "questId": "S-CAR01",
+            "questTitle": "게임 기획 직무 특강 (시연용)",
+            "category": "진로",
+            "tag": "프로젝트",
+            "form": ""
+        },
+        {
+            "seq": 4,
+            "kind": 0,
+            "term": 1,
+            "week": 2,
+            "activity": 0,
+            "label": "공부",
+            "resultText": "도서관에서 집중해 공부했고 학점이 올랐다.",
+            "before": {
+                "gpa10": 30,
+                "hp": 95,
+                "stress": 0,
+                "money": 300000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 32,
+                "hp": 85,
+                "stress": 10,
+                "money": 300000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "학업",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 5,
+            "kind": 1,
+            "term": 1,
+            "week": 2,
+            "activity": 0,
+            "label": "퀘스트 완료",
+            "resultText": "'성적 우수 장학금 (시연용)' 완료",
+            "before": {
+                "gpa10": 32,
+                "hp": 85,
+                "stress": 10,
+                "money": 300000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 32,
+                "hp": 85,
+                "stress": 10,
+                "money": 300000,
+                "career": 1
+            },
+            "questId": "S-SCH01",
+            "questTitle": "성적 우수 장학금 (시연용)",
+            "category": "학업",
+            "tag": "장학",
+            "form": ""
+        },
+        {
+            "seq": 6,
+            "kind": 1,
+            "term": 1,
+            "week": 2,
+            "activity": 0,
+            "label": "퀘스트 완료",
+            "resultText": "'[가상] 학업 성장 장학 프로그램' 완료",
+            "before": {
+                "gpa10": 32,
+                "hp": 85,
+                "stress": 10,
+                "money": 300000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 32,
+                "hp": 85,
+                "stress": 10,
+                "money": 300000,
+                "career": 1
+            },
+            "questId": "SM-DEMO-002",
+            "questTitle": "[가상] 학업 성장 장학 프로그램",
+            "category": "학업",
+            "tag": "장학",
+            "form": ""
+        },
+        {
+            "seq": 7,
+            "kind": 0,
+            "term": 1,
+            "week": 3,
+            "activity": 1,
+            "label": "아르바이트",
+            "resultText": "아르바이트로 생활비를 벌었다.",
+            "before": {
+                "gpa10": 32,
+                "hp": 85,
+                "stress": 10,
+                "money": 300000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 32,
+                "hp": 77,
+                "stress": 15,
+                "money": 340000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "비교과",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 8,
+            "kind": 0,
+            "term": 1,
+            "week": 4,
+            "activity": 2,
+            "label": "휴식",
+            "resultText": "충분히 쉬며 몸과 마음을 회복했다.",
+            "before": {
+                "gpa10": 32,
+                "hp": 77,
+                "stress": 15,
+                "money": 340000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 32,
+                "hp": 92,
+                "stress": 3,
+                "money": 340000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 9,
+            "kind": 1,
+            "term": 1,
+            "week": 4,
+            "activity": 2,
+            "label": "퀘스트 완료",
+            "resultText": "'학사 일정 확인 주간 (시연용)' 완료",
+            "before": {
+                "gpa10": 32,
+                "hp": 92,
+                "stress": 3,
+                "money": 340000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 32,
+                "hp": 92,
+                "stress": 3,
+                "money": 340000,
+                "career": 1
+            },
+            "questId": "S-ACA01",
+            "questTitle": "학사 일정 확인 주간 (시연용)",
+            "category": "학업",
+            "tag": "프로젝트",
+            "form": ""
+        },
+        {
+            "seq": 10,
+            "kind": 0,
+            "term": 1,
+            "week": 5,
+            "activity": 0,
+            "label": "공부",
+            "resultText": "도서관에서 집중해 공부했고 학점이 올랐다.",
+            "before": {
+                "gpa10": 32,
+                "hp": 92,
+                "stress": 3,
+                "money": 340000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 34,
+                "hp": 82,
+                "stress": 13,
+                "money": 340000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "학업",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 11,
+            "kind": 0,
+            "term": 1,
+            "week": 6,
+            "activity": 2,
+            "label": "휴식",
+            "resultText": "충분히 쉬며 몸과 마음을 회복했다.",
+            "before": {
+                "gpa10": 34,
+                "hp": 82,
+                "stress": 13,
+                "money": 340000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 34,
+                "hp": 97,
+                "stress": 1,
+                "money": 340000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 12,
+            "kind": 0,
+            "term": 1,
+            "week": 7,
+            "activity": 1,
+            "label": "아르바이트",
+            "resultText": "아르바이트로 생활비를 벌었다.",
+            "before": {
+                "gpa10": 34,
+                "hp": 97,
+                "stress": 1,
+                "money": 340000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 34,
+                "hp": 89,
+                "stress": 6,
+                "money": 380000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "비교과",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 13,
+            "kind": 0,
+            "term": 1,
+            "week": 8,
+            "activity": 0,
+            "label": "공부",
+            "resultText": "도서관에서 집중해 공부했고 학점이 올랐다.",
+            "before": {
+                "gpa10": 34,
+                "hp": 89,
+                "stress": 6,
+                "money": 380000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 36,
+                "hp": 79,
+                "stress": 16,
+                "money": 380000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "학업",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 14,
+            "kind": 1,
+            "term": 1,
+            "week": 8,
+            "activity": 0,
+            "label": "퀘스트 완료",
+            "resultText": "'캠퍼스 창업·게임 공모전 (시연용)' 완료 (팀 참가)",
+            "before": {
+                "gpa10": 36,
+                "hp": 79,
+                "stress": 16,
+                "money": 380000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 36,
+                "hp": 79,
+                "stress": 16,
+                "money": 380000,
+                "career": 1
+            },
+            "questId": "S-CON01",
+            "questTitle": "캠퍼스 창업·게임 공모전 (시연용)",
+            "category": "창업",
+            "tag": "프로젝트",
+            "form": "팀"
+        },
+        {
+            "seq": 15,
+            "kind": 1,
+            "term": 1,
+            "week": 8,
+            "activity": 0,
+            "label": "퀘스트 완료",
+            "resultText": "'[가상] 캠퍼스 아이디어 공모전' 완료",
+            "before": {
+                "gpa10": 36,
+                "hp": 79,
+                "stress": 16,
+                "money": 380000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 36,
+                "hp": 79,
+                "stress": 16,
+                "money": 380000,
+                "career": 1
+            },
+            "questId": "SM-DEMO-003",
+            "questTitle": "[가상] 캠퍼스 아이디어 공모전",
+            "category": "창업",
+            "tag": "프로젝트",
+            "form": ""
+        },
+        {
+            "seq": 16,
+            "kind": 0,
+            "term": 1,
+            "week": 9,
+            "activity": 2,
+            "label": "휴식",
+            "resultText": "충분히 쉬며 몸과 마음을 회복했다.",
+            "before": {
+                "gpa10": 36,
+                "hp": 79,
+                "stress": 16,
+                "money": 380000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 36,
+                "hp": 94,
+                "stress": 4,
+                "money": 380000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 17,
+            "kind": 0,
+            "term": 1,
+            "week": 10,
+            "activity": 0,
+            "label": "공부",
+            "resultText": "도서관에서 집중해 공부했고 학점이 올랐다.",
+            "before": {
+                "gpa10": 36,
+                "hp": 94,
+                "stress": 4,
+                "money": 380000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 38,
+                "hp": 84,
+                "stress": 14,
+                "money": 380000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "학업",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 18,
+            "kind": 0,
+            "term": 1,
+            "week": 11,
+            "activity": 1,
+            "label": "아르바이트",
+            "resultText": "아르바이트로 생활비를 벌었다.",
+            "before": {
+                "gpa10": 38,
+                "hp": 84,
+                "stress": 14,
+                "money": 380000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 38,
+                "hp": 76,
+                "stress": 19,
+                "money": 420000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "비교과",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 19,
+            "kind": 0,
+            "term": 1,
+            "week": 12,
+            "activity": 2,
+            "label": "휴식",
+            "resultText": "충분히 쉬며 몸과 마음을 회복했다.",
+            "before": {
+                "gpa10": 38,
+                "hp": 76,
+                "stress": 19,
+                "money": 420000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 38,
+                "hp": 91,
+                "stress": 7,
+                "money": 420000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 20,
+            "kind": 0,
+            "term": 1,
+            "week": 13,
+            "activity": 0,
+            "label": "공부",
+            "resultText": "도서관에서 집중해 공부했고 학점이 올랐다.",
+            "before": {
+                "gpa10": 38,
+                "hp": 91,
+                "stress": 7,
+                "money": 420000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 40,
+                "hp": 81,
+                "stress": 17,
+                "money": 420000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "학업",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 21,
+            "kind": 0,
+            "term": 1,
+            "week": 14,
+            "activity": 2,
+            "label": "휴식",
+            "resultText": "충분히 쉬며 몸과 마음을 회복했다.",
+            "before": {
+                "gpa10": 40,
+                "hp": 81,
+                "stress": 17,
+                "money": 420000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 40,
+                "hp": 96,
+                "stress": 5,
+                "money": 420000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 22,
+            "kind": 0,
+            "term": 1,
+            "week": 15,
+            "activity": 1,
+            "label": "아르바이트",
+            "resultText": "아르바이트로 생활비를 벌었다.",
+            "before": {
+                "gpa10": 40,
+                "hp": 96,
+                "stress": 5,
+                "money": 420000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 40,
+                "hp": 88,
+                "stress": 10,
+                "money": 460000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "비교과",
+            "tag": "",
+            "form": ""
+        },
+        {
+            "seq": 23,
+            "kind": 0,
+            "term": 1,
+            "week": 16,
+            "activity": 2,
+            "label": "휴식",
+            "resultText": "충분히 쉬며 몸과 마음을 회복했다.",
+            "before": {
+                "gpa10": 40,
+                "hp": 88,
+                "stress": 10,
+                "money": 460000,
+                "career": 1
+            },
+            "after": {
+                "gpa10": 40,
+                "hp": 100,
+                "stress": 0,
+                "money": 460000,
+                "career": 1
+            },
+            "questId": "",
+            "questTitle": "",
+            "category": "",
+            "tag": "",
+            "form": ""
+        }
+    ],
+    "termReports": [
+        {
+            "term": 1,
+            "year": 1,
+            "semester": 1,
+            "avgGpa": 3.5999999046325684,
+            "endHp": 100,
+            "endStress": 0,
+            "endMoney": 460000,
+            "careerThisTerm": 1,
+            "weeks": 16,
+            "categoryNames": [
+                "학업",
+                "비교과",
+                "프로젝트",
+                "수상",
+                "진로",
+                "창업"
+            ],
+            "categoryCounts": [
+                8,
+                4,
+                5,
+                0,
+                3,
+                2
+            ],
+            "goal": 2,
+            "goalMet": true,
+            "goalBasis": "종료 체력 100 (기준 60↑) · 스트레스 0 (기준 50↓)"
+        }
+    ],
+    "hasPending": false,
+    "pending": {
+        "term": 0,
+        "week": 0,
+        "activity": 0,
+        "label": "",
+        "resultText": "",
+        "before": {
+            "gpa10": 0,
+            "hp": 0,
+            "stress": 0,
+            "money": 0,
+            "career": 0
+        },
+        "after": {
+            "gpa10": 0,
+            "hp": 0,
+            "stress": 0,
+            "money": 0,
+            "career": 0
+        },
+        "entrySeqs": [],
+        "completedQuestTitles": []
+    },
+    "nextSeq": 24,
+    "startedAt": "2026-12-10 17:36"
+}

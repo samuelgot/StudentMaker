@@ -1,0 +1,9 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/cmbqen","index":9,"layout":{"id":"ly/4z2pgby1","name":"Actual game screen and character"},"backgroundColor":"rgba(248,245,239,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/wvmxo7ml","kind":"textbox","name":"Title","position":{"left":55,"top":72,"width":1170,"height":56},"text":"한 학기의 성과","style":{"fontSize":40,"typeface":"Malgun Gothic","color":"#173342","bold":true}},
+{"id":"sh/vutgf2lg","kind":"textbox","name":"Subtitle","position":{"left":56,"top":140,"width":1168,"height":40},"text":"1학년 1학기 16주를 마치고 학점과 생활 상태를 정산합니다","style":{"fontSize":22.67,"typeface":"Malgun Gothic","color":"#173342"}},
+{"id":"im/zyh0nexw","kind":"image","name":"Actual gameplay screenshot","position":{"left":56,"top":212,"width":824,"height":463.5},"fit":"contain","alt":"실제 Unity 플레이 캡처: semester"},
+{"id":"im/83q103et","kind":"image","position":{"left":962,"top":397,"width":240,"height":267},"fit":"contain","alt":"게임에서 사용하는 캐릭터 스프라이트"},
+{"id":"sh/kjmxsrmx","kind":"textbox","name":"Panel heading","position":{"left":932,"top":220,"width":310,"height":33},"text":"평균 학점 3.6 / 4.5","style":{"fontSize":20,"typeface":"Malgun Gothic","color":"#117D73","bold":true},"geometry":"rect","lineWidth":0},
+{"id":"sh/jidgjmlc","kind":"textbox","name":"Feature detail","position":{"left":933,"top":270,"width":307,"height":130},"text":"체력 100\n스트레스 0\n자금 460,000원\n진로역량 1","style":{"fontSize":18.67,"typeface":"Malgun Gothic","color":"#173342"},"geometry":"rect","lineWidth":0}
+]}

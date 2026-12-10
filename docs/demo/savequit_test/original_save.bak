@@ -1,0 +1,535 @@
+{
+    "schemaVersion": 1,
+    "hasCurrent": true,
+    "current": {
+        "runId": "5cf3eb4d1cec",
+        "mode": 0,
+        "name": "fgfgf",
+        "major": "게임공학",
+        "goal": 2,
+        "term": 1,
+        "week": 4,
+        "phase": 1,
+        "tutorialStep": 3,
+        "stats": {
+            "gpa10": 32,
+            "hp": 97,
+            "stress": 3,
+            "money": 340000,
+            "career": 0
+        },
+        "weeklyPlan": [
+            0,
+            1,
+            0,
+            2,
+            5
+        ],
+        "quests": [],
+        "exposedQuestIds": [],
+        "history": [
+            {
+                "seq": 1,
+                "kind": 0,
+                "term": 1,
+                "week": 1,
+                "activity": 0,
+                "label": "공부",
+                "resultText": "도서관에서 집중해 공부했고 학점이 올랐다.",
+                "before": {
+                    "gpa10": 30,
+                    "hp": 100,
+                    "stress": 0,
+                    "money": 300000,
+                    "career": 0
+                },
+                "after": {
+                    "gpa10": 32,
+                    "hp": 90,
+                    "stress": 10,
+                    "money": 300000,
+                    "career": 0
+                },
+                "questId": "",
+                "questTitle": "",
+                "category": "학업",
+                "tag": "",
+                "form": ""
+            },
+            {
+                "seq": 2,
+                "kind": 0,
+                "term": 1,
+                "week": 2,
+                "activity": 1,
+                "label": "아르바이트",
+                "resultText": "아르바이트로 생활비를 벌었다.",
+                "before": {
+                    "gpa10": 32,
+                    "hp": 90,
+                    "stress": 10,
+                    "money": 300000,
+                    "career": 0
+                },
+                "after": {
+                    "gpa10": 32,
+                    "hp": 82,
+                    "stress": 15,
+                    "money": 340000,
+                    "career": 0
+                },
+                "questId": "",
+                "questTitle": "",
+                "category": "비교과",
+                "tag": "",
+                "form": ""
+            },
+            {
+                "seq": 3,
+                "kind": 0,
+                "term": 1,
+                "week": 3,
+                "activity": 2,
+                "label": "휴식",
+                "resultText": "충분히 쉬며 몸과 마음을 회복했다.",
+                "before": {
+                    "gpa10": 32,
+                    "hp": 82,
+                    "stress": 15,
+                    "money": 340000,
+                    "career": 0
+                },
+                "after": {
+                    "gpa10": 32,
+                    "hp": 97,
+                    "stress": 3,
+                    "money": 340000,
+                    "career": 0
+                },
+                "questId": "",
+                "questTitle": "",
+                "category": "",
+                "tag": "",
+                "form": ""
+            }
+        ],
+        "termReports": [],
+        "hasPending": false,
+        "pending": {
+            "term": 0,
+            "week": 0,
+            "activity": 0,
+            "label": "",
+            "resultText": "",
+            "before": {
+                "gpa10": 0,
+                "hp": 0,
+                "stress": 0,
+                "money": 0,
+                "career": 0
+            },
+            "after": {
+                "gpa10": 0,
+                "hp": 0,
+                "stress": 0,
+                "money": 0,
+                "career": 0
+            },
+            "entrySeqs": [],
+            "completedQuestTitles": []
+        },
+        "nextSeq": 4,
+        "startedAt": "2026-12-08 13:41"
+    },
+    "completed": [
+        {
+            "runId": "45088b9b401b",
+            "mode": 1,
+            "name": "..",
+            "major": "게임공학",
+            "goal": 2,
+            "endingId": 1,
+            "firstUnlock": true,
+            "finalGpa10": 33,
+            "hp": 71,
+            "stress": 23,
+            "money": 420000,
+            "career": 0,
+            "questsCompleted": 0,
+            "questsExposed": 0,
+            "activityCount": 6,
+            "termCount": 2,
+            "completedAt": "2026-12-01 13:23",
+            "termReports": [
+                {
+                    "term": 1,
+                    "year": 1,
+                    "semester": 1,
+                    "avgGpa": 3.200000047683716,
+                    "endHp": 97,
+                    "endStress": 3,
+                    "endMoney": 340000,
+                    "careerThisTerm": 0,
+                    "weeks": 3,
+                    "categoryNames": [
+                        "학업",
+                        "비교과",
+                        "프로젝트",
+                        "수상",
+                        "진로",
+                        "창업"
+                    ],
+                    "categoryCounts": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "goal": 2,
+                    "goalMet": true,
+                    "goalBasis": "종료 체력 97 (기준 60↑) · 스트레스 3 (기준 50↓)"
+                },
+                {
+                    "term": 2,
+                    "year": 1,
+                    "semester": 2,
+                    "avgGpa": 3.299999952316284,
+                    "endHp": 71,
+                    "endStress": 23,
+                    "endMoney": 420000,
+                    "careerThisTerm": 0,
+                    "weeks": 3,
+                    "categoryNames": [
+                        "학업",
+                        "비교과",
+                        "프로젝트",
+                        "수상",
+                        "진로",
+                        "창업"
+                    ],
+                    "categoryCounts": [
+                        1,
+                        2,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "goal": 2,
+                    "goalMet": true,
+                    "goalBasis": "종료 체력 71 (기준 60↑) · 스트레스 23 (기준 50↓)"
+                }
+            ],
+            "history": [
+                {
+                    "seq": 1,
+                    "kind": 0,
+                    "term": 1,
+                    "week": 1,
+                    "activity": 0,
+                    "label": "공부",
+                    "resultText": "도서관에서 집중해 공부했고 학점이 올랐다.",
+                    "before": {
+                        "gpa10": 30,
+                        "hp": 100,
+                        "stress": 0,
+                        "money": 300000,
+                        "career": 0
+                    },
+                    "after": {
+                        "gpa10": 32,
+                        "hp": 90,
+                        "stress": 10,
+                        "money": 300000,
+                        "career": 0
+                    },
+                    "questId": "",
+                    "questTitle": "",
+                    "category": "학업",
+                    "tag": "",
+                    "form": ""
+                },
+                {
+                    "seq": 2,
+                    "kind": 0,
+                    "term": 1,
+                    "week": 2,
+                    "activity": 1,
+                    "label": "아르바이트",
+                    "resultText": "아르바이트로 생활비를 벌었다.",
+                    "before": {
+                        "gpa10": 32,
+                        "hp": 90,
+                        "stress": 10,
+                        "money": 300000,
+                        "career": 0
+                    },
+                    "after": {
+                        "gpa10": 32,
+                        "hp": 82,
+                        "stress": 15,
+                        "money": 340000,
+                        "career": 0
+                    },
+                    "questId": "",
+                    "questTitle": "",
+                    "category": "비교과",
+                    "tag": "",
+                    "form": ""
+                },
+                {
+                    "seq": 3,
+                    "kind": 0,
+                    "term": 1,
+                    "week": 3,
+                    "activity": 2,
+                    "label": "휴식",
+                    "resultText": "충분히 쉬며 몸과 마음을 회복했다.",
+                    "before": {
+                        "gpa10": 32,
+                        "hp": 82,
+                        "stress": 15,
+                        "money": 340000,
+                        "career": 0
+                    },
+                    "after": {
+                        "gpa10": 32,
+                        "hp": 97,
+                        "stress": 3,
+                        "money": 340000,
+                        "career": 0
+                    },
+                    "questId": "",
+                    "questTitle": "",
+                    "category": "",
+                    "tag": "",
+                    "form": ""
+                },
+                {
+                    "seq": 4,
+                    "kind": 0,
+                    "term": 2,
+                    "week": 1,
+                    "activity": 1,
+                    "label": "아르바이트",
+                    "resultText": "아르바이트로 생활비를 벌었다.",
+                    "before": {
+                        "gpa10": 32,
+                        "hp": 97,
+                        "stress": 3,
+                        "money": 340000,
+                        "career": 0
+                    },
+                    "after": {
+                        "gpa10": 32,
+                        "hp": 89,
+                        "stress": 8,
+                        "money": 380000,
+                        "career": 0
+                    },
+                    "questId": "",
+                    "questTitle": "",
+                    "category": "비교과",
+                    "tag": "",
+                    "form": ""
+                },
+                {
+                    "seq": 5,
+                    "kind": 0,
+                    "term": 2,
+                    "week": 2,
+                    "activity": 0,
+                    "label": "공부",
+                    "resultText": "도서관에서 집중해 공부했고 학점이 올랐다.",
+                    "before": {
+                        "gpa10": 32,
+                        "hp": 89,
+                        "stress": 8,
+                        "money": 380000,
+                        "career": 0
+                    },
+                    "after": {
+                        "gpa10": 34,
+                        "hp": 79,
+                        "stress": 18,
+                        "money": 380000,
+                        "career": 0
+                    },
+                    "questId": "",
+                    "questTitle": "",
+                    "category": "학업",
+                    "tag": "",
+                    "form": ""
+                },
+                {
+                    "seq": 6,
+                    "kind": 0,
+                    "term": 2,
+                    "week": 3,
+                    "activity": 1,
+                    "label": "아르바이트",
+                    "resultText": "아르바이트로 생활비를 벌었다.",
+                    "before": {
+                        "gpa10": 34,
+                        "hp": 79,
+                        "stress": 18,
+                        "money": 380000,
+                        "career": 0
+                    },
+                    "after": {
+                        "gpa10": 34,
+                        "hp": 71,
+                        "stress": 23,
+                        "money": 420000,
+                        "career": 0
+                    },
+                    "questId": "",
+                    "questTitle": "",
+                    "category": "비교과",
+                    "tag": "",
+                    "form": ""
+                }
+            ]
+        }
+    ],
+    "approvedCatalog": [
+        {
+            "id": "W24-20261210-001",
+            "title": "평생월급프로젝트",
+            "category": "취업",
+            "audience": "일반 구직자, 국민취업지원제도 참여자, 실업급여 수급자, 이직 및 전직 예정자 등",
+            "deadline": "2026-12-10",
+            "sourceName": "고용24 / 고양고용센터",
+            "sourceUrl": "https://www.work24.go.kr/cm/f/e/0100/empPrgSrchMain.do?resultCnt=10&pageIndex=1&currentPageNo=1#none",
+            "goalActivity": "career",
+            "goalCount": 1,
+            "sample": true,
+            "kind": 3,
+            "approvedDate": "2026-12-10",
+            "description": "일반 구직자, 국민취업지원제도 참여자, 실업급여 수급자, 이직 및 전직 예정자 등 대상. 진로 특강 1회로 목표를 달성합니다."
+        },
+        {
+            "id": "W24-20261210-002",
+            "title": "대인관계의 기술",
+            "category": "취업",
+            "audience": "실업급여수급자, 국민취업지원제도참여자, 일반구직자 등",
+            "deadline": "2026-12-11",
+            "sourceName": "고용24 / 울산고용센터",
+            "sourceUrl": "https://www.work24.go.kr/cm/f/e/0100/empPrgSrchMain.do?resultCnt=10&pageIndex=1&currentPageNo=1#none",
+            "goalActivity": "career",
+            "goalCount": 1,
+            "sample": true,
+            "kind": 3,
+            "approvedDate": "2026-12-10",
+            "description": "실업급여수급자, 국민취업지원제도참여자, 일반구직자 등 대상. 진로 특강 1회로 목표를 달성합니다."
+        },
+        {
+            "id": "W24-20261210-003",
+            "title": "알수록 든든한 신용관리",
+            "category": "취업",
+            "audience": "[관내 거주자만 가능] 구직에 필요한 정보를 습득하고자 하는 구직자",
+            "deadline": "2026-12-11",
+            "sourceName": "고용24 / 청주고용센터",
+            "sourceUrl": "https://www.work24.go.kr/cm/f/e/0100/empPrgSrchMain.do?resultCnt=10&pageIndex=1&currentPageNo=1#none",
+            "goalActivity": "career",
+            "goalCount": 1,
+            "sample": true,
+            "kind": 3,
+            "approvedDate": "2026-12-10",
+            "description": "[관내 거주자만 가능] 구직에 필요한 정보를 습득하고자 하는 구직자 대상. 진로 특강 1회로 목표를 달성합니다."
+        },
+        {
+            "id": "W24-20261210-004",
+            "title": "정신건강특강",
+            "category": "취업",
+            "audience": "원문 미기재 (검토 필요)",
+            "deadline": "2026-12-11",
+            "sourceName": "고용24 / 동두천고용센터",
+            "sourceUrl": "https://www.work24.go.kr/cm/f/e/0100/empPrgSrchMain.do?resultCnt=10&pageIndex=1&currentPageNo=1#none",
+            "goalActivity": "career",
+            "goalCount": 1,
+            "sample": true,
+            "kind": 3,
+            "approvedDate": "2026-12-10",
+            "description": "원문 미기재 (검토 필요) 대상. 진로 특강 1회로 목표를 달성합니다."
+        },
+        {
+            "id": "W24-20261210-005",
+            "title": "취업 성공을 부르는 시간관리",
+            "category": "취업",
+            "audience": "성별, 연령 무관",
+            "deadline": "2026-12-11",
+            "sourceName": "고용24 / 시흥고용센터",
+            "sourceUrl": "https://www.work24.go.kr/cm/f/e/0100/empPrgSrchMain.do?resultCnt=10&pageIndex=1&currentPageNo=1#none",
+            "goalActivity": "career",
+            "goalCount": 1,
+            "sample": true,
+            "kind": 3,
+            "approvedDate": "2026-12-10",
+            "description": "성별, 연령 무관 대상. 진로 특강 1회로 목표를 달성합니다."
+        },
+        {
+            "id": "W24-20261210-006",
+            "title": "취업으로 가는 길 고용24",
+            "category": "취업",
+            "audience": "고용24 활용이 어려운 구직자",
+            "deadline": "2026-12-11",
+            "sourceName": "고용24 / 거제고용센터",
+            "sourceUrl": "https://www.work24.go.kr/cm/f/e/0100/empPrgSrchMain.do?resultCnt=10&pageIndex=1&currentPageNo=1#none",
+            "goalActivity": "career",
+            "goalCount": 1,
+            "sample": true,
+            "kind": 3,
+            "approvedDate": "2026-12-10",
+            "description": "고용24 활용이 어려운 구직자 대상. 진로 특강 1회로 목표를 달성합니다."
+        },
+        {
+            "id": "W24-20261210-007",
+            "title": "나의 신용관리",
+            "category": "취업",
+            "audience": "일반구직자, 실업급여 수급자, 국민취업지원제도 참여자 등",
+            "deadline": "2026-12-14",
+            "sourceName": "고용24 / 의왕고용센터",
+            "sourceUrl": "https://www.work24.go.kr/cm/f/e/0100/empPrgSrchMain.do?resultCnt=10&pageIndex=1&currentPageNo=1#none",
+            "goalActivity": "career",
+            "goalCount": 1,
+            "sample": true,
+            "kind": 3,
+            "approvedDate": "2026-12-10",
+            "description": "일반구직자, 실업급여 수급자, 국민취업지원제도 참여자 등 대상. 진로 특강 1회로 목표를 달성합니다."
+        },
+        {
+            "id": "W24-20261210-008",
+            "title": "재취업자 구직서류 작성법",
+            "category": "취업",
+            "audience": "원문 미기재 (검토 필요)",
+            "deadline": "2026-12-14",
+            "sourceName": "고용24 / 보령고용센터",
+            "sourceUrl": "https://www.work24.go.kr/cm/f/e/0100/empPrgSrchMain.do?resultCnt=10&pageIndex=1&currentPageNo=1#none",
+            "goalActivity": "career",
+            "goalCount": 1,
+            "sample": true,
+            "kind": 3,
+            "approvedDate": "2026-12-10",
+            "description": "원문 미기재 (검토 필요) 대상. 진로 특강 1회로 목표를 달성합니다."
+        },
+        {
+            "id": "W24-20261210-009",
+            "title": "구직자를 위한 신용관리 방법",
+            "category": "취업",
+            "audience": "［연령 제한 없음］실업급여 수급자, 국민취업지원제도 참여자, 구직자, 재직자 등",
+            "deadline": "2026-12-15",
+            "sourceName": "고용24 / 진주고용센터",
+            "sourceUrl": "https://www.work24.go.kr/cm/f/e/0100/empPrgSrchMain.do?resultCnt=10&pageIndex=1&currentPageNo=1#none",
+            "goalActivity": "career",
+            "goalCount": 1,
+            "sample": true,
+            "kind": 3,
+            "approvedDate": "2026-12-10",
+            "description": "［연령 제한 없음］실업급여 수급자, 국민취업지원제도 참여자, 구직자, 재직자 등 대상. 진로 특강 1회로 목표를 달성합니다."
+        }
+    ],
+    "savedAt": "2026-12-10 18:03:21"
+}

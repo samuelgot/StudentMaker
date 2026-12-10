@@ -36,6 +36,8 @@ namespace StudentMaker.Core
             Changed?.Invoke();
         }
 
+        public OpResult SaveCurrent() => Transact(() => Run != null || Reject("저장할 진행 중인 회차가 없습니다."));
+
         OpResult Transact(Func<bool> mutate)
         {
             string snapshot = JsonUtility.ToJson(Root);
