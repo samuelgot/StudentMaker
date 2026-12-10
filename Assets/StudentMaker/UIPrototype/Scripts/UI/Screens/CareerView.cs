@@ -12,7 +12,7 @@ namespace StudentMaker.UI
         public override string Heading => "진로 특강";
         int choice = -1;
         QuestDef Q => Payload as QuestDef ?? Store.Catalog.Find(QuestCatalog.SampleCareerId);
-        public override void OnShown() { choice = -1; RefreshSide(); }
+        public override void OnShown() { choice = -1; Rebuild(); }   // 이전 선택이 화면에 남지 않게 본문까지 다시 그린다
 
         string Block()
         {

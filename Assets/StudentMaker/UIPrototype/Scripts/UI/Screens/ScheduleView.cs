@@ -46,7 +46,7 @@ namespace StudentMaker.UI
             UIKit.Text(body, "퀘스트 마감 일정 (실제 날짜 기준)", UIKit.BodySize, UIKit.TitleC, true);
             if (Run != null) UIKit.Text(body, $"현재 게임 시점: {Rules.TermLabel(Run.term)} {Run.week}주차 · 마감은 실제 날짜(한국 시간)로 판정합니다.", UIKit.SubSize, UIKit.Muted);
             if (quests.Count == 0) { UIKit.Text(body, "표시할 마감 일정이 없습니다.", UIKit.SubSize, UIKit.Muted); return; }
-            var w = new float[] { -2.4f, 190, 190 };
+            var w = new float[] { -2.2f, 300, 190 };   // 마감일·D-day가 한 줄에 들어가도록
             UIKit.DataRow(body, "dl_hdr", new[] { "제목", "마감일 · 남은 기간", "상태" }, w, null, false, true);
             foreach (var q in quests)
             {

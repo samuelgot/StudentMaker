@@ -12,7 +12,7 @@ namespace StudentMaker.UI
         public override string Heading => "출처·기한 검증 (관리자)";
         bool checkedSource;
         QuestCatalog.ImportRow Row => Payload as QuestCatalog.ImportRow;
-        public override void OnShown() { checkedSource = false; RefreshSide(); }
+        public override void OnShown() { checkedSource = false; Rebuild(); }   // 본문(체크박스)까지 다시 그려 이전 행의 체크 상태가 남지 않게 한다
 
         public override void BuildBody()
         {

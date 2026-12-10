@@ -1,0 +1,4 @@
+﻿id	title	category	audience	deadline	sourceName	sourceUrl	goalActivity	goalCount
+SM-DEMO-001	[가상] 게임 산업 진로 특강	취업	전 학년 재학생	2027-12-31	가상대학교 진로취업센터	https://example.org/studentmaker/001	career	1
+SM-DEMO-002	[가상] 학업 성장 장학 프로그램	장학	재학생	2027-12-31	가상대학교 학생지원팀	https://example.org/studentmaker/002	study	1
+SM-DEMO-003	[가상] 캠퍼스 아이디어 공모전	창업	재학생 개인 또는 팀	2027-12-31	가상대학교 창업교육센터	https://example.org/studentmaker/003	study	3

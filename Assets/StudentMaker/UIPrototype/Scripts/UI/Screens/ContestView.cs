@@ -13,7 +13,7 @@ namespace StudentMaker.UI
         int choice = -1;
         QuestDef Q => Payload as QuestDef ?? Store.Catalog.Find(QuestCatalog.SampleContestId);
         static readonly string[] Forms = { "팀", "개인" };
-        public override void OnShown() { choice = -1; RefreshSide(); }
+        public override void OnShown() { choice = -1; Rebuild(); }   // 이전 선택이 화면에 남지 않게 본문까지 다시 그린다
 
         public override void BuildBody()
         {

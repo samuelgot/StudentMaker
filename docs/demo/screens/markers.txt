@@ -1,0 +1,21 @@
+5	01_title	타이틀 화면
+38	02_admission	입학 준비 (이름·목표·모드)
+58	03_tutorial	첫 주 튜토리얼
+87	04_week	주간 메인 (활동 선택)
+106	05_import	데이터 관리 (관리자 모드)
+124	06_import_txt_path	TXT 파일 경로 입력
+136	07_import_txt_read	TXT 읽기 결과 (3행)
+156	08_review_txt	검토 화면 (3건 검토 대기)
+183	09_verify	출처·기한 검증 (원문 대조 확인)
+207	10_approved_txt	승인 완료 (SM-DEMO-001)
+247	11_import_xlsx_read	XLSX 읽기 결과
+265	12_review_xlsx	XLSX 검토 (001은 이미 승인된 중복 ID)
+337	13_review_all_approved	검토 화면 (승인됨 표시)
+349	14_quests	학생지원 활동 목록 (승인된 공고 반영)
+377	15_quest_detail	퀘스트 상세 (분류·대상·기한·목표·출처)
+423	16_quests_accepted	수락 후 목록 (진행 중 0/3, 0/1)
+449	17_week_select	공부 선택 (예상 변화 표시)
+463	18_outcome	선택 결과 (퀘스트 완료 · 공부 애니메이션)
+508	19_schedule_deadlines	일정표 · 퀘스트 마감 일정 (실제 날짜 기준)
+533	20_quests_progress	퀘스트 진행 상태 (완료 · 진행 중 1/3)
+568	21_quit_confirm	종료 확인
