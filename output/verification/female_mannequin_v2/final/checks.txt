@@ -1,0 +1,105 @@
+PASS idle complete visible frame without body slicing
+PASS idle loads mannequin-derived action sheet
+PASS idle no stitched body renderer
+PASS idle frame 0 fixed registered origin and scale
+PASS idle frame 0 intact equal-sized centered frame
+PASS idle frame 1 fixed registered origin and scale
+PASS idle frame 1 intact equal-sized centered frame
+PASS idle frame 2 fixed registered origin and scale
+PASS idle frame 2 intact equal-sized centered frame
+PASS idle frame 3 fixed registered origin and scale
+PASS idle frame 3 intact equal-sized centered frame
+PASS idle actual frame progression
+PASS study complete visible frame without body slicing
+PASS study loads mannequin-derived action sheet
+PASS study no stitched body renderer
+PASS study frame 0 fixed registered origin and scale
+PASS study frame 0 intact equal-sized centered frame
+PASS study frame 1 fixed registered origin and scale
+PASS study frame 1 intact equal-sized centered frame
+PASS study frame 2 fixed registered origin and scale
+PASS study frame 2 intact equal-sized centered frame
+PASS study frame 3 fixed registered origin and scale
+PASS study frame 3 intact equal-sized centered frame
+PASS study actual frame progression
+PASS work complete visible frame without body slicing
+PASS work loads mannequin-derived action sheet
+PASS work no stitched body renderer
+PASS work frame 0 fixed registered origin and scale
+PASS work frame 0 intact equal-sized centered frame
+PASS work frame 1 fixed registered origin and scale
+PASS work frame 1 intact equal-sized centered frame
+PASS work frame 2 fixed registered origin and scale
+PASS work frame 2 intact equal-sized centered frame
+PASS work frame 3 fixed registered origin and scale
+PASS work frame 3 intact equal-sized centered frame
+PASS work actual frame progression
+PASS rest complete visible frame without body slicing
+PASS rest loads mannequin-derived action sheet
+PASS rest no stitched body renderer
+PASS rest frame 0 fixed registered origin and scale
+PASS rest frame 0 intact equal-sized centered frame
+PASS rest frame 1 fixed registered origin and scale
+PASS rest frame 1 intact equal-sized centered frame
+PASS rest frame 2 fixed registered origin and scale
+PASS rest frame 2 intact equal-sized centered frame
+PASS rest frame 3 fixed registered origin and scale
+PASS rest frame 3 intact equal-sized centered frame
+PASS rest actual frame progression
+PASS career complete visible frame without body slicing
+PASS career loads mannequin-derived action sheet
+PASS career no stitched body renderer
+PASS career frame 0 fixed registered origin and scale
+PASS career frame 0 intact equal-sized centered frame
+PASS career frame 1 fixed registered origin and scale
+PASS career frame 1 intact equal-sized centered frame
+PASS career frame 2 fixed registered origin and scale
+PASS career frame 2 intact equal-sized centered frame
+PASS career frame 3 fixed registered origin and scale
+PASS career frame 3 intact equal-sized centered frame
+PASS career actual frame progression
+PASS class complete visible frame without body slicing
+PASS class loads mannequin-derived action sheet
+PASS class no stitched body renderer
+PASS class frame 0 fixed registered origin and scale
+PASS class frame 0 intact equal-sized centered frame
+PASS class frame 1 fixed registered origin and scale
+PASS class frame 1 intact equal-sized centered frame
+PASS class frame 2 fixed registered origin and scale
+PASS class frame 2 intact equal-sized centered frame
+PASS class frame 3 fixed registered origin and scale
+PASS class frame 3 intact equal-sized centered frame
+PASS class actual frame progression
+PASS assignment complete visible frame without body slicing
+PASS assignment loads mannequin-derived action sheet
+PASS assignment no stitched body renderer
+PASS assignment frame 0 fixed registered origin and scale
+PASS assignment frame 0 intact equal-sized centered frame
+PASS assignment frame 1 fixed registered origin and scale
+PASS assignment frame 1 intact equal-sized centered frame
+PASS assignment frame 2 fixed registered origin and scale
+PASS assignment frame 2 intact equal-sized centered frame
+PASS assignment frame 3 fixed registered origin and scale
+PASS assignment frame 3 intact equal-sized centered frame
+PASS assignment actual frame progression
+PASS Male original sheet and playback preserved
+PASS Study result central panel fully transparent
+PASS Study correct result environment
+PASS Study complete central action actor
+PASS Study central actor does not block input
+PASS Study next choice restores white panel
+PASS Work result central panel fully transparent
+PASS Work correct result environment
+PASS Work complete central action actor
+PASS Work central actor does not block input
+PASS Work next choice restores white panel
+PASS Rest result central panel fully transparent
+PASS Rest correct result environment
+PASS Rest complete central action actor
+PASS Rest central actor does not block input
+PASS Rest next choice restores white panel
+PASS Career result central panel fully transparent
+PASS Career correct result environment
+PASS Career complete central action actor
+PASS Career central actor does not block input
+PASS Career next choice restores white panel

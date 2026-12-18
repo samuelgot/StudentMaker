@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 2,
+  "purpose": "Reusable visual references for new characters and actions, not gameplay animation sheets",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "origin": "top-left",
+    "columnViews": [
+      "front",
+      "right-profile",
+      "back"
+    ],
+    "rowRoles": [
+      "neutral-gray-outfit-with-hair",
+      "bald-fully-clothed-base"
+    ]
+  },
+  "templates": [
+    {
+      "id": "male",
+      "file": "male_mannequin.png",
+      "width": 1536,
+      "height": 1024,
+      "cellWidth": 512.0,
+      "cellHeight": 512.0,
+      "gameplayReferenceView": {
+        "column": 1,
+        "row": 1
+      },
+      "format": "RGBA"
+    },
+    {
+      "id": "female",
+      "file": "female_mannequin.png",
+      "width": 1536,
+      "height": 1024,
+      "cellWidth": 512.0,
+      "cellHeight": 512.0,
+      "gameplayReferenceView": {
+        "column": 1,
+        "row": 1
+      },
+      "format": "RGBA"
+    }
+  ],
+  "customizable": [
+    "hairColor",
+    "eyeColor",
+    "hairShape",
+    "skinColor",
+    "outfit"
+  ],
+  "keepFixed": [
+    "head-body proportions",
+    "joint positions",
+    "outline weight",
+    "camera angle",
+    "foot anchor",
+    "frame scale"
+  ],
+  "actionContract": {
+    "framesPerAction": 4,
+    "secondsPerFrame": 0.25,
+    "fixed": [
+      "body",
+      "feet",
+      "desk",
+      "chair",
+      "other stationary props"
+    ],
+    "localMotionOnly": [
+      "hands",
+      "writing tool",
+      "eyelids",
+      "gesture"
+    ],
+    "renderer": "Complete frame only; no rectangular body stitching. Whole-frame anchor offsets in FemaleActivities/registration.json.",
+    "workException": "One complete stationary pose; animate separate brewing effects only."
+  },
+  "sourceCharacterSheets": {
+    "male": "Resources/ActivitySheets/idle_backpack.png",
+    "female": "Resources/ActivitySheets/FemaleActivities/{action}.png"
+  },
+  "requiredWorkflow": [
+    "Generate a NEW character/action mannequin first",
+    "Inspect anatomy and frame registration",
+    "Generate finished character from that mannequin",
+    "Register complete frames to furniture/foot anchors",
+    "Inspect all frames in motion before applying"
+  ],
+  "policy": "Mandatory for every new character and every new action; see /AGENTS.md",
+  "femaleActionTemplates": [
+    {
+      "key": "idle",
+      "template": "Art/CharacterTemplates/FemaleActions/idle.png",
+      "character": "Resources/ActivitySheets/FemaleActivities/idle.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1254,
+      "height": 1254,
+      "frameOrder": [
+        "top-left",
+        "top-right",
+        "bottom-left",
+        "bottom-right"
+      ],
+      "templateSha256": "dd0b2c3367f2ef2a2bbed57c2f319667daf9b36c3af6c78025d7e53142f6f3dc",
+      "characterSha256": "62fe4ea5d29f54cc005ee06a6d4f5a2a686cfb2759b87b71594c4ae6a9ef0824"
+    },
+    {
+      "key": "study",
+      "template": "Art/CharacterTemplates/FemaleActions/study.png",
+      "character": "Resources/ActivitySheets/FemaleActivities/study.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1254,
+      "height": 1254,
+      "frameOrder": [
+        "top-left",
+        "top-right",
+        "bottom-left",
+        "bottom-right"
+      ],
+      "templateSha256": "0e762fc8f7892ed02e2e76f66ef08ab78e02d5d722cd2e2e957ae3838d8e4641",
+      "characterSha256": "a9872aafea234829e87d97150db8833c56756434fd88b98815d37adf2f46457e"
+    },
+    {
+      "key": "work",
+      "template": "Art/CharacterTemplates/FemaleActions/work.png",
+      "character": "Resources/ActivitySheets/FemaleActivities/work.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1254,
+      "height": 1254,
+      "frameOrder": [
+        "top-left",
+        "top-right",
+        "bottom-left",
+        "bottom-right"
+      ],
+      "templateSha256": "c171e8756b36365d60cbe2413ab29b6caefacaba976ff8ff829ccd15207993df",
+      "characterSha256": "c9707c67a64bf03fbb335b715663d61a903204ba6707f79d2696a95be79f157e",
+      "status": "legacy; replaced by workStations"
+    },
+    {
+      "key": "rest",
+      "template": "Art/CharacterTemplates/FemaleActions/rest.png",
+      "character": "Resources/ActivitySheets/FemaleActivities/rest.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1254,
+      "height": 1254,
+      "frameOrder": [
+        "top-left",
+        "top-right",
+        "bottom-left",
+        "bottom-right"
+      ],
+      "templateSha256": "8039131f3ef659ac651e996996add87f4adf0559698fb95713bd8ae2382eb4b1",
+      "characterSha256": "8260e27fb894c9344486e6b2eef4d40c41305915c5919f2719e7dc6be38d00ed"
+    },
+    {
+      "key": "career",
+      "template": "Art/CharacterTemplates/FemaleActions/career.png",
+      "character": "Resources/ActivitySheets/FemaleActivities/career.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1254,
+      "height": 1254,
+      "frameOrder": [
+        "top-left",
+        "top-right",
+        "bottom-left",
+        "bottom-right"
+      ],
+      "templateSha256": "80b4846ff2341432843bab38f325d71b4aaabeba8f2067b753c36ba9817b321c",
+      "characterSha256": "e18347a19d3163e600f7a05aebb205047edb2ccb4060994ffd3e1dc2f165e412"
+    },
+    {
+      "key": "class",
+      "template": "Art/CharacterTemplates/FemaleActions/class.png",
+      "character": "Resources/ActivitySheets/FemaleActivities/class.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1254,
+      "height": 1254,
+      "frameOrder": [
+        "top-left",
+        "top-right",
+        "bottom-left",
+        "bottom-right"
+      ],
+      "templateSha256": "fd45935280fcf3bcce6098aed02241e41616f1471d6f84420a74bcdc3615582d",
+      "characterSha256": "1ec3b383928e0794f58d404c0a88641bc378308ccf46a3b4dc8d045c45b6488b"
+    },
+    {
+      "key": "assignment",
+      "template": "Art/CharacterTemplates/FemaleActions/assignment.png",
+      "character": "Resources/ActivitySheets/FemaleActivities/assignment.png",
+      "columns": 2,
+      "rows": 2,
+      "width": 1254,
+      "height": 1254,
+      "frameOrder": [
+        "top-left",
+        "top-right",
+        "bottom-left",
+        "bottom-right"
+      ],
+      "templateSha256": "e1db26114591a3b6da3606ea32697a1b392e729297a800f01b65a0cc9753a586",
+      "characterSha256": "c8f71c71bd0b67db7def4720abfc9f9488d29e049742ca8b68db03ef1b06efb8"
+    }
+  ],
+  "workStations": {
+    "contract": "immutable complete station pose plus independent steam/coffee effects; four effect steps, no pose frame switching",
+    "templates": [
+      {
+        "gender": "male",
+        "template": "Art/CharacterTemplates/WorkStations/male.png",
+        "asset": "Resources/ActivitySheets/WorkStations/male.png",
+        "templatePrompt": "Use case: identity-preserve. Reference image: existing male college barista animation. Create NEW corrected male action MANNEQUIN MASTER, exactly ONE COMPLETE POSE, not an animation sheet. Single square transparent canvas, clean pixel art like reference. Bald neutral adult student mannequin in gray sweatshirt, gray pants, gray apron, white sneakers, side view facing RIGHT. Standing at LEFT of a rigid wooden cafe counter with espresso machine at right, handle lowered horizontally, right hand resting on machine handle, left hand resting on counter. A cream paper cup stands below machine spout. No other cups above machine, no steam yet. Same chibi proportions as male reference. Continuous natural arms/wrists. Wooden counter has straight rectangular top, solid vertical front, fixed square outline; espresso machine fixed compact silhouette. Whole pose including furniture fits entirely within x=12%-88%, y=7%-94% of square canvas. Ground baseline y94%. This ONE master establishes exact prop geometry for all future frames, not multiple redraws. No perspective shift, no text, no grid, no duplicate figure, no fog, no shadow outside sprite, no glow. True alpha-zero transparency. Hard chunky pixel clusters, navy outline, restricted colors, fully clothed. This template will be used before finishing character appearance.",
+        "characterPrompt": "Use case: identity-preserve. EDIT TARGET image1 corrected male barista MANNEQUIN MASTER. Image2 is existing male barista identity. Produce final male college student cafe work master as exactly ONE COMPLETE STATIONARY POSE on same square transparent canvas, NOT an animation sheet. Preserve image1 whole counter, machine, cup, arm and body pose, scale, baseline and layout. Replace bald head with existing male short tousled dark hair, male student face. Muted teal hoodie with white drawstrings, blue jeans, gray-white sneakers, gray-brown work apron. Match existing game chibi pixel style and identity from image2. Right hand rests on lowered horizontal espresso handle, left hand on counter. Cream paper cup under spout. Continuous natural wrists and arms. No steam, no coffee stream outside cup yet (these will be separate runtime effects). Single intact fully rendered figure and rigid counter/machine, no multiple frames, no body patches. Preserve transparent alpha zero outside subject. Crisp chunky pixels/navy outline/restrained palette. No labels, grid, fog, glow, external shadow, background or extra objects.",
+        "templateSha256": "2553fd8f98eaf5177c504374c56727b7b75f62d0f0b69a2bfe6a37c61d7a184f",
+        "assetSha256": "65554305755936d9f3a089d361e49d27c185a767082a072aad83fd77382dd463",
+        "templateReferences": [
+          "Resources/ActivitySheets/work.png"
+        ],
+        "characterReferences": [
+          "Art/CharacterTemplates/WorkStations/male.png",
+          "Resources/ActivitySheets/work.png"
+        ]
+      },
+      {
+        "gender": "female",
+        "template": "Art/CharacterTemplates/WorkStations/female.png",
+        "asset": "Resources/ActivitySheets/WorkStations/female.png",
+        "templatePrompt": "Use case: identity-preserve. Reference image: existing female college barista animation. Create NEW corrected female action MANNEQUIN MASTER, exactly ONE COMPLETE POSE, not an animation sheet. Single square transparent canvas, clean pixel art like reference. Bald neutral adult student mannequin in gray sweatshirt, gray pants, gray apron, white sneakers, side view facing RIGHT. Standing at LEFT of a rigid wooden cafe counter with espresso machine at right, handle lowered horizontally, right hand resting on machine handle, left hand resting on counter. A cream paper cup stands below machine spout. No other cups above machine, no steam yet. Same chibi proportions as male reference. Continuous natural arms/wrists. Wooden counter has straight rectangular top, solid vertical front, fixed square outline; espresso machine fixed compact silhouette. Whole pose including furniture fits entirely within x=12%-88%, y=7%-94% of square canvas. Ground baseline y94%. This ONE master establishes exact prop geometry for all future frames, not multiple redraws. No perspective shift, no text, no grid, no duplicate figure, no fog, no shadow outside sprite, no glow. True alpha-zero transparency. Hard chunky pixel clusters, navy outline, restricted colors, fully clothed. This template will be used before finishing character appearance.",
+        "characterPrompt": "Use case: identity-preserve. EDIT TARGET image1 corrected female barista MANNEQUIN MASTER. Image2 is existing female college student identity. Produce final female college student cafe work master as exactly ONE COMPLETE STATIONARY POSE on same square transparent canvas, NOT an animation sheet. Preserve image1 whole counter, machine, cup, arm and body pose, scale, baseline and layout. Replace bald head with existing female shoulder-length charcoal hair, female student face. Muted teal hoodie with white drawstrings, blue jeans, gray-white sneakers, gray-brown work apron. Match existing game chibi pixel style and identity from image2. Right hand rests on lowered horizontal espresso handle, left hand on counter. Cream paper cup under spout. Continuous natural wrists and arms. No steam, no coffee stream outside cup yet (these will be separate runtime effects). Single intact fully rendered figure and rigid counter/machine, no multiple frames, no body patches. Preserve transparent alpha zero outside subject. Crisp chunky pixels/navy outline/restrained palette. No labels, grid, fog, glow, external shadow, background or extra objects.",
+        "templateSha256": "a4f6cd51cbb822334fcad98c081580b2a66622738c67fe7a705c8582687ccda0",
+        "assetSha256": "eeca05df32723b6e3b4aed3409910523c7fb2dc8046d5e1ad08916415e2183fa",
+        "templateReferences": [
+          "Art/CharacterTemplates/FemaleActions/work.png"
+        ],
+        "characterReferences": [
+          "Art/CharacterTemplates/WorkStations/female.png",
+          "Resources/ActivitySheets/FemaleActivities/work.png"
+        ]
+      }
+    ],
+    "effects": {
+      "asset": "Resources/ActivitySheets/WorkStations/steam.png",
+      "prompt": "Use case: stylized-concept. Asset type: single tiny pixel art coffee STEAM effect sprite on true transparent background. One pale warm ivory wisp, two thin curling angular strokes, vertical upward steam shape. Strict 16x24 logical pixel design enlarged nearest-neighbor, crisp square clusters, 3 colors only, no antialiasing. Centered in square canvas with generous transparent padding, visible wisp occupies center 40percent width and 75percent height. No cup, no machine, no character, no furniture, no words, no glow, no gradient, no backdrop, no fog sheet, no shadow. Only this ONE separate steam puff used as a moving overlay on a stationary cafe sprite. True alpha zero outside strokes."
+    },
+    "supersedes": [
+      "Resources/ActivitySheets/work.png",
+      "Resources/ActivitySheets/FemaleActivities/work.png",
+      "Art/CharacterTemplates/FemaleActions/work.png"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+    "screens": [
+        "Title",
+        "Admission",
+        "Tutorial",
+        "Week",
+        "Schedule",
+        "Outcome",
+        "Quests",
+        "Scholarship",
+        "Career",
+        "Contest",
+        "Import",
+        "Review",
+        "Verify",
+        "LinkedQuest",
+        "Semester",
+        "Ending",
+        "Final",
+        "Portfolio",
+        "History",
+        "Collection",
+        "Replay",
+        "Profile",
+        "ResultsIndex",
+        "Settings"
+    ]
+}

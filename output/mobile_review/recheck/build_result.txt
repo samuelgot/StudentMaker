@@ -1,0 +1,5 @@
+Result=Succeeded
+Errors=0
+Warnings=504
+Bytes=331548505
+Output=C:/GitHub/StudentMaker/Builds/Windows_MobileUI/StudentMaker.exe

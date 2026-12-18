@@ -1,0 +1,19 @@
+{
+  "format": "standalone offline HTML; original-resolution lossless still images and original animated GIF data",
+  "documents": [
+    {
+      "file": "에셋_리소스_관리.html",
+      "embeddedImages": 66,
+      "animatedGifEmbeds": 3,
+      "bytes": 62908570,
+      "externalImageSources": 0
+    },
+    {
+      "file": "대학생키우기_기획서.html",
+      "embeddedImages": 41,
+      "animatedGifEmbeds": 3,
+      "bytes": 29658463,
+      "externalImageSources": 0
+    }
+  ]
+}

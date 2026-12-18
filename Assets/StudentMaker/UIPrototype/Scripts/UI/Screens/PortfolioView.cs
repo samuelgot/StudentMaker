@@ -33,12 +33,12 @@ namespace StudentMaker.UI
 
         public override void BuildBody()
         {
-            var tabs = UIKit.Row(body, "Tabs", 8);
+            var tabs = UIKit.HorizontalTabs(body, "Tabs");
             foreach (var f in Filters)
             {
                 var cap = f;
                 var b = UIKit.ActionButton(tabs, f, () => { filter = cap; selectedSeq = -1; Rebuild(); }, filter == f, true, "Tab_" + f);
-                UIKit.LE(b, 56, 56, 100, 100);
+                UIKit.LE(b, 84, 84, 120, 120);
             }
             var list = Source.Where(Match).OrderBy(h => h.seq).ToList();
             if (list.Count == 0) { UIKit.EmptyState(body, filter == "전체" ? "아직 기록된 성과가 없습니다." : $"‘{filter}’ 분야의 기록이 없습니다.", filter == "전체" ? null : "필터 초기화", () => { filter = "전체"; Rebuild(); }); return; }

@@ -1,0 +1,279 @@
+{
+  "documentUpdate": "2026-12-18",
+  "captureDate": "2026-12-16",
+  "build": "Windows_Delivery_20261216",
+  "captures": [
+    {
+      "label": "시작 화면",
+      "path": "media/play_20261218/0.png",
+      "source": "output/release_review/features_take2/f_00006.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "754f6a475ebc651a3dc9f661c0d7d64f67d77cb546a3bd6f1093e0c168f7d510"
+    },
+    {
+      "label": "환경 설정",
+      "path": "media/play_20261218/36.png",
+      "source": "output/release_review/features_take2/f_00042.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "3c8b8f6def19d26dee0c990a126bd412de52b7a0affa3c1f11f05af8ab0673c6"
+    },
+    {
+      "label": "남자 캐릭터 선택",
+      "path": "media/play_20261218/72.png",
+      "source": "output/release_review/features_take2/f_00078.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "757f6ea87405b070a2606c0f96434aa3724b097524fedfc845e488f47466304d"
+    },
+    {
+      "label": "여자 캐릭터 선택",
+      "path": "media/play_20261218/96.png",
+      "source": "output/release_review/features_take2/f_00102.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "92450c97219481b609a38d3fe38ed26288ffba74e0c8ca8cb8d671cd795493c9"
+    },
+    {
+      "label": "튜토리얼",
+      "path": "media/play_20261218/168.png",
+      "source": "output/release_review/features_take2/f_00174.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "e261dfade8df4451c6ac392bb2f65888520365e556385bb58572df7191bca52d"
+    },
+    {
+      "label": "이어하기",
+      "path": "media/play_20261218/2220.png",
+      "source": "output/release_review/features_take2/f_02226.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "8f68f2110c96fc69c9b5a779a453a7fe763122ab48922bb0b2efdef449158876"
+    },
+    {
+      "label": "주간 메인",
+      "path": "media/play_20261218/264.png",
+      "source": "output/release_review/features_take2/f_00270.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "67d725b5a44b1bc51158593a74d1f7053b76257d9ad6ba4240db3b176bed965b"
+    },
+    {
+      "label": "내 정보",
+      "path": "media/play_20261218/420.png",
+      "source": "output/release_review/features_take2/f_00426.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "42e70cb6936196a30c60bce8f016fda9f91b5def21af3bf496d445995a873376"
+    },
+    {
+      "label": "일정표",
+      "path": "media/play_20261218/336.png",
+      "source": "output/release_review/features_take2/f_00342.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "3390bc67632d1f3027094e0c2feb53ddbeb473f6778d0b46095191ef503829dd"
+    },
+    {
+      "label": "글자 크기 115%",
+      "path": "media/play_20261218/456.png",
+      "source": "output/release_review/features_take2/f_00462.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "a53979cb23bea03c90da728e8080eacf81f44bea158e6f53379def91e71c6597"
+    },
+    {
+      "label": "공부 결과",
+      "path": "media/play_20261218/900.png",
+      "source": "output/release_review/features_take2/f_00906.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "045b863c155da1abae44fd3a70c33a1f0b644fc30343f6b99381436e7a676d84"
+    },
+    {
+      "label": "휴식 결과",
+      "path": "media/play_20261218/1416.png",
+      "source": "output/release_review/features_take2/f_01422.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "f2459623d693a4d25dc29d0eb6481a5e708965ce7ec7d314a31d2a0ce283634c"
+    },
+    {
+      "label": "진로 특강",
+      "path": "media/play_20261218/1260.png",
+      "source": "output/release_review/features_take2/f_01266.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "b522f3807ff834050a3347bad13176f533caae1e76c1009cc426d04b86bbd828"
+    },
+    {
+      "label": "진로 특강 결과",
+      "path": "media/play_20261218/1296.png",
+      "source": "output/release_review/features_take2/f_01302.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "ffc1a7fca57a39a6aed94b272f156d8e25e55e28779404a583da931712abe23a"
+    },
+    {
+      "label": "여자 근로 결과",
+      "path": "media/play_20261218/Female.png",
+      "source": "output/release_review/work_station_final/Female_work_3.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "cf27bc5e71c15eaf76ad2b53d2051a92d7d2c09d5ba9e3f8bedd1850ca4ac0f4"
+    },
+    {
+      "label": "남자 근로 결과",
+      "path": "media/play_20261218/Male.png",
+      "source": "output/release_review/work_station_final/Male_work_3.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d6c4a4ae74637a343a4b6b4e676ae91d6dfc77c1010d674c2eacf5c8532f0040"
+    },
+    {
+      "label": "퀘스트 목록",
+      "path": "media/play_20261218/480.png",
+      "source": "output/release_review/features_take2/f_00486.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "9b107cff46216acb257457c64426dddb3114d2128f9bd32225c3d27811d507eb"
+    },
+    {
+      "label": "장학 퀘스트",
+      "path": "media/play_20261218/516.png",
+      "source": "output/release_review/features_take2/f_00522.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "1adfcc63b142c6b2cbab50eb64b586419017bc5650bd70d8701ce2cc946bf737"
+    },
+    {
+      "label": "공모전 퀘스트",
+      "path": "media/play_20261218/552.png",
+      "source": "output/release_review/features_take2/f_00558.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "8061aa3288a6f8bb3d170f6031d1b41628557d145471834b8c9c46367c26b78f"
+    },
+    {
+      "label": "연계 퀘스트 상세",
+      "path": "media/play_20261218/588.png",
+      "source": "output/release_review/features_take2/f_00594.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "a026a4e30a88dbe438304e71f4943912bde9963aa552be5da874ecaf20a7b81f"
+    },
+    {
+      "label": "공지 가져오기",
+      "path": "media/play_20261218/660.png",
+      "source": "output/release_review/features_take2/f_00666.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "1721f2889be6819fa18ffa786f2e268370ce5b8fcf50064c5704745766784046"
+    },
+    {
+      "label": "데이터 검토",
+      "path": "media/play_20261218/696.png",
+      "source": "output/release_review/features_take2/f_00702.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "c0f66a2445d02bb47fbe2e340c48975e5b977f356408156a0155a91ea90bfdae"
+    },
+    {
+      "label": "출처·기한 검증",
+      "path": "media/play_20261218/732.png",
+      "source": "output/release_review/features_take2/f_00738.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "4d66b88162718ad897e8b45cead2dd8439dd91e69bdea22b86b3cad432e80e50"
+    },
+    {
+      "label": "승인된 연계 퀘스트",
+      "path": "media/play_20261218/792.png",
+      "source": "output/release_review/features_take2/f_00798.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "354cc51e87a3acb37693f15e35ecb7a009f9721900864c3996c29dcb61e452bc"
+    },
+    {
+      "label": "학기 결산",
+      "path": "media/play_20261218/1104.png",
+      "source": "output/release_review/features_take2/f_01110.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "82a1b14132571938edd70e5b42b4fcbca4ced8f8393cf151edc6c439a05b6143"
+    },
+    {
+      "label": "학기 결과 목록",
+      "path": "media/play_20261218/1188.png",
+      "source": "output/release_review/features_take2/f_01194.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "cbde5b176d55a98d383f3b7c8e21f290ffbe217b0349747854f1226198702706"
+    },
+    {
+      "label": "포트폴리오",
+      "path": "media/play_20261218/1536.png",
+      "source": "output/release_review/features_take2/f_01542.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "dec026b74a8c49f4ddcd6155460bb47d520455c7515e91cc64c1d42144f1d094"
+    },
+    {
+      "label": "활동 기록 상세",
+      "path": "media/play_20261218/1596.png",
+      "source": "output/release_review/features_take2/f_01602.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "f177aaebbed29dba4218e7317b5db75f47156e2bcf34e3f219ce216d40b03ef8"
+    },
+    {
+      "label": "졸업 엔딩",
+      "path": "media/play_20261218/1632.png",
+      "source": "output/release_review/features_take2/f_01638.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "7da1ec03b92eb0b5d7f69dab05300f7f3052648e383a601e8ed468950cce46fb"
+    },
+    {
+      "label": "최종 능력치",
+      "path": "media/play_20261218/1692.png",
+      "source": "output/release_review/features_take2/f_01698.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "4887226c0b97c5073525a4ee880aa5299494ee9a065da118e72996fc1c015965"
+    },
+    {
+      "label": "완료 회차 기록",
+      "path": "media/play_20261218/1764.png",
+      "source": "output/release_review/features_take2/f_01770.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "d1e8e2a6550bc43063402a33c15aaa6d6228a37e12eabbe43bd4a56c730d45b1"
+    },
+    {
+      "label": "엔딩 도감",
+      "path": "media/play_20261218/1800.png",
+      "source": "output/release_review/features_take2/f_01806.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "da18700d48ff06d8a843f798a71d85ee717211a4296f351ead4af29101fd23db"
+    },
+    {
+      "label": "완료 회차 선택",
+      "path": "media/play_20261218/1848.png",
+      "source": "output/release_review/features_take2/f_01854.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "662ac13af6291a2f9c1d83d85592abf66f93c8a5e6aa434ca95fd6cb4a807b99"
+    },
+    {
+      "label": "회차 비교",
+      "path": "media/play_20261218/2124.png",
+      "source": "output/release_review/features_take2/f_02130.png",
+      "width": 1600,
+      "height": 900,
+      "sha256": "25cd5bffbb0d64148243115c8ef3119d81a569b4a5eea55b5d371c9e41a57e88"
+    }
+  ]
+}

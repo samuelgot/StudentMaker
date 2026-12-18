@@ -1,0 +1,5 @@
+Result: Succeeded
+Errors: 0
+Warnings: 503
+Bytes: 313500936
+Output: C:/GitHub/StudentMaker/Builds/Windows_Delivery_20261216/StudentMaker.exe

@@ -1,0 +1,3 @@
+PASS: latest Windows player stayed running for 10 seconds.
+PASS: no selected startup code exception signatures in player_smoke.log.
+Process used batchmode/nographics; this is a startup smoke check, not visual device testing.

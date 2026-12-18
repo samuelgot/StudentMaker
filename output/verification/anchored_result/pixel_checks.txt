@@ -1,0 +1,3 @@
+PASS frame 1: changes only in hand/pencil region; panel-local bounds=(204, 158, 291, 206)
+PASS frame 2: changes only in hand/pencil region; panel-local bounds=(204, 158, 291, 206)
+PASS frame 3: changes only in hand/pencil region; panel-local bounds=(204, 158, 291, 206)

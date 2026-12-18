@@ -1,0 +1,256 @@
+{
+  "updated": "2026-12-16",
+  "tool": "built-in image_gen",
+  "pixelUI": [
+    {
+      "asset": "Resources/PixelUI/button.png",
+      "prompt": "One single empty rectangular pixel-art UI button, wide 3:1 aspect. Plain uniform warm ivory center for real game text overlay, dark desaturated navy 2-step pixel outline, subtle pale mint top bevel, tiny dark bottom pixel shadow, stepped pixel corners. Inspired by cozy 16-bit campus life RPG interface. Rigid perfectly straight horizontal and vertical sides; left/right edges identical, top/bottom edges constant thickness, small corner details only, suitable for 9-slice scaling. Texture shape fills the image except fully transparent outer corner pixels. No text, no icons, no words, no decorative objects, no checkerboard, no scene, no gradients, no antialiasing. Crisp square pixel clusters. Transparent background. Single button only.",
+      "transparent_background": true
+    },
+    {
+      "asset": "Resources/PixelUI/panel.png",
+      "prompt": "One single empty rectangular pixel-art dialogue/panel frame for cozy 16-bit campus life RPG. Wide landscape 3:2 aspect. Plain uniform pale warm cream center for real UI content, dark desaturated navy double pixel border, muted moss/mint inner edging, squared stepped pixel corners with a small 2-step corner cut. Straight sides with constant border thickness; all ornament confined to corners, suitable for 9-slice scaling. A clean restrained interface matching teal hoodies and pastel campus backgrounds. Fill nearly entire image with this one panel; only outside corners truly transparent. No words, no text, no letters, no icons, no gradients, no shadows around canvas, no checkerboard, no background scene. Crisp grid-aligned pixel clusters, no antialiasing.",
+      "transparent_background": true
+    }
+  ],
+  "mannequins": [
+    {
+      "key": "male",
+      "prompt": "Use case: stylized-concept. Asset type: reusable pixel-art character mannequin reference sprite sheet for a Korean college-life side-scroller mobile game. Reference image defines the EXACT chibi adult head-to-body proportions, silhouette scale, line weight, pixel clusters, face anatomy, hands and footwear. Create one transparent PNG, a 3-column by 2-row sheet of six full-body figures with generous consistent spacing. Each equal cell has common ground line and same height, no labels or text. Columns left to right: front facing, strict RIGHT-facing side profile matching reference game, rear facing. TOP ROW: neutral standing character, arms slightly relaxed away from body to reveal torso, existing character style but simple neutral gray hoodie, gray trousers, gray sneakers, gray eyes and short tousled dark hair. No backpack or props. BOTTOM ROW: exactly matching same adult body proportion and poses, bald reusable mannequin with simple neutral gray fitted LONG-SLEEVE SHIRT, LONG TROUSERS and SHOES; neutral warm beige face and hands, minimal dark neutral eyes. Fully clothed, no anatomical or sexual details. This bottom row is a base to recolor skin, replace hair shape/color, recolor eyes, and swap clothes while retaining silhouette, joints, scale and foot anchor. Identity: adult male college student. All six figures must have identical height and proportions, identical front/side/back registration within their cells; no animation, no action pose. Cozy polished 16-bit pixel character style matching original, crisp grid pixels, dark clean outline. Truly transparent background, no checkerboard, no ground shadows, no watermark, no lettering, no background, no accessories.",
+      "reference": "C:/GitHub/StudentMaker/Assets/StudentMaker/UIPrototype/Resources/ActivitySheets/idle_backpack.png"
+    },
+    {
+      "key": "female",
+      "prompt": "Use case: stylized-concept. Asset type: reusable pixel-art character mannequin reference sprite sheet for a Korean college-life side-scroller mobile game. Reference image defines the EXACT chibi adult head-to-body proportions, silhouette scale, line weight, pixel clusters, face anatomy, hands and footwear. Create one transparent PNG, a 3-column by 2-row sheet of six full-body figures with generous consistent spacing. Each equal cell has common ground line and same height, no labels or text. Columns left to right: front facing, strict RIGHT-facing side profile matching reference game, rear facing. TOP ROW: neutral standing character, arms slightly relaxed away from body to reveal torso, existing character style but simple neutral gray hoodie, gray trousers, gray sneakers, gray eyes and shoulder-length dark hair. No backpack or props. BOTTOM ROW: exactly matching same adult body proportion and poses, bald reusable mannequin with simple neutral gray fitted LONG-SLEEVE SHIRT, LONG TROUSERS and SHOES; neutral warm beige face and hands, minimal dark neutral eyes. Fully clothed, no anatomical or sexual details. This bottom row is a base to recolor skin, replace hair shape/color, recolor eyes, and swap clothes while retaining silhouette, joints, scale and foot anchor. Identity: adult female college student. All six figures must have identical height and proportions, identical front/side/back registration within their cells; no animation, no action pose. Cozy polished 16-bit pixel character style matching original, crisp grid pixels, dark clean outline. Truly transparent background, no checkerboard, no ground shadows, no watermark, no lettering, no background, no accessories.",
+      "reference": "C:/GitHub/StudentMaker/Assets/StudentMaker/UIPrototype/Resources/ActivitySheets/female_atlas_stable.png"
+    }
+  ],
+  "mannequinCleanup": "Edit target: the supplied 3-column by 2-row college-student mannequin reference sheet. Preserve exactly all six figures, their pixel-art outlines, poses, clothes, faces, proportions, placements and the canvas size. Change ONLY the background: remove ALL dark backdrop, gray/brown haze, glow, atmospheric gradients, soft shadows, drop shadows and any stray non-character pixels. Every pixel outside the six figures must be fully transparent alpha zero, including gaps between arms and body, legs, and around shoes/hair. Keep figure pixels opaque, hard crisp pixel outline edges. No new content, no text, no checkerboard. This must be a clean transparent cutout sprite reference sheet.",
+  "stableFemale": {
+    "prompt": "Edit target: female_atlas.png. Reference images: male study.png, work.png, rest.png. Correct the female sprite atlas so it has rigid stable animation like the male reference sheets. Output one transparent PNG sprite atlas, exactly 4 columns by 7 rows of equal square cells, ideally 1024x1792 pixels (256x256 each). Same female young adult college student, dark shoulder-length hair, teal hoodie, blue jeans, sneakers, side view facing right. Same identity and palette as edit target. Row order top to bottom: idle backpack standing; studying at desk with pencil; cafe barista at counter; resting seated in armchair; career presentation holding folder; attending lecture at school desk; laptop assignment at desk. Four frames left-to-right per row.\nCRITICAL RIGID ANCHOR RULE: within EVERY row COPY the same head/hair/body/legs/shoes, seat, desk, laptop and furniture at IDENTICAL pixel coordinates across all four frames. No body bobbing, no walking in place, no leaning forward/back, no scale change, no camera/pose drift, no redraw of static furniture. Feet, chair legs, tabletop must coincide perfectly when frames are overlaid. Only tiny purposeful local action changes: idle blink only; study pencil hand writing; work right hand making coffee; rest eyelids blinking only (no leg rocking); career gesturing hand only; class pencil hand taking notes; assignment fingers typing only. Motion should be subtle 1-3 pixel differences at base resolution. Use a fixed frontal profile head angle for all frames; do not tilt head. Keep all four frames aligned within each row with common ground line at 93% cell height. Clean truly transparent empty pixels, no checkerboard, no shadow noise, no colored fringes, no text, no dividers. Pixel art style and fixed scale/registration of male reference. Do not include male characters.",
+    "asset": "Resources/ActivitySheets/female_atlas_stable.png"
+  },
+  "backgrounds": [
+    [
+      "idle",
+      "sunlit Korean university campus courtyard, trees and university building"
+    ],
+    [
+      "study",
+      "university library study desk, bookshelves and reading lamps"
+    ],
+    [
+      "work",
+      "cozy campus cafe counter, espresso machine and cups"
+    ],
+    [
+      "rest",
+      "quiet campus garden park bench under leafy trees"
+    ],
+    [
+      "career",
+      "university career seminar room, presentation screen and seating"
+    ],
+    [
+      "class",
+      "university lecture classroom, desks and chalkboard"
+    ],
+    [
+      "assignment",
+      "student dormitory project workspace, laptop and notebooks"
+    ]
+  ],
+  "statusNavIcons": [
+    {
+      "asset": "Resources/PixelIcons/gpa.png",
+      "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: a blue open study book with a small gold bookmark, academic achievement. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only.",
+      "transparent_background": true
+    },
+    {
+      "asset": "Resources/PixelIcons/health.png",
+      "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one bright warm red heart with a small clean highlight, stamina and health. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only.",
+      "transparent_background": true
+    },
+    {
+      "asset": "Resources/PixelIcons/stress.png",
+      "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one purple tangled stress cloud with a tiny golden lightning bolt, tension and stress. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only.",
+      "transparent_background": true
+    },
+    {
+      "asset": "Resources/PixelIcons/money.png",
+      "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one golden coin with a simple embossed four-point sparkle, no currency letters. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only.",
+      "transparent_background": true
+    },
+    {
+      "asset": "Resources/PixelIcons/home.png",
+      "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one cozy campus house with terracotta roof and cream walls, main screen. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only.",
+      "transparent_background": true
+    },
+    {
+      "asset": "Resources/PixelIcons/schedule.png",
+      "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one small blue calendar page with two orange binding tabs and six tiny colored squares, no dates or numbers. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only.",
+      "transparent_background": true
+    },
+    {
+      "asset": "Resources/PixelIcons/quests.png",
+      "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one cream parchment scroll with a large green check mark, student quests. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only.",
+      "transparent_background": true
+    },
+    {
+      "asset": "Resources/PixelIcons/history.png",
+      "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one navy and teal bound record journal with a small blue bookmark tab, activity history. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only.",
+      "transparent_background": true
+    },
+    {
+      "asset": "Resources/PixelIcons/menu.png",
+      "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: three thick golden horizontal menu bars with dark navy outlines, same equal widths. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only.",
+      "transparent_background": true
+    }
+  ],
+  "femaleMannequinV2": {
+    "tool": "built-in image_gen",
+    "transparent_background": true,
+    "base": {
+      "asset": "Art/CharacterTemplates/female_mannequin.png",
+      "prompt": "Use case: identity-preserve. Edit target image 2 female mannequin. Reference image 1 male mannequin for consistent chibi anatomy, scale and joint registration. Create corrected female college-student production mannequin reference, transparent background. Exactly 3 columns by 2 rows of equal 512x512 square cells, total1536x1024. Columns front, RIGHT-FACING PROFILE, back. Top row dark shoulder length hair and neutral gray hoodie/pants/sneakers; bottom row bald fully clothed gray long-sleeve shirt/pants/sneakers. Preserve adult student identity, modest practical proportions matching male reference, same head size, shoulders, elbows, wrists, hips, knees, heels and shoe baseline, NO exaggerated hips/bust, no anatomy distortion. Every cell same scale and floor baseline y=94percent, centered. Crisp restrained pixel art, chunky navy outline, limited palette like existing male study sprite. Absolutely no backdrop, no gray fog, no glow, no shadow, no checkerboard, no labels, no grid. True alpha-zero transparent empty pixels. This is the authoritative female body rig template, clean continuous anatomy at wrists, neck and waist.",
+      "reference": "Art/CharacterTemplates/male_mannequin.png"
+    },
+    "actions": [
+      {
+        "key": "idle",
+        "template": "Art/CharacterTemplates/FemaleActions/idle.png",
+        "templatePrompt": "Use case: identity-preserve. Asset type: animation MANNEQUIN BASE sheet, not finished character. Image1 corrected female mannequin is anatomy/scale reference. Image2 existing male idle sheet is action/furniture/style reference. Generate a NEW action-specific neutral female mannequin using gray long sleeve sweatshirt, gray pants and white sneakers, bald head with simple eyes, no hair. Pose: standing side view facing RIGHT, small backpack on back, one hand holding strap. Only eyelids blink subtly; no breathing or body sway. Exactly FOUR COMPLETE figures in a 2 columns x2 rows grid of equal square cells, 1024x1024 PNG. Frame order top-left, top-right, bottom-left, bottom-right. Same camera, proportions, figure size and pixel registration throughout. The four frames are almost exact duplicates of the first; only specified tiny motion changes. Treat whole static body/furniture as a reused rigid layer, not four redraws. Common bottom baseline at 94percent each cell; composition fills 85percent of each cell without touching edges. Continuous correct anatomy at shoulders/elbows/wrists, natural hands. Flat crisp pixel clusters and outline matching male game. True transparent alpha background, ALPHA ZERO outside figure/furniture, no gray fog, no glow, no shadows outside subject, no checkered backdrop, no lettering, no grid, no extra figures. This sheet must establish all joints and props before finished female artwork.",
+        "character": "Resources/ActivitySheets/FemaleActivities/idle.png",
+        "characterPrompt": "Use case: identity-preserve. EDIT TARGET image1 action mannequin idle. Image2 is corrected female identity reference. Convert the mannequin into the SAME female college student in all FOUR frames. Preserve EXACT original canvas size, exactly 2x2 equal square cells, cell positions, body joint coordinates, poses, furniture and perspective. Add shoulder-length dark charcoal hair, natural dark eyes, muted teal hoodie with white drawstrings, blue jeans, gray-white sneakers. Match her new reference sheet's female identity. Keep backpack; standing still, one subtle blink in third frame only. STRICT REGISTRATION: reuse first frame's head, hair, body, clothing, feet and furniture at identical cell-relative pixel coordinates in all frames. Only eyelids change. No body bobbing, no forward/back drift, no head tilt, no scale shift. Copy opaque outline and static pixels exactly. Continuous anatomy, no seams or sliced limbs. True alpha ZERO everywhere outside figure and furniture, no gray fog, no glow, no drop shadows, no checkerboard, no text, no panel outlines. Crisp pixel art matching existing college game, limited palette. Four COMPLETE frames, not cropped layers.",
+        "references": [
+          "Art/CharacterTemplates/female_mannequin.png",
+          "Resources/ActivitySheets/idle_backpack.png"
+        ],
+        "templateSha256": "dd0b2c3367f2ef2a2bbed57c2f319667daf9b36c3af6c78025d7e53142f6f3dc",
+        "characterSha256": "62fe4ea5d29f54cc005ee06a6d4f5a2a686cfb2759b87b71594c4ae6a9ef0824"
+      },
+      {
+        "key": "study",
+        "template": "Art/CharacterTemplates/FemaleActions/study.png",
+        "templatePrompt": "Use case: identity-preserve. Asset type: animation MANNEQUIN BASE sheet, not finished character. Image1 corrected female mannequin is anatomy/scale reference. Image2 existing male study sheet is action/furniture/style reference. Generate a NEW action-specific neutral female mannequin using gray long sleeve sweatshirt, gray pants and white sneakers, bald head with simple eyes, no hair. Pose: seated facing RIGHT at wooden study desk on matching wooden chair, open book on tabletop, writing with pencil. Only writing wrist and pencil tip change by 2 logical pixels, connected forearm. Never move head, elbows, torso, legs, chair, desk or book. Exactly FOUR COMPLETE figures in a 2 columns x2 rows grid of equal square cells, 1024x1024 PNG. Frame order top-left, top-right, bottom-left, bottom-right. Same camera, proportions, figure size and pixel registration throughout. The four frames are almost exact duplicates of the first; only specified tiny motion changes. Treat whole static body/furniture as a reused rigid layer, not four redraws. Common bottom baseline at 94percent each cell; composition fills 85percent of each cell without touching edges. Continuous correct anatomy at shoulders/elbows/wrists, natural hands. Flat crisp pixel clusters and outline matching male game. True transparent alpha background, ALPHA ZERO outside figure/furniture, no gray fog, no glow, no shadows outside subject, no checkered backdrop, no lettering, no grid, no extra figures. This sheet must establish all joints and props before finished female artwork.",
+        "character": "Resources/ActivitySheets/FemaleActivities/study.png",
+        "characterPrompt": "Use case: identity-preserve. EDIT TARGET image1 newly generated study action mannequin. Image2 corrected female identity template. Convert gray bald mannequin to female college student, shoulder length charcoal hair, dark eyes, muted teal hoodie white drawstrings, blue jeans and gray-white sneakers. Keep wooden desk, chair and open notebook. Right wrist makes tiny 2-pixel pencil strokes. Elbow and forearm remain properly connected. Preserve canvas and EXACT 2x2 equal square frame grid. Four COMPLETE sprites, top-left/top-right/bottom-left/bottom-right, no other rows or columns. IMPORTANT: frame2,3,4 reuse EXACT static pixels of frame1 for hair/head/neck/shoulders/body/legs/shoes/furniture. These must NOT be redrawn, translated, rotated or rescaled. Only wrist/fingers/pencil or machine handle change, continuous wrist and sleeve outline. No body sway, no seated height change, no forward-back leaning. All chairs/desk legs at same cell relative coordinates and floor baseline. Match original male game pixel art, chunky outline, clean pixel clusters, limited palette. Transparent alpha zero outside sprite/furniture, no background, gray fog, glow or external shadows. No text, no grid, no labels. Preserve female anatomy and consistent face from image2.",
+        "references": [
+          "Art/CharacterTemplates/female_mannequin.png",
+          "Resources/ActivitySheets/study.png"
+        ],
+        "templateSha256": "0e762fc8f7892ed02e2e76f66ef08ab78e02d5d722cd2e2e957ae3838d8e4641",
+        "characterSha256": "a9872aafea234829e87d97150db8833c56756434fd88b98815d37adf2f46457e"
+      },
+      {
+        "key": "work",
+        "template": "Art/CharacterTemplates/FemaleActions/work.png",
+        "templatePrompt": "Use case: identity-preserve. Asset type: animation MANNEQUIN BASE sheet, not finished character. Image1 corrected female mannequin is anatomy/scale reference. Image2 existing male work sheet is action/furniture/style reference. Generate a NEW action-specific neutral female mannequin using gray long sleeve sweatshirt, gray pants and white sneakers, bald head with simple eyes, no hair. Pose: standing facing RIGHT at cafe wooden counter with espresso machine, wearing plain gray apron, right hand operating handle. Only wrist/handle moves a very short distance; keep elbow and body fixed, coffee machine and counter identical. Exactly FOUR COMPLETE figures in a 2 columns x2 rows grid of equal square cells, 1024x1024 PNG. Frame order top-left, top-right, bottom-left, bottom-right. Same camera, proportions, figure size and pixel registration throughout. The four frames are almost exact duplicates of the first; only specified tiny motion changes. Treat whole static body/furniture as a reused rigid layer, not four redraws. Common bottom baseline at 94percent each cell; composition fills 85percent of each cell without touching edges. Continuous correct anatomy at shoulders/elbows/wrists, natural hands. Flat crisp pixel clusters and outline matching male game. True transparent alpha background, ALPHA ZERO outside figure/furniture, no gray fog, no glow, no shadows outside subject, no checkered backdrop, no lettering, no grid, no extra figures. This sheet must establish all joints and props before finished female artwork.",
+        "character": "Resources/ActivitySheets/FemaleActivities/work.png",
+        "characterPrompt": "Use case: identity-preserve. EDIT TARGET image1 newly generated work action mannequin. Image2 corrected female identity template. Convert gray bald mannequin to female college student, shoulder length charcoal hair, dark eyes, muted teal hoodie white drawstrings, blue jeans and gray-white sneakers. Keep gray-brown apron and cafe counter with coffee machine. Right hand only moves machine handle a little, with elbow fixed. Preserve canvas and EXACT 2x2 equal square frame grid. Four COMPLETE sprites, top-left/top-right/bottom-left/bottom-right, no other rows or columns. IMPORTANT: frame2,3,4 reuse EXACT static pixels of frame1 for hair/head/neck/shoulders/body/legs/shoes/furniture. These must NOT be redrawn, translated, rotated or rescaled. Only wrist/fingers/pencil or machine handle change, continuous wrist and sleeve outline. No body sway, no seated height change, no forward-back leaning. All chairs/desk legs at same cell relative coordinates and floor baseline. Match original male game pixel art, chunky outline, clean pixel clusters, limited palette. Transparent alpha zero outside sprite/furniture, no background, gray fog, glow or external shadows. No text, no grid, no labels. Preserve female anatomy and consistent face from image2.",
+        "references": [
+          "Art/CharacterTemplates/female_mannequin.png",
+          "Resources/ActivitySheets/work.png"
+        ],
+        "templateSha256": "c171e8756b36365d60cbe2413ab29b6caefacaba976ff8ff829ccd15207993df",
+        "characterSha256": "c9707c67a64bf03fbb335b715663d61a903204ba6707f79d2696a95be79f157e",
+        "registrationEditPrompt": "Use case: precise-object-edit. Edit target this 2x2 female barista sprite sheet. Fix registration: right-hand column sprites are shifted and have leaned bodies. Use TOP LEFT frame as the MASTER and REPLICATE that identical complete sprite into all four equal square cells at IDENTICAL RELATIVE COORDINATES. Copy exactly same hair, face, shoulders, torso, left arm, apron, legs, shoes, counter, machine, cups, jar pixel for pixel to other cells. The only four-frame variation is the raised RIGHT HAND rotates machine handle downward by a tiny 2 pixel amount in frames2 and3, then returns inframe4; elbow stays fixed. Do NOT lower head, bend knees or lean torso, do not alter machine/counter size or location. It is a stationary barista with subtle wrist movement. Maintain same original square canvas dimensions and 2 columns by2 rows grid. No scaling/cropping/recentering individual sprites. Preserve original teal hoodie and female identity. Transparent alpha zero background. No glow, fog, text, grid or new objects. Entire bodies and furniture must stay intact and rigidly registered, not cut-and-paste body patches."
+      },
+      {
+        "key": "rest",
+        "template": "Art/CharacterTemplates/FemaleActions/rest.png",
+        "templatePrompt": "Use case: identity-preserve. Asset type: animation MANNEQUIN BASE sheet, not finished character. Image1 corrected female mannequin is anatomy/scale reference. Image2 existing male rest sheet is action/furniture/style reference. Generate a NEW action-specific neutral female mannequin using gray long sleeve sweatshirt, gray pants and white sneakers, bald head with simple eyes, no hair. Pose: sitting relaxed facing RIGHT in brown armchair, feet on floor, hands resting on lap. Only eyelids blink; chair, limbs and body completely identical. Exactly FOUR COMPLETE figures in a 2 columns x2 rows grid of equal square cells, 1024x1024 PNG. Frame order top-left, top-right, bottom-left, bottom-right. Same camera, proportions, figure size and pixel registration throughout. The four frames are almost exact duplicates of the first; only specified tiny motion changes. Treat whole static body/furniture as a reused rigid layer, not four redraws. Common bottom baseline at 94percent each cell; composition fills 85percent of each cell without touching edges. Continuous correct anatomy at shoulders/elbows/wrists, natural hands. Flat crisp pixel clusters and outline matching male game. True transparent alpha background, ALPHA ZERO outside figure/furniture, no gray fog, no glow, no shadows outside subject, no checkered backdrop, no lettering, no grid, no extra figures. This sheet must establish all joints and props before finished female artwork.",
+        "character": "Resources/ActivitySheets/FemaleActivities/rest.png",
+        "characterPrompt": "Use case: identity-preserve. EDIT TARGET image1 action mannequin rest. Image2 is corrected female identity reference. Convert the mannequin into the SAME female college student in all FOUR frames. Preserve EXACT original canvas size, exactly 2x2 equal square cells, cell positions, body joint coordinates, poses, furniture and perspective. Add shoulder-length dark charcoal hair, natural dark eyes, muted teal hoodie with white drawstrings, blue jeans, gray-white sneakers. Match her new reference sheet's female identity. Keep brown armchair, hands on lap, feet on floor. Resting with one subtle eyelid blink in third frame only. STRICT REGISTRATION: reuse first frame's head, hair, body, clothing, feet and furniture at identical cell-relative pixel coordinates in all frames. Only eyelids change. No body bobbing, no forward/back drift, no head tilt, no scale shift. Copy opaque outline and static pixels exactly. Continuous anatomy, no seams or sliced limbs. True alpha ZERO everywhere outside figure and furniture, no gray fog, no glow, no drop shadows, no checkerboard, no text, no panel outlines. Crisp pixel art matching existing college game, limited palette. Four COMPLETE frames, not cropped layers.",
+        "references": [
+          "Art/CharacterTemplates/female_mannequin.png",
+          "Resources/ActivitySheets/rest.png"
+        ],
+        "templateSha256": "8039131f3ef659ac651e996996add87f4adf0559698fb95713bd8ae2382eb4b1",
+        "characterSha256": "8260e27fb894c9344486e6b2eef4d40c41305915c5919f2719e7dc6be38d00ed"
+      },
+      {
+        "key": "career",
+        "template": "Art/CharacterTemplates/FemaleActions/career.png",
+        "templatePrompt": "Use case: identity-preserve. Asset type: animation MANNEQUIN BASE sheet, not finished character. Image1 corrected female mannequin is anatomy/scale reference. Image2 existing male career sheet is action/furniture/style reference. Generate a NEW action-specific neutral female mannequin using gray long sleeve sweatshirt, gray pants and white sneakers, bald head with simple eyes, no hair. Pose: seated facing RIGHT at wooden desk/chair, holding career brochure. Only a subtle pointing index finger gesture with wrist/elbow fixed; no head or torso movement. Exactly FOUR COMPLETE figures in a 2 columns x2 rows grid of equal square cells, 1024x1024 PNG. Frame order top-left, top-right, bottom-left, bottom-right. Same camera, proportions, figure size and pixel registration throughout. The four frames are almost exact duplicates of the first; only specified tiny motion changes. Treat whole static body/furniture as a reused rigid layer, not four redraws. Common bottom baseline at 94percent each cell; composition fills 85percent of each cell without touching edges. Continuous correct anatomy at shoulders/elbows/wrists, natural hands. Flat crisp pixel clusters and outline matching male game. True transparent alpha background, ALPHA ZERO outside figure/furniture, no gray fog, no glow, no shadows outside subject, no checkered backdrop, no lettering, no grid, no extra figures. This sheet must establish all joints and props before finished female artwork.",
+        "character": "Resources/ActivitySheets/FemaleActivities/career.png",
+        "characterPrompt": "Use case: identity-preserve. Edit target image1: NEW career action mannequin. Identity reference image2 corrected female mannequin. Produce final female university student action sheet derived strictly from this action base. Preserve EXACT 2x2 equal-square grid, original canvas size, four complete frames, identical body/furniture registration. Add shoulder-length charcoal hair, dark eyes, muted teal hoodie with white drawstrings, blue jeans, gray-white sneakers. Action: seated reading a career brochure at wooden desk; small pointing finger motion only, forearm and elbow fixed. Frame order top-left, top-right, bottom-left, bottom-right. All frames share EXACT first-frame head, hair, torso, legs, shoes and furniture pixels; only a tiny purposeful local finger movement, keep joints continuous. No body leaning/bobbing, no frame-dependent scale, no head tilt, no moving desks or feet. Use first frame copied as rigid body layer for other frames, not independent redraws. Same female identity and chibi proportions as reference, matched to existing male game. Hard crisp pixel clusters, restrained palette, dark outline. True transparent background ALPHA ZERO outside sprites, no fog, glow, outside shadow, checkerboard, text, labels or grid. Four complete intact sprites; never cut across limbs.",
+        "references": [
+          "Art/CharacterTemplates/female_mannequin.png",
+          "Resources/ActivitySheets/career.png"
+        ],
+        "templateSha256": "80b4846ff2341432843bab38f325d71b4aaabeba8f2067b753c36ba9817b321c",
+        "characterSha256": "e18347a19d3163e600f7a05aebb205047edb2ccb4060994ffd3e1dc2f165e412"
+      },
+      {
+        "key": "class",
+        "template": "Art/CharacterTemplates/FemaleActions/class.png",
+        "templatePrompt": "Use case: identity-preserve. Asset type: animation MANNEQUIN BASE sheet, not finished character. Image1 corrected female mannequin is anatomy/scale reference. Image2 existing male class sheet is action/furniture/style reference. Generate a NEW action-specific neutral female mannequin using gray long sleeve sweatshirt, gray pants and white sneakers, bald head with simple eyes, no hair. Pose: seated facing RIGHT at wooden lecture desk/chair, open notebook, small chalkboard behind upper right. Only wrist taking a small note, no head or torso or desk movement. Exactly FOUR COMPLETE figures in a 2 columns x2 rows grid of equal square cells, 1024x1024 PNG. Frame order top-left, top-right, bottom-left, bottom-right. Same camera, proportions, figure size and pixel registration throughout. The four frames are almost exact duplicates of the first; only specified tiny motion changes. Treat whole static body/furniture as a reused rigid layer, not four redraws. Common bottom baseline at 94percent each cell; composition fills 85percent of each cell without touching edges. Continuous correct anatomy at shoulders/elbows/wrists, natural hands. Flat crisp pixel clusters and outline matching male game. True transparent alpha background, ALPHA ZERO outside figure/furniture, no gray fog, no glow, no shadows outside subject, no checkered backdrop, no lettering, no grid, no extra figures. This sheet must establish all joints and props before finished female artwork.",
+        "character": "Resources/ActivitySheets/FemaleActivities/class.png",
+        "characterPrompt": "Use case: identity-preserve. Edit target image1: NEW class action mannequin. Identity reference image2 corrected female mannequin. Produce final female university student action sheet derived strictly from this action base. Preserve EXACT 2x2 equal-square grid, original canvas size, four complete frames, identical body/furniture registration. Add shoulder-length charcoal hair, dark eyes, muted teal hoodie with white drawstrings, blue jeans, gray-white sneakers. Action: seated taking notes at lecture desk with small chalkboard behind; only writing fingers move. Frame order top-left, top-right, bottom-left, bottom-right. All frames share EXACT first-frame head, hair, torso, legs, shoes and furniture pixels; only a tiny purposeful local finger movement, keep joints continuous. No body leaning/bobbing, no frame-dependent scale, no head tilt, no moving desks or feet. Use first frame copied as rigid body layer for other frames, not independent redraws. Same female identity and chibi proportions as reference, matched to existing male game. Hard crisp pixel clusters, restrained palette, dark outline. True transparent background ALPHA ZERO outside sprites, no fog, glow, outside shadow, checkerboard, text, labels or grid. Four complete intact sprites; never cut across limbs.",
+        "references": [
+          "Art/CharacterTemplates/female_mannequin.png",
+          "Resources/ActivitySheets/class.png"
+        ],
+        "templateSha256": "fd45935280fcf3bcce6098aed02241e41616f1471d6f84420a74bcdc3615582d",
+        "characterSha256": "1ec3b383928e0794f58d404c0a88641bc378308ccf46a3b4dc8d045c45b6488b"
+      },
+      {
+        "key": "assignment",
+        "template": "Art/CharacterTemplates/FemaleActions/assignment.png",
+        "templatePrompt": "Use case: identity-preserve. Asset type: animation MANNEQUIN BASE sheet, not finished character. Image1 corrected female mannequin is anatomy/scale reference. Image2 existing male assignment sheet is action/furniture/style reference. Generate a NEW action-specific neutral female mannequin using gray long sleeve sweatshirt, gray pants and white sneakers, bald head with simple eyes, no hair. Pose: seated facing RIGHT at wooden desk/chair, typing on laptop, small stack of books beside laptop. Only fingers type 1-2 logical pixels; laptop, furniture, elbows, torso and feet absolutely fixed. Exactly FOUR COMPLETE figures in a 2 columns x2 rows grid of equal square cells, 1024x1024 PNG. Frame order top-left, top-right, bottom-left, bottom-right. Same camera, proportions, figure size and pixel registration throughout. The four frames are almost exact duplicates of the first; only specified tiny motion changes. Treat whole static body/furniture as a reused rigid layer, not four redraws. Common bottom baseline at 94percent each cell; composition fills 85percent of each cell without touching edges. Continuous correct anatomy at shoulders/elbows/wrists, natural hands. Flat crisp pixel clusters and outline matching male game. True transparent alpha background, ALPHA ZERO outside figure/furniture, no gray fog, no glow, no shadows outside subject, no checkered backdrop, no lettering, no grid, no extra figures. This sheet must establish all joints and props before finished female artwork.",
+        "character": "Resources/ActivitySheets/FemaleActivities/assignment.png",
+        "characterPrompt": "Use case: identity-preserve. Edit target image1: NEW assignment action mannequin. Identity reference image2 corrected female mannequin. Produce final female university student action sheet derived strictly from this action base. Preserve EXACT 2x2 equal-square grid, original canvas size, four complete frames, identical body/furniture registration. Add shoulder-length charcoal hair, dark eyes, muted teal hoodie with white drawstrings, blue jeans, gray-white sneakers. Action: seated typing at laptop on desk; only fingers move subtly. Frame order top-left, top-right, bottom-left, bottom-right. All frames share EXACT first-frame head, hair, torso, legs, shoes and furniture pixels; only a tiny purposeful local finger movement, keep joints continuous. No body leaning/bobbing, no frame-dependent scale, no head tilt, no moving desks or feet. Use first frame copied as rigid body layer for other frames, not independent redraws. Same female identity and chibi proportions as reference, matched to existing male game. Hard crisp pixel clusters, restrained palette, dark outline. True transparent background ALPHA ZERO outside sprites, no fog, glow, outside shadow, checkerboard, text, labels or grid. Four complete intact sprites; never cut across limbs.",
+        "references": [
+          "Art/CharacterTemplates/female_mannequin.png",
+          "Resources/ActivitySheets/assignment.png"
+        ],
+        "templateSha256": "e1db26114591a3b6da3606ea32697a1b392e729297a800f01b65a0cc9753a586",
+        "characterSha256": "c8f71c71bd0b67db7def4720abfc9f9488d29e049742ca8b68db03ef1b06efb8"
+      }
+    ]
+  },
+  "fixedWorkStations": {
+    "tool": "built-in image_gen",
+    "transparent_background": true,
+    "rendering": "immutable complete station pose plus independent steam/coffee effects; four effect steps, no pose frame switching",
+    "steam": {
+      "asset": "Resources/ActivitySheets/WorkStations/steam.png",
+      "prompt": "Use case: stylized-concept. Asset type: single tiny pixel art coffee STEAM effect sprite on true transparent background. One pale warm ivory wisp, two thin curling angular strokes, vertical upward steam shape. Strict 16x24 logical pixel design enlarged nearest-neighbor, crisp square clusters, 3 colors only, no antialiasing. Centered in square canvas with generous transparent padding, visible wisp occupies center 40percent width and 75percent height. No cup, no machine, no character, no furniture, no words, no glow, no gradient, no backdrop, no fog sheet, no shadow. Only this ONE separate steam puff used as a moving overlay on a stationary cafe sprite. True alpha zero outside strokes."
+    },
+    "characters": [
+      {
+        "gender": "male",
+        "template": "Art/CharacterTemplates/WorkStations/male.png",
+        "asset": "Resources/ActivitySheets/WorkStations/male.png",
+        "templatePrompt": "Use case: identity-preserve. Reference image: existing male college barista animation. Create NEW corrected male action MANNEQUIN MASTER, exactly ONE COMPLETE POSE, not an animation sheet. Single square transparent canvas, clean pixel art like reference. Bald neutral adult student mannequin in gray sweatshirt, gray pants, gray apron, white sneakers, side view facing RIGHT. Standing at LEFT of a rigid wooden cafe counter with espresso machine at right, handle lowered horizontally, right hand resting on machine handle, left hand resting on counter. A cream paper cup stands below machine spout. No other cups above machine, no steam yet. Same chibi proportions as male reference. Continuous natural arms/wrists. Wooden counter has straight rectangular top, solid vertical front, fixed square outline; espresso machine fixed compact silhouette. Whole pose including furniture fits entirely within x=12%-88%, y=7%-94% of square canvas. Ground baseline y94%. This ONE master establishes exact prop geometry for all future frames, not multiple redraws. No perspective shift, no text, no grid, no duplicate figure, no fog, no shadow outside sprite, no glow. True alpha-zero transparency. Hard chunky pixel clusters, navy outline, restricted colors, fully clothed. This template will be used before finishing character appearance.",
+        "characterPrompt": "Use case: identity-preserve. EDIT TARGET image1 corrected male barista MANNEQUIN MASTER. Image2 is existing male barista identity. Produce final male college student cafe work master as exactly ONE COMPLETE STATIONARY POSE on same square transparent canvas, NOT an animation sheet. Preserve image1 whole counter, machine, cup, arm and body pose, scale, baseline and layout. Replace bald head with existing male short tousled dark hair, male student face. Muted teal hoodie with white drawstrings, blue jeans, gray-white sneakers, gray-brown work apron. Match existing game chibi pixel style and identity from image2. Right hand rests on lowered horizontal espresso handle, left hand on counter. Cream paper cup under spout. Continuous natural wrists and arms. No steam, no coffee stream outside cup yet (these will be separate runtime effects). Single intact fully rendered figure and rigid counter/machine, no multiple frames, no body patches. Preserve transparent alpha zero outside subject. Crisp chunky pixels/navy outline/restrained palette. No labels, grid, fog, glow, external shadow, background or extra objects.",
+        "templateSha256": "2553fd8f98eaf5177c504374c56727b7b75f62d0f0b69a2bfe6a37c61d7a184f",
+        "assetSha256": "65554305755936d9f3a089d361e49d27c185a767082a072aad83fd77382dd463",
+        "templateReferences": [
+          "Resources/ActivitySheets/work.png"
+        ],
+        "characterReferences": [
+          "Art/CharacterTemplates/WorkStations/male.png",
+          "Resources/ActivitySheets/work.png"
+        ]
+      },
+      {
+        "gender": "female",
+        "template": "Art/CharacterTemplates/WorkStations/female.png",
+        "asset": "Resources/ActivitySheets/WorkStations/female.png",
+        "templatePrompt": "Use case: identity-preserve. Reference image: existing female college barista animation. Create NEW corrected female action MANNEQUIN MASTER, exactly ONE COMPLETE POSE, not an animation sheet. Single square transparent canvas, clean pixel art like reference. Bald neutral adult student mannequin in gray sweatshirt, gray pants, gray apron, white sneakers, side view facing RIGHT. Standing at LEFT of a rigid wooden cafe counter with espresso machine at right, handle lowered horizontally, right hand resting on machine handle, left hand resting on counter. A cream paper cup stands below machine spout. No other cups above machine, no steam yet. Same chibi proportions as male reference. Continuous natural arms/wrists. Wooden counter has straight rectangular top, solid vertical front, fixed square outline; espresso machine fixed compact silhouette. Whole pose including furniture fits entirely within x=12%-88%, y=7%-94% of square canvas. Ground baseline y94%. This ONE master establishes exact prop geometry for all future frames, not multiple redraws. No perspective shift, no text, no grid, no duplicate figure, no fog, no shadow outside sprite, no glow. True alpha-zero transparency. Hard chunky pixel clusters, navy outline, restricted colors, fully clothed. This template will be used before finishing character appearance.",
+        "characterPrompt": "Use case: identity-preserve. EDIT TARGET image1 corrected female barista MANNEQUIN MASTER. Image2 is existing female college student identity. Produce final female college student cafe work master as exactly ONE COMPLETE STATIONARY POSE on same square transparent canvas, NOT an animation sheet. Preserve image1 whole counter, machine, cup, arm and body pose, scale, baseline and layout. Replace bald head with existing female shoulder-length charcoal hair, female student face. Muted teal hoodie with white drawstrings, blue jeans, gray-white sneakers, gray-brown work apron. Match existing game chibi pixel style and identity from image2. Right hand rests on lowered horizontal espresso handle, left hand on counter. Cream paper cup under spout. Continuous natural wrists and arms. No steam, no coffee stream outside cup yet (these will be separate runtime effects). Single intact fully rendered figure and rigid counter/machine, no multiple frames, no body patches. Preserve transparent alpha zero outside subject. Crisp chunky pixels/navy outline/restrained palette. No labels, grid, fog, glow, external shadow, background or extra objects.",
+        "templateSha256": "a4f6cd51cbb822334fcad98c081580b2a66622738c67fe7a705c8582687ccda0",
+        "assetSha256": "eeca05df32723b6e3b4aed3409910523c7fb2dc8046d5e1ad08916415e2183fa",
+        "templateReferences": [
+          "Art/CharacterTemplates/FemaleActions/work.png"
+        ],
+        "characterReferences": [
+          "Art/CharacterTemplates/WorkStations/female.png",
+          "Resources/ActivitySheets/FemaleActivities/work.png"
+        ]
+      }
+    ]
+  }
+}

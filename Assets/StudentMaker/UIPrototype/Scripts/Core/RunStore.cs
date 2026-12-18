@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -63,14 +63,14 @@ namespace StudentMaker.Core
         bool Reject(string why) { LastReject = why; return false; }
 
         // ───────────── 회차 ─────────────
-        public OpResult NewRun(string name, string major, Goal goal, GameMode mode)
+        public OpResult NewRun(string name, string major, Goal goal, GameMode mode, CharacterGender gender = CharacterGender.Male)
         {
             return Transact(() =>
             {
                 Root.current = new RunState
                 {
                     runId = Guid.NewGuid().ToString("N").Substring(0, 12),
-                    mode = mode, name = name.Trim(), major = string.IsNullOrWhiteSpace(major) ? Rules.GameMajor : major.Trim(), goal = goal,
+                    gender = gender, mode = mode, name = name.Trim(), major = string.IsNullOrWhiteSpace(major) ? Rules.GameMajor : major.Trim(), goal = goal,
                     term = 1, week = 1, phase = RunPhase.Tutorial,
                     stats = new Stats(Rules.StartGpa10, Rules.StartHp, Rules.StartStress, Rules.StartMoney, 0),
                     weeklyPlan = Rules.DefaultPlan(),

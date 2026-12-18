@@ -1,8 +1,9 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 
 namespace StudentMaker.Core
 {
+    public enum CharacterGender { Male = 0, Female = 1 }
     public enum GameMode { Standard = 0, Exhibition = 1 }
     public enum Goal { Academic = 0, Career = 1, Balance = 2 }
     public enum Activity { Study = 0, Work = 1, Rest = 2, Career = 3 }
@@ -95,6 +96,7 @@ namespace StudentMaker.Core
     [Serializable]
     public class RunState
     {
+        public CharacterGender gender;
         public string runId;
         public GameMode mode;
         public string name;

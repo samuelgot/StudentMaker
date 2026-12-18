@@ -1,0 +1,4 @@
+System.Exception: Male sample 0 no station translation or resize
+  at StudentMaker.UI.WorkStationVerifier.Check (System.Boolean ok, System.String message) [0x00020] in C:\GitHub\StudentMaker\Assets\StudentMaker\UIPrototype\Scripts\Demo\WorkStationVerifier.cs:21 
+  at StudentMaker.UI.WorkStationVerifier+<Run>d__9.MoveNext () [0x00608] in C:\GitHub\StudentMaker\Assets\StudentMaker\UIPrototype\Scripts\Demo\WorkStationVerifier.cs:65 
+  at StudentMaker.UI.WorkStationVerifier+<Guard>d__8.MoveNext () [0x00028] in C:\GitHub\StudentMaker\Assets\StudentMaker\UIPrototype\Scripts\Demo\WorkStationVerifier.cs:27 

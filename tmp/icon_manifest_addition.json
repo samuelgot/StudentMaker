@@ -1,0 +1,38 @@
+[
+  {
+    "key": "gpa",
+    "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: a blue open study book with a small gold bookmark, academic achievement. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only."
+  },
+  {
+    "key": "health",
+    "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one bright warm red heart with a small clean highlight, stamina and health. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only."
+  },
+  {
+    "key": "stress",
+    "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one purple tangled stress cloud with a tiny golden lightning bolt, tension and stress. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only."
+  },
+  {
+    "key": "money",
+    "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one golden coin with a simple embossed four-point sparkle, no currency letters. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only."
+  },
+  {
+    "key": "home",
+    "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one cozy campus house with terracotta roof and cream walls, main screen. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only."
+  },
+  {
+    "key": "schedule",
+    "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one small blue calendar page with two orange binding tabs and six tiny colored squares, no dates or numbers. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only."
+  },
+  {
+    "key": "quests",
+    "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one cream parchment scroll with a large green check mark, student quests. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only."
+  },
+  {
+    "key": "history",
+    "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: one navy and teal bound record journal with a small blue bookmark tab, activity history. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only."
+  },
+  {
+    "key": "menu",
+    "prompt": "Use case: stylized-concept. Asset type: single readable colored pixel-art UI icon for a cozy college-life mobile game. Subject: three thick golden horizontal menu bars with dark navy outlines, same equal widths. Design on a strict 32 by 32 logical pixel grid, nearest-neighbor enlarged. Bold chunky silhouette, limited 6-8 color palette, dark desaturated navy outline, restrained warm cream highlight. Icon centered and fills about 80 percent of a square canvas, flat front view, no perspective. Match a cream and teal 16-bit RPG interface. Transparent background with alpha zero outside the icon. Hard crisp square pixels, no antialiasing, no gradients, no glow, no haze, no drop shadow, no frame, no words, no letters, no numbers, no checkerboard. Single icon only."
+  }
+]

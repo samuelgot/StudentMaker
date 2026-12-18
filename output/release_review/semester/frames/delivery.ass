@@ -1,0 +1,51 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Malgun Gothic,38,&H00FFFFFF,&H00FFFFFF,&H00142D35,&H00142D35,0,0,0,0,100,100,0,0,1,1,0,2,80,80,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,Caption,,0,0,0,,{\fs38}대학생 키우기 · 1학년 1학기 데모
+Dialogue: 0,0:00:02.00,0:00:05.00,Caption,,0,0,0,,{\fs38}입학 준비 · 여자 캐릭터 선택
+Dialogue: 0,0:00:05.00,0:00:06.00,Caption,,0,0,0,,{\fs38}첫 주 안내
+Dialogue: 0,0:00:06.00,0:00:08.00,Caption,,0,0,0,,{\fs38}일정표 · 월요일 공부 계획
+Dialogue: 0,0:00:08.00,0:00:09.50,Caption,,0,0,0,,{\fs38}1학년 1학기 1/16주 · 공부 선택
+Dialogue: 0,0:00:09.50,0:00:11.00,Caption,,0,0,0,,{\fs38}1주차 결과 · 능력치 변화
+Dialogue: 0,0:00:11.00,0:00:12.50,Caption,,0,0,0,,{\fs38}1학년 1학기 2/16주 · 아르바이트 선택
+Dialogue: 0,0:00:12.50,0:00:14.00,Caption,,0,0,0,,{\fs38}2주차 결과 · 능력치 변화
+Dialogue: 0,0:00:14.00,0:00:15.50,Caption,,0,0,0,,{\fs38}1학년 1학기 3/16주 · 휴식 선택
+Dialogue: 0,0:00:15.50,0:00:17.00,Caption,,0,0,0,,{\fs38}3주차 결과 · 능력치 변화
+Dialogue: 0,0:00:17.00,0:00:18.50,Caption,,0,0,0,,{\fs38}1학년 1학기 4/16주 · 진로 특강 선택
+Dialogue: 0,0:00:18.50,0:00:20.00,Caption,,0,0,0,,{\fs38}4주차 결과 · 능력치 변화
+Dialogue: 0,0:00:20.00,0:00:20.67,Caption,,0,0,0,,{\fs38}1학년 1학기 5/16주 · 공부 선택
+Dialogue: 0,0:00:20.67,0:00:21.33,Caption,,0,0,0,,{\fs38}5주차 결과 · 능력치 변화
+Dialogue: 0,0:00:21.33,0:00:22.00,Caption,,0,0,0,,{\fs38}1학년 1학기 6/16주 · 아르바이트 선택
+Dialogue: 0,0:00:22.00,0:00:22.67,Caption,,0,0,0,,{\fs38}6주차 결과 · 능력치 변화
+Dialogue: 0,0:00:22.67,0:00:23.33,Caption,,0,0,0,,{\fs38}1학년 1학기 7/16주 · 휴식 선택
+Dialogue: 0,0:00:23.33,0:00:24.00,Caption,,0,0,0,,{\fs38}7주차 결과 · 능력치 변화
+Dialogue: 0,0:00:24.00,0:00:24.67,Caption,,0,0,0,,{\fs38}1학년 1학기 8/16주 · 공부 선택
+Dialogue: 0,0:00:24.67,0:00:25.33,Caption,,0,0,0,,{\fs38}8주차 결과 · 능력치 변화
+Dialogue: 0,0:00:25.33,0:00:26.00,Caption,,0,0,0,,{\fs38}1학년 1학기 9/16주 · 휴식 선택
+Dialogue: 0,0:00:26.00,0:00:26.67,Caption,,0,0,0,,{\fs38}9주차 결과 · 능력치 변화
+Dialogue: 0,0:00:26.67,0:00:27.33,Caption,,0,0,0,,{\fs38}1학년 1학기 10/16주 · 아르바이트 선택
+Dialogue: 0,0:00:27.33,0:00:28.00,Caption,,0,0,0,,{\fs38}10주차 결과 · 능력치 변화
+Dialogue: 0,0:00:28.00,0:00:28.67,Caption,,0,0,0,,{\fs38}1학년 1학기 11/16주 · 공부 선택
+Dialogue: 0,0:00:28.67,0:00:29.33,Caption,,0,0,0,,{\fs38}11주차 결과 · 능력치 변화
+Dialogue: 0,0:00:29.33,0:00:30.00,Caption,,0,0,0,,{\fs38}1학년 1학기 12/16주 · 휴식 선택
+Dialogue: 0,0:00:30.00,0:00:30.67,Caption,,0,0,0,,{\fs38}12주차 결과 · 능력치 변화
+Dialogue: 0,0:00:30.67,0:00:31.33,Caption,,0,0,0,,{\fs38}1학년 1학기 13/16주 · 공부 선택
+Dialogue: 0,0:00:31.33,0:00:32.00,Caption,,0,0,0,,{\fs38}13주차 결과 · 능력치 변화
+Dialogue: 0,0:00:32.00,0:00:32.67,Caption,,0,0,0,,{\fs38}1학년 1학기 14/16주 · 아르바이트 선택
+Dialogue: 0,0:00:32.67,0:00:33.33,Caption,,0,0,0,,{\fs38}14주차 결과 · 능력치 변화
+Dialogue: 0,0:00:33.33,0:00:34.00,Caption,,0,0,0,,{\fs38}1학년 1학기 15/16주 · 공부 선택
+Dialogue: 0,0:00:34.00,0:00:34.67,Caption,,0,0,0,,{\fs38}15주차 결과 · 능력치 변화
+Dialogue: 0,0:00:34.67,0:00:35.33,Caption,,0,0,0,,{\fs38}1학년 1학기 16/16주 · 휴식 선택
+Dialogue: 0,0:00:35.33,0:00:36.00,Caption,,0,0,0,,{\fs38}16주차 결과 · 능력치 변화
+Dialogue: 0,0:00:36.00,0:00:42.00,Caption,,0,0,0,,{\fs38}1학년 1학기 정산 · 16주 완료
+Dialogue: 0,0:00:42.00,0:00:45.00,Caption,,0,0,0,,{\fs38}포트폴리오 · 한 학기의 활동 기록
+Dialogue: 0,0:00:45.00,0:00:52.00,Caption,,0,0,0,,{\fs38}학기 결과 · 균형 목표 달성

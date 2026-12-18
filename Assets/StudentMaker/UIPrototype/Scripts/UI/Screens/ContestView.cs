@@ -11,6 +11,7 @@ namespace StudentMaker.UI
     {
         public override string Heading => "공모전·창업";
         int choice = -1;
+        public override string ActivityPreview => choice == 0 || choice == 1 ? ActivityKey.Assignment : ActivityKey.Idle;
         QuestDef Q => Payload as QuestDef ?? Store.Catalog.Find(QuestCatalog.SampleContestId);
         static readonly string[] Forms = { "팀", "개인" };
         public override void OnShown() { choice = -1; Rebuild(); }   // 이전 선택이 화면에 남지 않게 본문까지 다시 그린다

@@ -37,6 +37,7 @@ namespace StudentMaker.UI
         public ScrollRect contextScroll;
         public RectTransform activityRect;
         public ActivityDot activityDot;
+        ActivityBackdrop activityBackdrop;
 
         [Header("Overlay")]
         public ModalHost modal;
@@ -71,9 +72,9 @@ namespace StudentMaker.UI
             UIKit.Font = FontService.Resolve(library ? library.font : null);
             UIKit.Scale = store.Settings.fontScalePercent / 100f;
 
-            if (screenHost == null || views.Count == 0)
-                ShellBuilder.Build(this, canvas ? canvas.transform : null);   // 직렬화 참조가 없으면 런타임 생성
+            MobileShellBuilder.Build(this);   // Rebuild legacy serialized shells into the touch layout.
             RefreshViewList();
+            activityBackdrop = ActivityBackdrop.Install(this);
 
             if (EventSystem.current == null) EnsureEventSystem();
             UIKit.ApplyFontAndScale(canvas.transform);
@@ -82,6 +83,35 @@ namespace StudentMaker.UI
             modal.Hide();
             ApplyDisplay(store.Settings);
         }
+
+#if UNITY_EDITOR
+        /// <summary>Serialize the same mobile shell for a truthful edit-mode Game View preview.</summary>
+        public void RebuildMobileEditorPreview()
+        {
+            Instance = this;
+            if (!store) store = GetComponent<RunStore>() ?? gameObject.AddComponent<RunStore>();
+            if (!catalog) catalog = GetComponent<QuestCatalog>() ?? gameObject.AddComponent<QuestCatalog>();
+            if (!library) library = GetComponent<UIPrefabLibrary>();
+            store.Init(catalog);
+            // Edit preview never writes or advances the player's saved run.
+            store.Root.hasCurrent = false;
+            UIKit.Lib = library;
+            UIKit.Font = FontService.Resolve(library ? library.font : null);
+            UIKit.Scale = store.Settings.fontScalePercent / 100f;
+            MobileShellBuilder.Build(this);
+            RefreshViewList();
+            activityBackdrop = ActivityBackdrop.Install(this);
+            WireShell();
+            foreach (var view in views) view.gameObject.SetActive(false);
+            modal.Hide();
+            Show(ScreenId.Title, null, false);
+            UIKit.ApplyFontAndScale(canvas.transform);
+            Canvas.ForceUpdateCanvases();
+            MobileShellBuilder.Apply(this);
+            Canvas.ForceUpdateCanvases();
+            foreach (var proxy in canvas.GetComponentsInChildren<PixelFrameProxy>(true)) proxy.RefreshNow();
+        }
+#endif
 
         /// <summary>설정 화면의 화면 옵션. 창 모드는 16:9 크기만 쓴다.</summary>
         public static readonly (string key, string label, bool full, int w, int h)[] DisplayOptions =
@@ -95,6 +125,7 @@ namespace StudentMaker.UI
 
         public static void ApplyDisplay(AppSettings s)
         {
+            if (Application.isMobilePlatform) { Screen.orientation = ScreenOrientation.AutoRotation; Screen.autorotateToLandscapeLeft = Screen.autorotateToLandscapeRight = true; Screen.autorotateToPortrait = Screen.autorotateToPortraitUpsideDown = false; return; }
             if (s.fullscreen)
             {
                 var r = Screen.currentResolution;
@@ -133,8 +164,8 @@ namespace StudentMaker.UI
                 navButtons[i].onClick.AddListener(() => Guard(() => NavTo(idx)));
             }
             settingsButton.onClick.RemoveAllListeners();
-            settingsButton.onClick.AddListener(() => OpenSettings(settingsButton));
-            navButtons[6].gameObject.SetActive(AdminEnabled);
+            settingsButton.onClick.AddListener(OpenMobileMenu);
+            navButtons[6].gameObject.SetActive(false);
         }
 
         void NavTo(int idx)
@@ -260,7 +291,7 @@ namespace StudentMaker.UI
         public void UpdateShell()
         {
             var v = Current;
-            gameTitle.text = "대학생 키우기";
+            gameTitle.text = "대학생\n키우기";
             var run = store.Run;
             Stats? s = v ? v.HeaderOverride : null;
             bool hide = v && v.HideStats;
@@ -290,7 +321,19 @@ namespace StudentMaker.UI
             else if (run != null)
                 contextTerm.text = $"{Rules.TermLabel(run.term)} · {run.week}주차 / {Rules.WeeksPerTerm(run.mode)}주\n{Rules.ModeName(run.mode)} · {run.term}/{Rules.TermCount(run.mode)}학기";
             else contextTerm.text = "진행 중인 회차 없음";
-            if (activityDot) activityDot.Show(ActivityKeyFor(run));
+            string activity = v?.ActivityPreview ?? (v && v.id == ScreenId.Outcome ? ActivityKeyFor(run) : ActivityKey.Idle);
+            bool showAction = v && v.id == ScreenId.Outcome && run != null && run.hasPending;
+            if (activityDot)
+            {
+                activityDot.PreviewGender = v?.GenderPreview;
+                activityDot.SetAnimated(showAction);
+                activityDot.Show(activity);
+            }
+            if (activityBackdrop)
+            {
+                activityBackdrop.Show(activity);
+                activityBackdrop.SetResultPresentation(v && v.id == ScreenId.Outcome && run != null && run.hasPending);
+            }
             ApplyResponsive(true);
         }
 
@@ -307,34 +350,41 @@ namespace StudentMaker.UI
 
         void ApplyResponsive(bool force)
         {
-            var crt = (RectTransform)canvas.transform;
-            if (!force && crt.rect.size == lastCanvasSize) return;
-            lastCanvasSize = crt.rect.size;
-            float w = crt.rect.width;
-            float shellH = crt.rect.height - 192f;   // 상단 160 + 하단 32 (Shell 영역)
-            bool compact = w < 1700f;   // 4:3 등 좁은 화면: 좌측 180, 우측 270
-            float navW = compact ? 180 : 248, ctxW = compact ? 270 : 412;
-            navRect.offsetMax = new Vector2(32 + navW, navRect.offsetMax.y);
-            contextRect.offsetMin = new Vector2(-(32 + ctxW), contextRect.offsetMin.y);
-            contentRect.offsetMin = new Vector2(32 + navW + 20, contentRect.offsetMin.y);
-            contentRect.offsetMax = new Vector2(-(32 + ctxW + 20), contentRect.offsetMax.y);
+            MobileShellBuilder.Apply(this);
+        }
 
-            // 정사각형: 열 너비까지 키우되, 높이가 부족하면 안내 패널을 먼저 줄이고 그다음 정사각형을 비율 유지하며 줄인다.
-            float square = Mathf.Min(ctxW, shellH - MinInfoHeight - ShellGap);
-            square = Mathf.Clamp(square, MinSquare, ctxW);
-            if (activityRect)
+        public void OpenInfo()
+        {
+            modal.Open("진행 정보", panel =>
             {
-                activityRect.sizeDelta = new Vector2(square, square);
-                activityRect.anchoredPosition = new Vector2(-32, 32);
-            }
-            // 안내 패널: 도트 위쪽 영역 전체 (내용이 길면 패널 안의 ScrollView에서 스크롤)
-            contextRect.offsetMin = new Vector2(contextRect.offsetMin.x, 32 + square + ShellGap);
+                UIKit.Text(panel, contextTerm.text, 28, UIKit.Selected, true);
+                if (CurrentId == ScreenId.Week && store.Run != null) UIKit.Text(panel, Rules.SituationBody(store.Run.term, store.Run.week), 26, UIKit.BodyC);
+                foreach (var line in contextBody.GetComponentsInChildren<TMP_Text>(true))
+                    if (!string.IsNullOrEmpty(line.text)) UIKit.Text(panel, line.text, 26, line.color, line.fontStyle.HasFlag(FontStyles.Bold));
+            }, new (string, Func<bool>, bool)[] { ("닫기", () => true, true) }, MobileShellBuilder.infoButton.gameObject, 0);
+        }
+
+        public void OpenMobileMenu()
+        {
+            modal.Open("캠퍼스 메뉴", panel =>
+            {
+                bool canNavigate = store.HasRun && Current.NavLockReason == null;
+                foreach (int index in new[] { 2, 5, 6 })
+                {
+                    if (index == 6 && !AdminEnabled) continue;
+                    int target = index;
+                    UIKit.ActionButton(panel, NavLabels[index], () => { modal.Close(true); NavTo(target); }, false, canNavigate);
+                }
+                UIKit.ActionButton(panel, "환경 설정", () => { modal.Close(true); OpenSettings(settingsButton); }, false);
+                UIKit.ActionButton(panel, "타이틀로", () => { modal.Close(true); Show(ScreenId.Title, null, false); }, false);
+            }, new (string, Func<bool>, bool)[] { ("닫기", () => true, true) }, settingsButton.gameObject, 0);
         }
 
         // ── 입력 ──
         void Update()
         {
             ApplyResponsive(false);
+            KeepSelectedVisible();
             var kb = Keyboard.current;
             if (kb == null) return;
             if (kb.escapeKey.wasPressedThisFrame) Back();
@@ -432,6 +482,8 @@ namespace StudentMaker.UI
                 UIKit.ChoiceRow(fontBox, g, "font100", "100% (기본)", null, font == 100, on => { if (on) font = 100; });
                 UIKit.ChoiceRow(fontBox, g, "font115", "115% (크게)", null, font == 115, on => { if (on) font = 115; });
                 UIKit.Text(bodyRoot, "화면", UIKit.BodySize, UIKit.TitleC, true);
+                if (!Application.isMobilePlatform)
+                {
                 var dg = UIKit.Rect("DisplayGroup", bodyRoot);
                 UIKit.VStack(dg, UIKit.RowGap);
                 var dgroup = dg.gameObject.AddComponent<ToggleGroup>();
@@ -442,6 +494,8 @@ namespace StudentMaker.UI
                     UIKit.ChoiceRow(dg, dgroup, "disp_" + DisplayOptions[i].key, DisplayOptions[i].label, null, disp == i, on => { if (on) disp = cap; });
                 }
                 UIKit.Text(bodyRoot, "창 크기는 16:9 기준입니다. 전체 화면은 모니터 해상도를 사용합니다.", UIKit.SubSize, UIKit.Muted);
+                }
+                else UIKit.Text(bodyRoot, "가로 화면 · 기기 화면과 안전 영역에 자동 맞춤", UIKit.SubSize, UIKit.Muted);
                 UIKit.Text(bodyRoot, "설정은 회차와 별도로 저장됩니다. 취소 또는 Esc는 변경을 버립니다.", UIKit.SubSize, UIKit.Muted);
             }, new[]
             {

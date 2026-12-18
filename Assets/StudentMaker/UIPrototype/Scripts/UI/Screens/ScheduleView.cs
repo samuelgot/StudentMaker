@@ -12,8 +12,10 @@ namespace StudentMaker.UI
     {
         public override string Heading => "주간 일정표";
         List<int> draft;
+        string preview = ActivityKey.Idle;
+        public override string ActivityPreview => preview;
 
-        public override void OnShown() { draft = Run != null ? new List<int>(Run.weeklyPlan.Count == 5 ? Run.weeklyPlan : Rules.DefaultPlan()) : Rules.DefaultPlan(); Rebuild(); }
+        public override void OnShown() { preview = ActivityKey.Idle; draft = Run != null ? new List<int>(Run.weeklyPlan.Count == 5 ? Run.weeklyPlan : Rules.DefaultPlan()) : Rules.DefaultPlan(); Rebuild(); }
 
         bool Dirty => Run != null && draft != null && !draft.SequenceEqual(Run.weeklyPlan.Count == 5 ? Run.weeklyPlan : Rules.DefaultPlan());
 
@@ -27,11 +29,11 @@ namespace StudentMaker.UI
                 int day = i;
                 var row = UIKit.Framed(body, "Day_" + i, UIKit.Panel, UIKit.BorderC, out _, out _);
                 var h = UIKit.HStack(row, 16, 0, TextAnchor.MiddleLeft); h.padding = new RectOffset(20, 20, 8, 8);
-                UIKit.LE(row, UIKit.RowH, UIKit.RowH);
+                UIKit.LE(row, 104, 104);
                 var t = UIKit.Text(row, Rules.Weekdays[i] + "요일", UIKit.BodySize, UIKit.TitleC, true, TextAlignmentOptions.MidlineLeft);
                 UIKit.LE(t, -1, -1, 140, 140, 0);
-                var dd = UIKit.Dropdown(row, "Plan_" + i, Rules.ScheduleOptions, draft[i], v => { draft[day] = v; RefreshSide(); });
-                UIKit.LE(dd, 56, 56, 260, 320, 1);
+                var dd = UIKit.Dropdown(row, "Plan_" + i, Rules.ScheduleOptions, draft[i], v => { draft[day] = v; preview = new[] { ActivityKey.Class, ActivityKey.Assignment, ActivityKey.Study, ActivityKey.Career, ActivityKey.Work, ActivityKey.Rest }[v]; RefreshSide(); });
+                UIKit.LE(dd, 84, 84, 260, 320, 1);
             }
             DeadlineSection();
         }

@@ -1,0 +1,97 @@
+{
+    "schemaVersion": 1,
+    "hasCurrent": true,
+    "current": {
+        "gender": 1,
+        "runId": "9b4296424d04",
+        "mode": 1,
+        "name": "대학생",
+        "major": "게임공학",
+        "goal": 2,
+        "term": 1,
+        "week": 1,
+        "phase": 1,
+        "tutorialStep": 3,
+        "stats": {
+            "gpa10": 30,
+            "hp": 100,
+            "stress": 0,
+            "money": 300000,
+            "career": 0
+        },
+        "weeklyPlan": [
+            2,
+            1,
+            0,
+            2,
+            5
+        ],
+        "quests": [
+            {
+                "id": "S-SCH01",
+                "status": 1,
+                "count": 0,
+                "goalCount": 1,
+                "goalActivity": 0,
+                "form": "",
+                "acceptedTerm": 1,
+                "acceptedWeek": 1,
+                "completedTerm": 0,
+                "completedWeek": 0,
+                "endedTerm": 0,
+                "endedWeek": 0
+            },
+            {
+                "id": "S-CON01",
+                "status": 1,
+                "count": 0,
+                "goalCount": 3,
+                "goalActivity": 0,
+                "form": "팀",
+                "acceptedTerm": 1,
+                "acceptedWeek": 1,
+                "completedTerm": 0,
+                "completedWeek": 0,
+                "endedTerm": 0,
+                "endedWeek": 0
+            }
+        ],
+        "exposedQuestIds": [
+            "S-SCH01",
+            "S-CAR01",
+            "S-CON01",
+            "S-ACA01"
+        ],
+        "history": [],
+        "termReports": [],
+        "hasPending": false,
+        "pending": {
+            "term": 0,
+            "week": 0,
+            "activity": 0,
+            "label": "",
+            "resultText": "",
+            "before": {
+                "gpa10": 0,
+                "hp": 0,
+                "stress": 0,
+                "money": 0,
+                "career": 0
+            },
+            "after": {
+                "gpa10": 0,
+                "hp": 0,
+                "stress": 0,
+                "money": 0,
+                "career": 0
+            },
+            "entrySeqs": [],
+            "completedQuestTitles": []
+        },
+        "nextSeq": 1,
+        "startedAt": "2026-12-16 16:56"
+    },
+    "completed": [],
+    "approvedCatalog": [],
+    "savedAt": "2026-12-16 16:56:34"
+}

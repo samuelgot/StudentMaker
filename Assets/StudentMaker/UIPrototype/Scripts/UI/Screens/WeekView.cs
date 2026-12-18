@@ -12,6 +12,7 @@ namespace StudentMaker.UI
     {
         public override string Heading => "주간 메인";
         Activity? selected;
+        public override string ActivityPreview => selected.HasValue ? ActivityKey.From(selected.Value) : ActivityKey.Idle;
         int selTerm = -1, selWeek = -1;
 
         public override void OnShown()
@@ -24,24 +25,25 @@ namespace StudentMaker.UI
             var r = Run;
             if (r == null) { UIKit.EmptyState(body, "진행 중인 회차가 없습니다.", "타이틀로", () => Flow.Show(ScreenId.Title)); return; }
             if (r.week != selWeek || r.term != selTerm) { selected = null; selTerm = r.term; selWeek = r.week; }
-            Para(Rules.SituationTitle(r.term, r.week), 34, UIKit.TitleC, true);
-            Para(Rules.SituationBody(r.term, r.week));
-            Gap(8);
-            UIKit.Label(body, "이번 주 활동 (하나 선택)");
+            Para(Rules.SituationTitle(r.term, r.week), 30, UIKit.TitleC, true);
+            Para("활동을 눌러 효과를 확인하세요.", 22, UIKit.Muted);
             var g = body.gameObject.GetComponent<ToggleGroup>() ?? body.gameObject.AddComponent<ToggleGroup>();
             g.allowSwitchOff = true;
             var opts = new[] { ('A', Activity.Study), ('B', Activity.Work), ('C', Activity.Rest) };
+            var choices = UIKit.Rect("TouchChoices", body);
+            UIKit.HStack(choices, 14, 0, TextAnchor.UpperLeft, true);
+            UIKit.LE(choices, 170, 170);
             foreach (var (key, act) in opts)
             {
                 var d = Rules.Delta(act);
                 string desc = act switch
                 {
-                    Activity.Study => "도서관에서 과제와 복습을 한다.",
-                    Activity.Work => "카페 아르바이트로 생활비를 번다.",
-                    _ => "기숙사에서 푹 쉬며 컨디션을 회복한다."
+                    Activity.Study => "학점 +0.2\n체력 -10 · 스트레스 +10",
+                    Activity.Work => "자금 +4만원\n체력 -8 · 스트레스 +5",
+                    _ => "체력 +15\n스트레스 -12"
                 };
                 var cap = act;
-                UIKit.ChoiceRow(body, g, "act_" + act, $"{key}  {Rules.ActivityName(act)}", desc, selected == act, on =>
+                UIKit.TouchActivity(choices, g, "act_" + act, Rules.ActivityName(act), desc, selected == act, on =>
                 {
                     if (on) selected = cap; else if (selected == cap) selected = null;
                     RefreshSide();

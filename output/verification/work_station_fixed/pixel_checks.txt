@@ -1,0 +1,18 @@
+PASS Male counter sample 1: exact pixel match
+PASS Male counter sample 2: exact pixel match
+PASS Male counter sample 3: exact pixel match
+PASS Male counter sample 4: exact pixel match
+PASS Male counter sample 5: exact pixel match
+PASS Male counter sample 6: exact pixel match
+PASS Male counter sample 7: exact pixel match
+PASS Female counter sample 1: exact pixel match
+PASS Female counter sample 2: exact pixel match
+PASS Female counter sample 3: exact pixel match
+PASS Female counter sample 4: exact pixel match
+PASS Female counter sample 5: exact pixel match
+PASS Female counter sample 6: exact pixel match
+PASS Female counter sample 7: exact pixel match
+PASS unchanged study/rest asset: Assets\StudentMaker\UIPrototype\Resources\ActivitySheets\study.png
+PASS unchanged study/rest asset: Assets\StudentMaker\UIPrototype\Resources\ActivitySheets\rest.png
+PASS unchanged study/rest asset: Assets\StudentMaker\UIPrototype\Resources\ActivitySheets\FemaleActivities\study.png
+PASS unchanged study/rest asset: Assets\StudentMaker\UIPrototype\Resources\ActivitySheets\FemaleActivities\rest.png

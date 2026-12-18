@@ -1,0 +1,7 @@
+Character=work
+Texture=male
+Size=(1254.00, 1254.00)
+Offset=(0.00, 0.00)
+Animated=False
+MaleMaster=True
+FemaleMaster=True

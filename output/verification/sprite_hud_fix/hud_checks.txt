@@ -1,0 +1,7 @@
+Viewport=844x390
+LeftWidth=1250.154 ContentWidth=1250.154
+RightWidth=260 PortraitWidth=260
+TitleHidden=True
+StatWidths=296.54,296.54,296.54,296.54
+Icons=9
+Character=female:study Animated=False

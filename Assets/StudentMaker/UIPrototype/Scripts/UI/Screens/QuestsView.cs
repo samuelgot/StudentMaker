@@ -18,12 +18,12 @@ namespace StudentMaker.UI
 
         public override void BuildBody()
         {
-            var tabs = UIKit.Row(body, "Tabs", 8);
+            var tabs = UIKit.HorizontalTabs(body, "Tabs");
             foreach (var f in Filters)
             {
                 var cap = f;
                 var b = UIKit.ActionButton(tabs, f, () => { filter = cap; selectedId = null; Rebuild(); }, filter == f, true, "Tab_" + f);
-                UIKit.LE(b, 56, 56, 110, 110);
+                UIKit.LE(b, 84, 84, 120, 120);
             }
             var list = Visible();
             Store.MarkExposed(list.Select(q => q.id));

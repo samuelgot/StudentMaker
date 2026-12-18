@@ -11,7 +11,14 @@ namespace StudentMaker.Core
     public class SaveService : MonoBehaviour
     {
         public const int SchemaVersion = 1;
+#if UNITY_EDITOR
+        // Editor demonstrations and regression checks use an isolated profile, never the player's files.
+        public static string EditorFolderOverride;
+        public static string Folder => string.IsNullOrEmpty(EditorFolderOverride)
+            ? Path.Combine(Application.persistentDataPath, "StudentMakerUI") : EditorFolderOverride;
+#else
         public static string Folder => Path.Combine(Application.persistentDataPath, "StudentMakerUI");
+#endif
         public static string SavePath => Path.Combine(Folder, "save_v1.json");
         public static string SettingsPath => Path.Combine(Folder, "settings_v1.json");
 

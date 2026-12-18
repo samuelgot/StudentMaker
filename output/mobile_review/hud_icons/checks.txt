@@ -1,0 +1,173 @@
+PASS Generated Korean pixel font selected
+PASS Bitmap text material selected
+PASS Korean, numbers and UI symbols covered
+PASS Pixel font atlases use Point filtering
+PASS Real bold pixel typeface connected
+PASS 844x390 exact viewport
+PASS 844x390 HUD and dock inside screen
+PASS 844x390 body and bottom dock never overlap
+PASS 844x390 three side-by-side activities
+PASS 844x390 touch target >=44px: Choice_act_Study
+PASS 844x390 full activity visible without scrolling: Choice_act_Study
+PASS 844x390 generated sliced frame: Choice_act_Study
+PASS 844x390 touch target >=44px: Choice_act_Work
+PASS 844x390 full activity visible without scrolling: Choice_act_Work
+PASS 844x390 generated sliced frame: Choice_act_Work
+PASS 844x390 touch target >=44px: Choice_act_Rest
+PASS 844x390 full activity visible without scrolling: Choice_act_Rest
+PASS 844x390 generated sliced frame: Choice_act_Rest
+PASS 844x390 confirm disabled before selection
+PASS 844x390 confirm enabled after selection
+PASS 844x390 four primary destinations plus menu
+PASS 844x390 dock touch height: Nav_메인
+PASS 844x390 dock touch height: Nav_일정표
+PASS 844x390 dock touch height: Nav_퀘스트
+PASS 844x390 dock touch height: Nav_기록
+PASS 844x390 dock touch height: Nav_메뉴
+PASS 844x390 readable information drawer inside screen
+PASS 844x390 secondary destinations available from menu
+PASS 1280x720 exact viewport
+PASS 1280x720 HUD and dock inside screen
+PASS 1280x720 body and bottom dock never overlap
+PASS 1280x720 three side-by-side activities
+PASS 1280x720 touch target >=44px: Choice_act_Study
+PASS 1280x720 full activity visible without scrolling: Choice_act_Study
+PASS 1280x720 generated sliced frame: Choice_act_Study
+PASS 1280x720 touch target >=44px: Choice_act_Work
+PASS 1280x720 full activity visible without scrolling: Choice_act_Work
+PASS 1280x720 generated sliced frame: Choice_act_Work
+PASS 1280x720 touch target >=44px: Choice_act_Rest
+PASS 1280x720 full activity visible without scrolling: Choice_act_Rest
+PASS 1280x720 generated sliced frame: Choice_act_Rest
+PASS 1280x720 confirm disabled before selection
+PASS 1280x720 confirm enabled after selection
+PASS 1280x720 four primary destinations plus menu
+PASS 1280x720 dock touch height: Nav_메인
+PASS 1280x720 dock touch height: Nav_일정표
+PASS 1280x720 dock touch height: Nav_퀘스트
+PASS 1280x720 dock touch height: Nav_기록
+PASS 1280x720 dock touch height: Nav_메뉴
+PASS 1280x720 readable information drawer inside screen
+PASS 1280x720 secondary destinations available from menu
+PASS 1920x900 exact viewport
+PASS 1920x900 HUD and dock inside screen
+PASS 1920x900 body and bottom dock never overlap
+PASS 1920x900 three side-by-side activities
+PASS 1920x900 touch target >=44px: Choice_act_Study
+PASS 1920x900 full activity visible without scrolling: Choice_act_Study
+PASS 1920x900 generated sliced frame: Choice_act_Study
+PASS 1920x900 touch target >=44px: Choice_act_Work
+PASS 1920x900 full activity visible without scrolling: Choice_act_Work
+PASS 1920x900 generated sliced frame: Choice_act_Work
+PASS 1920x900 touch target >=44px: Choice_act_Rest
+PASS 1920x900 full activity visible without scrolling: Choice_act_Rest
+PASS 1920x900 generated sliced frame: Choice_act_Rest
+PASS 1920x900 confirm disabled before selection
+PASS 1920x900 confirm enabled after selection
+PASS 1920x900 four primary destinations plus menu
+PASS 1920x900 dock touch height: Nav_메인
+PASS 1920x900 dock touch height: Nav_일정표
+PASS 1920x900 dock touch height: Nav_퀘스트
+PASS 1920x900 dock touch height: Nav_기록
+PASS 1920x900 dock touch height: Nav_메뉴
+PASS 1920x900 readable information drawer inside screen
+PASS 1920x900 secondary destinations available from menu
+PASS Notch and home gesture safe area respected
+PASS Mobile screen builds: Title
+PASS Pixel typeface on Title
+PASS Touch control height >=44px on Title: Btn_새 게임
+PASS Touch control height >=44px on Title: Btn_이어하기
+PASS Touch control height >=44px on Title: Btn_엔딩 도감
+PASS Touch control height >=44px on Title: Btn_설정
+PASS Touch control height >=44px on Title: Btn_종료
+PASS Mobile screen builds: Admission
+PASS Pixel typeface on Admission
+PASS Touch control height >=44px on Admission: NameField
+PASS Touch control height >=44px on Admission: Choice_gender_Male
+PASS Touch control height >=44px on Admission: Choice_gender_Female
+PASS Touch control height >=44px on Admission: MajorField
+PASS Touch control height >=44px on Admission: Choice_goal_Academic
+PASS Touch control height >=44px on Admission: Choice_goal_Career
+PASS Touch control height >=44px on Admission: Choice_goal_Balance
+PASS Touch control height >=44px on Admission: Choice_mode_Standard
+PASS Touch control height >=44px on Admission: Choice_mode_Exhibition
+PASS Mobile screen builds: Schedule
+PASS Pixel typeface on Schedule
+PASS Touch control height >=44px on Schedule: Plan_0
+PASS Touch control height >=44px on Schedule: Plan_1
+PASS Touch control height >=44px on Schedule: Plan_2
+PASS Touch control height >=44px on Schedule: Plan_3
+PASS Touch control height >=44px on Schedule: Plan_4
+PASS Mobile screen builds: Quests
+PASS Pixel typeface on Quests
+PASS Touch control height >=44px on Quests: Tab_전체
+PASS Touch control height >=44px on Quests: Tab_학사
+PASS Touch control height >=44px on Quests: Tab_장학
+PASS Touch control height >=44px on Quests: Tab_비교과
+PASS Touch control height >=44px on Quests: Tab_취업
+PASS Touch control height >=44px on Quests: Tab_창업
+PASS Touch control height >=44px on Quests: Row_q_S-SCH01
+PASS Touch control height >=44px on Quests: Row_q_S-CAR01
+PASS Touch control height >=44px on Quests: Row_q_S-CON01
+PASS Touch control height >=44px on Quests: Row_q_S-ACA01
+PASS Touch control height >=44px on Quests: Row_q_W24-20261210-001
+PASS Touch control height >=44px on Quests: Row_q_W24-20261210-002
+PASS Touch control height >=44px on Quests: Row_q_W24-20261210-003
+PASS Touch control height >=44px on Quests: Row_q_W24-20261210-004
+PASS Touch control height >=44px on Quests: Row_q_W24-20261210-005
+PASS Touch control height >=44px on Quests: Row_q_W24-20261210-006
+PASS Touch control height >=44px on Quests: Row_q_W24-20261210-007
+PASS Touch control height >=44px on Quests: Row_q_W24-20261210-008
+PASS Touch control height >=44px on Quests: Row_q_W24-20261210-009
+PASS Touch control height >=44px on Quests: Row_q_W24-20261210-010
+PASS Mobile screen builds: History
+PASS Pixel typeface on History
+PASS Touch control height >=44px on History: Btn_메인으로
+PASS Mobile screen builds: Profile
+PASS Pixel typeface on Profile
+PASS Mobile screen builds: Portfolio
+PASS Pixel typeface on Portfolio
+PASS Touch control height >=44px on Portfolio: Tab_전체
+PASS Touch control height >=44px on Portfolio: Tab_학업
+PASS Touch control height >=44px on Portfolio: Tab_비교과
+PASS Touch control height >=44px on Portfolio: Tab_프로젝트
+PASS Touch control height >=44px on Portfolio: Tab_수상
+PASS Touch control height >=44px on Portfolio: Tab_진로
+PASS Touch control height >=44px on Portfolio: Tab_창업
+PASS Mobile screen builds: ResultsIndex
+PASS Pixel typeface on ResultsIndex
+PASS Study mobile result remains transparent
+PASS Study central actor preserved
+PASS Study essential stat tile visible: StatTile_학점
+PASS Study essential stat tile visible: StatTile_체력
+PASS Study essential stat tile visible: StatTile_스트레스
+PASS Study essential stat tile visible: StatTile_자금
+PASS Study choice surface restored
+PASS Work mobile result remains transparent
+PASS Work central actor preserved
+PASS Work essential stat tile visible: StatTile_학점
+PASS Work essential stat tile visible: StatTile_체력
+PASS Work essential stat tile visible: StatTile_스트레스
+PASS Work essential stat tile visible: StatTile_자금
+PASS Work choice surface restored
+PASS Rest mobile result remains transparent
+PASS Rest central actor preserved
+PASS Rest essential stat tile visible: StatTile_학점
+PASS Rest essential stat tile visible: StatTile_체력
+PASS Rest essential stat tile visible: StatTile_스트레스
+PASS Rest essential stat tile visible: StatTile_자금
+PASS Rest choice surface restored
+PASS Career mobile result remains transparent
+PASS Career central actor preserved
+PASS Career essential stat tile visible: StatTile_학점
+PASS Career essential stat tile visible: StatTile_체력
+PASS Career essential stat tile visible: StatTile_스트레스
+PASS Career essential stat tile visible: StatTile_자금
+PASS Career choice surface restored
+PASS Scrollable settings dialog fits landscape viewport
+PASS Original save/settings restored: save_v1.json
+PASS Original save/settings restored: save_v1.json.bak
+PASS Original save/settings restored: save_v1.json.tmp
+PASS Original save/settings restored: settings_v1.json
+PASS Original save/settings restored: settings_v1.json.bak
+PASS Original save/settings restored: settings_v1.json.tmp

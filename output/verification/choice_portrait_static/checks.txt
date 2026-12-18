@@ -1,0 +1,44 @@
+PASS Male_none fixed idle pose
+PASS Male_none sample 0 frozen frame
+PASS Male_none sample 1 frozen frame
+PASS Male_none sample 2 frozen frame
+PASS Male_none sample 3 frozen frame
+PASS Male_Study fixed idle pose
+PASS Male_Study sample 0 frozen frame
+PASS Male_Study sample 1 frozen frame
+PASS Male_Study sample 2 frozen frame
+PASS Male_Study sample 3 frozen frame
+PASS Male_Work fixed idle pose
+PASS Male_Work sample 0 frozen frame
+PASS Male_Work sample 1 frozen frame
+PASS Male_Work sample 2 frozen frame
+PASS Male_Work sample 3 frozen frame
+PASS Male_Rest fixed idle pose
+PASS Male_Rest sample 0 frozen frame
+PASS Male_Rest sample 1 frozen frame
+PASS Male_Rest sample 2 frozen frame
+PASS Male_Rest sample 3 frozen frame
+PASS Male result action resumes
+PASS Male result frames actually advance
+PASS Female_none fixed idle pose
+PASS Female_none sample 0 frozen frame
+PASS Female_none sample 1 frozen frame
+PASS Female_none sample 2 frozen frame
+PASS Female_none sample 3 frozen frame
+PASS Female_Study fixed idle pose
+PASS Female_Study sample 0 frozen frame
+PASS Female_Study sample 1 frozen frame
+PASS Female_Study sample 2 frozen frame
+PASS Female_Study sample 3 frozen frame
+PASS Female_Work fixed idle pose
+PASS Female_Work sample 0 frozen frame
+PASS Female_Work sample 1 frozen frame
+PASS Female_Work sample 2 frozen frame
+PASS Female_Work sample 3 frozen frame
+PASS Female_Rest fixed idle pose
+PASS Female_Rest sample 0 frozen frame
+PASS Female_Rest sample 1 frozen frame
+PASS Female_Rest sample 2 frozen frame
+PASS Female_Rest sample 3 frozen frame
+PASS Female result action resumes
+PASS Female result frames actually advance

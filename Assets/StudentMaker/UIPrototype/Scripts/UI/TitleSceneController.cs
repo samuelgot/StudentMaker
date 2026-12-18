@@ -9,6 +9,12 @@ namespace StudentMaker.UI
         public static bool StartRequested { get; private set; }
         bool starting;
 
+        void Start()
+        {
+            // Use the same landscape-safe title/menu instead of the legacy desktop splash layout.
+            if (!starting) SceneManager.LoadScene(GameScenePath);
+        }
+
         public void StartGame()
         {
             if (starting) return;

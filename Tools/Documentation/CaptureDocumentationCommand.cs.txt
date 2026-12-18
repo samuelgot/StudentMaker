@@ -1,0 +1,42 @@
+using System; using System.Collections; using System.Collections.Generic; using System.IO; using System.Linq; using UnityEngine; using UnityEngine.UI; using StudentMaker.Core; using StudentMaker.UI;
+internal class CommandScript : IRunCommand {
+ const string Dir="C:/GitHub/StudentMaker/output/documentation_capture/current";
+ public void Execute(ExecutionResult result) { Directory.CreateDirectory(Dir); GameFlow.Instance.StartCoroutine(Capture()); result.Log("Started isolated documentation play capture."); }
+ IEnumerator Capture() {
+ var f=GameFlow.Instance; string snapshot=JsonUtility.ToJson(f.Store.Root);
+ var files=new Dictionary<string,byte[]>();
+ foreach(var path in new[]{SaveService.SavePath,SaveService.SettingsPath}) foreach(var suffix in new[]{"",".bak",".tmp"}) {var file=path+suffix;files[file]=File.Exists(file)?File.ReadAllBytes(file):null;}
+ var notes=new List<string>(); int captures=0;
+ try {
+ foreach(CharacterGender gender in Enum.GetValues(typeof(CharacterGender))) {
+ f.Store.Root.hasCurrent=true; f.Store.Root.current=new RunState {name="대학생",major="게임공학",gender=gender,mode=GameMode.Standard,goal=Goal.Balance,runId="documentation-capture",phase=RunPhase.Week,stats=new Stats(30,100,0,300000,0),weeklyPlan=Rules.DefaultPlan()};
+ foreach(var activity in new[]{Activity.Study,Activity.Work,Activity.Rest}) {
+ f.Show(ScreenId.Week,null,false); yield return new WaitForEndOfFrame();
+ f.Current.body.GetComponentsInChildren<Toggle>().Single(t=>t.name=="Choice_act_"+activity).isOn=true;
+ yield return new WaitForSecondsRealtime(.1f);yield return new WaitForEndOfFrame();
+ string prefix=gender+"_"+activity;
+ ScreenCapture.CaptureScreenshot(Dir+"/"+prefix+"_choice.png"); captures++;
+ var corners=new Vector3[4];f.activityRect.GetWorldCorners(corners);var low=RectTransformUtility.WorldToScreenPoint(null,corners[0]);var high=RectTransformUtility.WorldToScreenPoint(null,corners[2]);
+ File.WriteAllText(Dir+"/portrait_crop.txt",$"{Mathf.CeilToInt(low.x)},{Mathf.CeilToInt(Screen.height-high.y)},{Mathf.FloorToInt(high.x)},{Mathf.FloorToInt(Screen.height-low.y)}");
+ yield return new WaitForSecondsRealtime(.35f);
+ var run=f.Store.Run;var before=run.stats;var after=Rules.Apply(before,activity);run.stats=after;run.phase=RunPhase.Outcome;run.hasPending=true;run.pending=new PendingOutcome {term=run.term,week=run.week,activity=activity,label=Rules.ActivityName(activity),before=before,after=after,resultText=Rules.ResultSentence(activity,before,after)};
+ f.Show(ScreenId.Outcome,null,false);
+ for(int i=0;i<8;i++) { yield return new WaitForSecondsRealtime(.25f);yield return new WaitForEndOfFrame();ScreenCapture.CaptureScreenshot(Dir+"/"+prefix+"_result_"+i+".png");captures++;notes.Add(prefix+" frame "+i+" animationIndex="+f.activityDot.FrameIndex+" source="+f.activityDot.image.sprite.texture.name); }
+ run.hasPending=false;run.pending=new PendingOutcome();run.week++;run.phase=RunPhase.Week;
+ f.Show(ScreenId.Week,null,false);yield return new WaitForEndOfFrame();
+ ScreenCapture.CaptureScreenshot(Dir+"/"+prefix+"_restored.png");captures++;
+ yield return new WaitForSecondsRealtime(.15f);
+ } }
+ yield return new WaitForEndOfFrame();
+ }
+ finally {
+ f.Store.Root.hasCurrent=false;f.Show(ScreenId.Title,null,false);
+ var original=JsonUtility.FromJson<SaveRoot>(snapshot);f.Store.Root.hasCurrent=original.hasCurrent;f.Store.Root.current=original.current;f.Store.Root.completed=original.completed;f.Store.Root.approvedCatalog=original.approvedCatalog;f.Store.Root.savedAt=original.savedAt;
+ // Save/settings files are read for verification only, never modified.
+ bool restored=files.All(pair=>pair.Value==null?!File.Exists(pair.Key):File.Exists(pair.Key)&&File.ReadAllBytes(pair.Key).SequenceEqual(pair.Value));
+ File.WriteAllText(Dir+"/save_restore.txt","Six save/settings files byte-exact restored="+restored);
+ if(!restored)Debug.LogError("Documentation capture could not restore save files.");
+ }
+ File.WriteAllLines(Dir+"/frames.txt",notes);File.WriteAllText(Dir+"/complete.txt",captures.ToString());
+ }
+}

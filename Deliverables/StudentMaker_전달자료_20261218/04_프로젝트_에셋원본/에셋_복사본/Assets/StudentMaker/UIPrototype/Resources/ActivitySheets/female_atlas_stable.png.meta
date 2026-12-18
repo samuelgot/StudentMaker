@@ -1,0 +1,847 @@
+fileFormatVersion: 2
+guid: d19b33056a91a7e4495ab87c64acdc48
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6324045877609728634
+    second: female_atlas_stable_0
+  - first:
+      213: -6144508265596166838
+    second: female_atlas_stable_1
+  - first:
+      213: 9114028692611564553
+    second: female_atlas_stable_2
+  - first:
+      213: 5666963324891628934
+    second: female_atlas_stable_3
+  - first:
+      213: 223928303089828527
+    second: female_atlas_stable_4
+  - first:
+      213: 706567331635704139
+    second: female_atlas_stable_5
+  - first:
+      213: 5271169050754771683
+    second: female_atlas_stable_6
+  - first:
+      213: -4001376558218543811
+    second: female_atlas_stable_7
+  - first:
+      213: 3513475049310805633
+    second: female_atlas_stable_8
+  - first:
+      213: -6998697797242473018
+    second: female_atlas_stable_9
+  - first:
+      213: 1503520152671814633
+    second: female_atlas_stable_10
+  - first:
+      213: -6813506579688760165
+    second: female_atlas_stable_11
+  - first:
+      213: 3338528828311317899
+    second: female_atlas_stable_12
+  - first:
+      213: -2556920907649198872
+    second: female_atlas_stable_13
+  - first:
+      213: 4371108183219721805
+    second: female_atlas_stable_14
+  - first:
+      213: -2951968565888549272
+    second: female_atlas_stable_15
+  - first:
+      213: -1902230217518233378
+    second: female_atlas_stable_16
+  - first:
+      213: -3928217630972302880
+    second: female_atlas_stable_17
+  - first:
+      213: 252983924114154583
+    second: female_atlas_stable_18
+  - first:
+      213: 4429544639037725178
+    second: female_atlas_stable_19
+  - first:
+      213: -7533913847161677767
+    second: female_atlas_stable_20
+  - first:
+      213: 5013661486125512518
+    second: female_atlas_stable_21
+  - first:
+      213: -2232090912994737700
+    second: female_atlas_stable_22
+  - first:
+      213: 4354068553139219999
+    second: female_atlas_stable_23
+  - first:
+      213: 8226752407631026636
+    second: female_atlas_stable_24
+  - first:
+      213: -328316124588868297
+    second: female_atlas_stable_25
+  - first:
+      213: 8304608276566302078
+    second: female_atlas_stable_26
+  - first:
+      213: 8538649736010345041
+    second: female_atlas_stable_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: female_atlas_stable_0
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1424
+        width: 110
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a833e283683c750800000000000000
+      internalID: 6324045877609728634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_1
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1422
+        width: 116
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d50b599425abaa0800000000000000
+      internalID: -6144508265596166838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_2
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1420
+        width: 116
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90484d7cec88b7e70800000000000000
+      internalID: 9114028692611564553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_3
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 1420
+        width: 116
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685055f7e1915ae40800000000000000
+      internalID: 5666963324891628934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_4
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1191
+        width: 180
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa243d0fa9d8b1300800000000000000
+      internalID: 223928303089828527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_5
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1191
+        width: 183
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41ba0c9e3b3ec900800000000000000
+      internalID: 706567331635704139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_6
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1190
+        width: 178
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea6545e254f62940800000000000000
+      internalID: 5271169050754771683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_7
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1192
+        width: 179
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dfec278314878c0800000000000000
+      internalID: -4001376558218543811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 940
+        width: 244
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e5e5131fe52c030800000000000000
+      internalID: 3513475049310805633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_9
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 948
+        width: 215
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5bd012f61afde90800000000000000
+      internalID: -6998697797242473018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_10
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 947
+        width: 219
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e305a4ec939dd410800000000000000
+      internalID: 1503520152671814633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_11
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 949
+        width: 218
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c5dd28ddf8171a0800000000000000
+      internalID: -6813506579688760165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_12
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 722
+        width: 186
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8da5e3f746d45e20800000000000000
+      internalID: 3338528828311317899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_13
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 721
+        width: 186
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4dccc4bfdf38cd0800000000000000
+      internalID: -2556920907649198872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_14
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 720
+        width: 186
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d465d97cbbb49ac30800000000000000
+      internalID: 4371108183219721805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_15
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 722
+        width: 190
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ef712ca308807d0800000000000000
+      internalID: -2951968565888549272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_16
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 490
+        width: 176
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8cfc312bbe995e0800000000000000
+      internalID: -1902230217518233378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_17
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 488
+        width: 160
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9287190ea2c79c0800000000000000
+      internalID: -3928217630972302880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_18
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 488
+        width: 186
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75465b2e987c28300800000000000000
+      internalID: 252983924114154583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_19
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 491
+        width: 155
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af954966167e87d30800000000000000
+      internalID: 4429544639037725178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_20
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 252
+        width: 157
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938188bb549227790800000000000000
+      internalID: -7533913847161677767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_21
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 252
+        width: 163
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6477190ee8a149540800000000000000
+      internalID: 5013661486125512518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_22
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 252
+        width: 155
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1429804250601e0800000000000000
+      internalID: -2232090912994737700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_23
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 252
+        width: 159
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1eef8db742cc6c30800000000000000
+      internalID: 4354068553139219999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_24
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 10
+        width: 206
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9dfef3abb4b2270800000000000000
+      internalID: 8226752407631026636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_25
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 0
+        width: 212
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73df8d36936917bf0800000000000000
+      internalID: -328316124588868297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_26
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 9
+        width: 207
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7dd0835a35ef3370800000000000000
+      internalID: 8304608276566302078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_atlas_stable_27
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 10
+        width: 204
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a2168f1b06f7670800000000000000
+      internalID: 8538649736010345041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      female_atlas_stable_0: 6324045877609728634
+      female_atlas_stable_1: -6144508265596166838
+      female_atlas_stable_10: 1503520152671814633
+      female_atlas_stable_11: -6813506579688760165
+      female_atlas_stable_12: 3338528828311317899
+      female_atlas_stable_13: -2556920907649198872
+      female_atlas_stable_14: 4371108183219721805
+      female_atlas_stable_15: -2951968565888549272
+      female_atlas_stable_16: -1902230217518233378
+      female_atlas_stable_17: -3928217630972302880
+      female_atlas_stable_18: 252983924114154583
+      female_atlas_stable_19: 4429544639037725178
+      female_atlas_stable_2: 9114028692611564553
+      female_atlas_stable_20: -7533913847161677767
+      female_atlas_stable_21: 5013661486125512518
+      female_atlas_stable_22: -2232090912994737700
+      female_atlas_stable_23: 4354068553139219999
+      female_atlas_stable_24: 8226752407631026636
+      female_atlas_stable_25: -328316124588868297
+      female_atlas_stable_26: 8304608276566302078
+      female_atlas_stable_27: 8538649736010345041
+      female_atlas_stable_3: 5666963324891628934
+      female_atlas_stable_4: 223928303089828527
+      female_atlas_stable_5: 706567331635704139
+      female_atlas_stable_6: 5271169050754771683
+      female_atlas_stable_7: -4001376558218543811
+      female_atlas_stable_8: 3513475049310805633
+      female_atlas_stable_9: -6998697797242473018
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2 @@
+StudentLifeUI icons=9 hiddenTitle=True transientSprites=0
+Title icons=9 hiddenTitle=True transientSprites=0

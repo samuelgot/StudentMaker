@@ -1,0 +1,77 @@
+PASS Female admission preview
+PASS Female standard run created
+PASS Tutorial does not consume a week
+PASS Plan edit has no stat/time cost
+PASS Week 1 environment and female action
+PASS Week 1 outcome
+PASS Week 1 single activity record
+PASS Duplicate commit rejected
+PASS Week 1 progression
+PASS Week 2 environment and female action
+PASS Week 2 outcome
+PASS Week 2 single activity record
+PASS Week 2 progression
+PASS Week 3 environment and female action
+PASS Week 3 outcome
+PASS Week 3 single activity record
+PASS Week 3 progression
+PASS Week 4 environment and female action
+PASS Week 4 outcome
+PASS Week 4 single activity record
+PASS Week 4 progression
+PASS Week 5 environment and female action
+PASS Week 5 outcome
+PASS Week 5 single activity record
+PASS Week 5 progression
+PASS Week 6 environment and female action
+PASS Week 6 outcome
+PASS Week 6 single activity record
+PASS Week 6 progression
+PASS Week 7 environment and female action
+PASS Week 7 outcome
+PASS Week 7 single activity record
+PASS Week 7 progression
+PASS Week 8 environment and female action
+PASS Week 8 outcome
+PASS Week 8 single activity record
+PASS Week 8 progression
+PASS Week 9 environment and female action
+PASS Week 9 outcome
+PASS Week 9 single activity record
+PASS Week 9 progression
+PASS Week 10 environment and female action
+PASS Week 10 outcome
+PASS Week 10 single activity record
+PASS Week 10 progression
+PASS Week 11 environment and female action
+PASS Week 11 outcome
+PASS Week 11 single activity record
+PASS Week 11 progression
+PASS Week 12 environment and female action
+PASS Week 12 outcome
+PASS Week 12 single activity record
+PASS Week 12 progression
+PASS Week 13 environment and female action
+PASS Week 13 outcome
+PASS Week 13 single activity record
+PASS Week 13 progression
+PASS Week 14 environment and female action
+PASS Week 14 outcome
+PASS Week 14 single activity record
+PASS Week 14 progression
+PASS Week 15 environment and female action
+PASS Week 15 outcome
+PASS Week 15 single activity record
+PASS Week 15 progression
+PASS Week 16 environment and female action
+PASS Week 16 outcome
+PASS Week 16 single activity record
+PASS Week 16 progression
+PASS Full first semester completed
+PASS Expected final stats 4.2/78/20/460000/1
+PASS 16 distinct weekly activities
+PASS Plan persisted and balance goal achieved
+PASS Semester save
+PASS Reload resumes semester result with female appearance
+PASS Next semester starts at week 1
+PASS Video duration under 60 seconds

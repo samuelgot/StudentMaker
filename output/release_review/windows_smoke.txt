@@ -1,0 +1,5 @@
+Windows x64 standalone startup smoke test
+Build: Succeeded; errors 0; warnings 503
+Alive after 10 seconds: True
+Exception/crash signatures: 0
+Headless startup only; feature playback recorded and verified separately in Unity Editor.

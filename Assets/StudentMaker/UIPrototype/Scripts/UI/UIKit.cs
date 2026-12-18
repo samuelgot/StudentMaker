@@ -10,20 +10,20 @@ namespace StudentMaker.UI
     public static class UIKit
     {
         // ── 색상 (실행서 2장) ──
-        public static readonly Color Bg = Hex("#F3F5F8");
-        public static readonly Color Panel = Color.white;
-        public static readonly Color TitleC = Hex("#20364B");
-        public static readonly Color BodyC = Hex("#263445");
-        public static readonly Color Selected = Hex("#235E91");
-        public static readonly Color BorderC = Hex("#CBD5DF");
+        public static readonly Color Bg = Hex("#E9E5D0");
+        public static readonly Color Panel = Hex("#FFF4DC");
+        public static readonly Color TitleC = Hex("#233B3E");
+        public static readonly Color BodyC = Hex("#273B3B");
+        public static readonly Color Selected = Hex("#34766C");
+        public static readonly Color BorderC = Hex("#768B80");
         public static readonly Color Muted = Hex("#5E6B7A");
         public static readonly Color Good = Hex("#1F7A4D");
         public static readonly Color Bad = Hex("#B3261E");
-        public static readonly Color SoftBlue = Hex("#E6EFF8");
+        public static readonly Color SoftBlue = Hex("#E0ECD6");
         public static readonly Color Disabled = Hex("#E3E8EE");
 
-        public const float TitleSize = 40, BodySize = 28, SubSize = 24;
-        public const float RowH = 72, RowGap = 12;
+        public const float TitleSize = 36, BodySize = 28, SubSize = 24;
+        public const float RowH = 88, RowGap = 12;
 
         public static float Scale = 1f;
         public static TMP_FontAsset Font;
@@ -79,6 +79,7 @@ namespace StudentMaker.UI
             Stretch(inner, borderW, borderW, borderW, borderW);
             fillImg = Img(inner, fill, raycast);
             inner.gameObject.AddComponent<LayoutElement>().ignoreLayout = true;
+            PixelUITheme.ApplyFrame(borderImg, fillImg);
             return outer;
         }
 
@@ -175,15 +176,17 @@ namespace StudentMaker.UI
             if (Lib && Lib.actionButton) { b = UnityEngine.Object.Instantiate(Lib.actionButton, parent, false).GetComponent<Button>(); }
             else b = RawButton(parent, label, true);
             var refs = b.GetComponent<WidgetRefs>();
+            PixelUITheme.ApplyWidget(refs);
             refs.label.text = label;
             refs.label.textWrappingMode = TextWrappingModes.NoWrap;   // 버튼 글자는 줄바꿈하지 않는다
             StylePrimary(b, primary);
             b.name = name ?? "Btn_" + label;
             b.interactable = interactable;
+            if (!interactable) refs.label.color = Muted;
             if (onClick != null) b.onClick.AddListener(onClick);
             refs.label.ForceMeshUpdate();
             float w = Mathf.Max(200, refs.label.preferredWidth + 48);
-            LE(b, 64, 64, w, w);
+            LE(b, 84, 84, Mathf.Max(160,w), Mathf.Max(160,w));
             return b;
         }
 
@@ -208,9 +211,10 @@ namespace StudentMaker.UI
                 r.border.color = Panel;
             }
             var refs = b.GetComponent<WidgetRefs>();
+            PixelUITheme.ApplyWidget(refs);
             refs.label.text = label;
             b.name = "Nav_" + label;
-            LE(b, 68, 68);
+            LE(b, 76, 76);
             return b;
         }
 
@@ -241,6 +245,7 @@ namespace StudentMaker.UI
             Toggle tg = (Lib && Lib.choiceRow) ? UnityEngine.Object.Instantiate(Lib.choiceRow, parent, false).GetComponent<Toggle>() : RawChoiceRow(parent);
             tg.name = "Choice_" + key;
             var refs = tg.GetComponent<WidgetRefs>();
+            PixelUITheme.ApplyWidget(refs);
             refs.label.text = title;
             refs.sub.text = desc ?? "";
             refs.sub.gameObject.SetActive(!string.IsNullOrEmpty(desc));
@@ -252,6 +257,24 @@ namespace StudentMaker.UI
             return tg;
         }
 
+        public static Toggle TouchActivity(Transform parent, ToggleGroup group, string key, string title, string description, bool selected, Action<bool> changed, bool enabled)
+        {
+            var root = Framed(parent, "Choice_" + key, Panel, BorderC, out var border, out var fill, 3, true);
+            VStack(root, 6, 16);
+            var mark = Text(root, "○", 24, Selected, true);
+            var label = Text(root, title, 30, TitleC, true);
+            var sub = Text(root, description, 22, BodyC);
+            var refs = root.gameObject.AddComponent<WidgetRefs>();
+            refs.mark = mark; refs.label = label; refs.sub = sub; refs.border = border; refs.fill = fill;
+            PixelUITheme.ApplyWidget(refs);
+            var toggle = root.gameObject.AddComponent<Toggle>();
+            Colors(toggle, fill, Panel); toggle.group = group; toggle.SetIsOnWithoutNotify(selected); toggle.interactable = enabled;
+            ChoiceVisual(toggle, selected);
+            toggle.onValueChanged.AddListener(on => { ChoiceVisual(toggle, on); changed(on); });
+            LE(root, 170, 170, 160, -1, 1);
+            return toggle;
+        }
+
         public static void ChoiceVisual(Toggle tg, bool on)
         {
             var refs = tg.GetComponent<WidgetRefs>();
@@ -259,7 +282,7 @@ namespace StudentMaker.UI
             refs.mark.color = on ? Selected : Muted;
             refs.border.color = on ? Selected : BorderC;
             var rt = (RectTransform)refs.fill.transform;
-            float w = on ? 4 : 2;
+            float w = on ? 10 : 8;
             rt.offsetMin = new Vector2(w, w); rt.offsetMax = new Vector2(-w, -w);
             refs.label.color = tg.interactable ? TitleC : Muted;
         }
@@ -287,8 +310,10 @@ namespace StudentMaker.UI
         public static Button DataRow(Transform parent, string key, string[] cells, float[] widths, UnityAction onClick, bool selected, bool header = false, Color? cellColor = null)
         {
             Button b = (Lib && Lib.dataRow) ? UnityEngine.Object.Instantiate(Lib.dataRow, parent, false).GetComponent<Button>() : RawDataRow(parent);
+            if (onClick != null) LE(b, 88, 88);
             b.name = "Row_" + key;
             var refs = b.GetComponent<WidgetRefs>();
+            PixelUITheme.ApplyWidget(refs, false);
             ClearChildren(refs.cells);
             for (int i = 0; i < cells.Length; i++)
             {
@@ -299,12 +324,18 @@ namespace StudentMaker.UI
             refs.mark.text = selected ? "●" : "";
             refs.border.color = selected ? Selected : BorderC;
             var frt = (RectTransform)refs.fill.transform;
-            float bw = selected ? 4 : 2;
+            float bw = selected ? 10 : 8;
             frt.offsetMin = new Vector2(bw, bw); frt.offsetMax = new Vector2(-bw, -bw);
             if (header)
             {
                 b.interactable = false; refs.fill.color = Bg; refs.border.color = Bg;
                 var cb = b.colors; cb.disabledColor = Bg; b.colors = cb;
+                b.navigation = new Navigation { mode = Navigation.Mode.None };
+            }
+            else if (onClick == null)
+            {
+                b.interactable = false;
+                var cb = b.colors; cb.disabledColor = Color.white; b.colors = cb;
                 b.navigation = new Navigation { mode = Navigation.Mode.None };
             }
             if (onClick != null) b.onClick.AddListener(onClick);
@@ -355,13 +386,13 @@ namespace StudentMaker.UI
         }
 
         // ── 입력 ──
-        public static TMP_InputField Input(Transform parent, string name, string value, string placeholder, int charLimit, bool multiline = false, float height = 64)
+        public static TMP_InputField Input(Transform parent, string name, string value, string placeholder, int charLimit, bool multiline = false, float height = 84)
         {
             var go = TMP_DefaultControls.CreateInputField(new TMP_DefaultControls.Resources());
             go.name = name;
             go.transform.SetParent(parent, false);
             var f = go.GetComponent<TMP_InputField>();
-            var bg = go.GetComponent<Image>(); bg.color = Panel;
+            var bg = go.GetComponent<Image>(); bg.color = Panel; PixelUITheme.Apply(bg,true);
             go.AddComponent<Outline>().effectColor = BorderC;
             f.characterLimit = charLimit;
             f.lineType = multiline ? TMP_InputField.LineType.MultiLineNewline : TMP_InputField.LineType.SingleLine;
@@ -379,7 +410,7 @@ namespace StudentMaker.UI
             Colors(f, bg, Panel);
             var area = (RectTransform)go.transform.Find("Text Area");
             if (area) Stretch(area, 16, 8, 16, 8);
-            LE(f, height, height);
+            LE(f, Mathf.Max(84,height), Mathf.Max(84,height));
             return f;
         }
 
@@ -393,7 +424,7 @@ namespace StudentMaker.UI
             d.AddOptions(new List<string>(options));
             d.SetValueWithoutNotify(value);
             d.RefreshShownValue();
-            go.GetComponent<Image>().color = Panel;
+            go.GetComponent<Image>().color = Panel; PixelUITheme.Apply(go.GetComponent<Image>(),true);
             go.AddComponent<Outline>().effectColor = BorderC;
             foreach (var t in go.GetComponentsInChildren<TMP_Text>(true))
             {
@@ -404,13 +435,13 @@ namespace StudentMaker.UI
             var template = (RectTransform)go.transform.Find("Template");
             if (template) template.sizeDelta = new Vector2(0, 320);
             var item = go.transform.Find("Template/Viewport/Content/Item") as RectTransform;
-            if (item) item.sizeDelta = new Vector2(item.sizeDelta.x, 48);
+            if (item) item.sizeDelta = new Vector2(item.sizeDelta.x, 84);
             var content = go.transform.Find("Template/Viewport/Content") as RectTransform;
-            if (content) content.sizeDelta = new Vector2(content.sizeDelta.x, 52);
+            if (content) content.sizeDelta = new Vector2(content.sizeDelta.x, 84);
             var arrow = go.transform.Find("Arrow");
             if (arrow) { var at = Text(arrow, "▼", SubSize - 4, Muted, false, TextAlignmentOptions.Center, "Glyph"); Stretch((RectTransform)at.transform); arrow.GetComponent<Image>().enabled = false; }
             d.onValueChanged.AddListener(v => onChanged?.Invoke(v));
-            LE(d, 56, 56, 220, 260);
+            LE(d, 84, 84, 180, 260);
             return d;
         }
 
@@ -447,6 +478,22 @@ namespace StudentMaker.UI
             sr.verticalScrollbar = sb;
             sr.verticalScrollbarVisibility = ScrollRect.ScrollbarVisibility.AutoHide;
             return sr;
+        }
+
+        public static RectTransform HorizontalTabs(Transform parent, string name)
+        {
+            var root = Rect(name, parent); LE(root, 96, 96);
+            var viewport = Rect("Viewport", root); Stretch(viewport);
+            viewport.gameObject.AddComponent<RectMask2D>(); Img(viewport, new Color(0,0,0,0), true);
+            var content = Rect("Tabs", viewport);
+            content.anchorMin = Vector2.zero; content.anchorMax = new Vector2(0,1); content.pivot = new Vector2(0,.5f);
+            content.sizeDelta = Vector2.zero;
+            HStack(content, 12, 0, TextAnchor.MiddleLeft);
+            content.gameObject.AddComponent<ContentSizeFitter>().horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
+            var scroll = root.gameObject.AddComponent<ScrollRect>();
+            scroll.viewport = viewport; scroll.content = content; scroll.horizontal = true; scroll.vertical = false;
+            scroll.movementType = ScrollRect.MovementType.Clamped;
+            return content;
         }
 
         public static RectTransform Row(Transform parent, string name, float spacing = RowGap, TextAnchor align = TextAnchor.MiddleLeft)

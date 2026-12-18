@@ -37,6 +37,8 @@ namespace StudentMaker.UI
         public virtual string NavLockReason => null;
         /// <summary>헤더 HUD 값. null이면 현재 회차 값, hideStats면 ‘—’.</summary>
         public virtual bool HideStats => false;
+        public virtual string ActivityPreview => null;
+        public virtual CharacterGender? GenderPreview => null;
         public virtual Stats? HeaderOverride => null;
         public virtual string TermOverride => null;
 
@@ -54,8 +56,9 @@ namespace StudentMaker.UI
         // ── 하단 버튼 영역 도우미 ──
         protected TMP_Text FooterReason(string text)
         {
-            var t = UIKit.Text(footer, text ?? "", UIKit.SubSize, UIKit.Bad, false, TextAlignmentOptions.MidlineLeft, "Reason");
-            UIKit.LE(t, -1, -1, 100, -1, 1);
+            var t = UIKit.Text(footer, text ?? "", 20, UIKit.Bad, false, TextAlignmentOptions.MidlineLeft, "Reason");
+            t.maxVisibleLines = 2; t.overflowMode = TextOverflowModes.Ellipsis;
+            UIKit.LE(t, -1, -1, 0, -1, 1);
             return t;
         }
 

@@ -1,0 +1,1861 @@
+fileFormatVersion: 2
+guid: 2c2dd2bbb2e5bcd4894adbc0ac6d9f8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6540890362585889830
+    second: idle_backpack_0
+  - first:
+      213: 2610978418928076777
+    second: idle_backpack_1
+  - first:
+      213: -1306672461247275957
+    second: idle_backpack_2
+  - first:
+      213: -8205043432241282883
+    second: idle_backpack_3
+  - first:
+      213: -3405131634517697831
+    second: idle_backpack_4
+  - first:
+      213: 1954179744443314258
+    second: idle_backpack_5
+  - first:
+      213: 7218985809235231157
+    second: idle_backpack_6
+  - first:
+      213: 9163800798805337895
+    second: idle_backpack_7
+  - first:
+      213: 1524993929968826820
+    second: idle_backpack_8
+  - first:
+      213: -8683418149305675446
+    second: idle_backpack_9
+  - first:
+      213: -100899764260692261
+    second: idle_backpack_10
+  - first:
+      213: 4233766625553160217
+    second: idle_backpack_11
+  - first:
+      213: 8702809116717937016
+    second: idle_backpack_12
+  - first:
+      213: -374401475618348436
+    second: idle_backpack_13
+  - first:
+      213: 8885541437984292687
+    second: idle_backpack_14
+  - first:
+      213: -6104414962082859618
+    second: idle_backpack_15
+  - first:
+      213: -2112781313808801374
+    second: idle_backpack_16
+  - first:
+      213: 8322415855295192012
+    second: idle_backpack_17
+  - first:
+      213: 946546765664838848
+    second: idle_backpack_18
+  - first:
+      213: 2475481479969914659
+    second: idle_backpack_19
+  - first:
+      213: 2854149604462157259
+    second: idle_backpack_20
+  - first:
+      213: 4077292150709914227
+    second: idle_backpack_21
+  - first:
+      213: -1534177860976821014
+    second: idle_backpack_22
+  - first:
+      213: 3516136065237714178
+    second: idle_backpack_23
+  - first:
+      213: -7417878162995873576
+    second: idle_backpack_24
+  - first:
+      213: 9131951405387691092
+    second: idle_backpack_25
+  - first:
+      213: -69548057695049881
+    second: idle_backpack_26
+  - first:
+      213: 4488914806643729493
+    second: idle_backpack_27
+  - first:
+      213: -9007393930562143378
+    second: idle_backpack_28
+  - first:
+      213: -1548495526394814869
+    second: idle_backpack_29
+  - first:
+      213: -3926741636271388276
+    second: idle_backpack_30
+  - first:
+      213: -3151534571976832745
+    second: idle_backpack_31
+  - first:
+      213: -1482362346071395391
+    second: idle_backpack_32
+  - first:
+      213: 5022320974711688091
+    second: idle_backpack_33
+  - first:
+      213: -1646749734310566688
+    second: idle_backpack_34
+  - first:
+      213: -5429178096793992963
+    second: idle_backpack_35
+  - first:
+      213: -6330381209049390036
+    second: idle_backpack_36
+  - first:
+      213: -7795663601071814639
+    second: idle_backpack_37
+  - first:
+      213: 6562774123949001974
+    second: idle_backpack_38
+  - first:
+      213: -7731756004855324507
+    second: idle_backpack_39
+  - first:
+      213: 8790987705642673643
+    second: idle_backpack_40
+  - first:
+      213: 9047916478920772813
+    second: idle_backpack_41
+  - first:
+      213: 6650043642357238485
+    second: idle_backpack_42
+  - first:
+      213: -4997232190711135206
+    second: idle_backpack_43
+  - first:
+      213: 6095944426386061322
+    second: idle_backpack_44
+  - first:
+      213: 2137354150492348798
+    second: idle_backpack_45
+  - first:
+      213: -5015046343440971901
+    second: idle_backpack_46
+  - first:
+      213: -5779084410679966153
+    second: idle_backpack_47
+  - first:
+      213: -7786949320807548294
+    second: idle_backpack_48
+  - first:
+      213: -7266469795033361857
+    second: idle_backpack_49
+  - first:
+      213: 5531224938565208389
+    second: idle_backpack_50
+  - first:
+      213: 5010691061741307308
+    second: idle_backpack_51
+  - first:
+      213: -7463600820463828205
+    second: idle_backpack_52
+  - first:
+      213: -830034612280037441
+    second: idle_backpack_53
+  - first:
+      213: 2492122415122954764
+    second: idle_backpack_54
+  - first:
+      213: -5927053348701997368
+    second: idle_backpack_55
+  - first:
+      213: -8808719280215668837
+    second: idle_backpack_56
+  - first:
+      213: -4170776877656375180
+    second: idle_backpack_57
+  - first:
+      213: 7360867472991170078
+    second: idle_backpack_58
+  - first:
+      213: -1524776006781147856
+    second: idle_backpack_59
+  - first:
+      213: 7942767649727227984
+    second: idle_backpack_60
+  - first:
+      213: 340672579038094168
+    second: idle_backpack_61
+  - first:
+      213: 1058645996174819967
+    second: idle_backpack_62
+  - first:
+      213: 8842213850762434848
+    second: idle_backpack_63
+  - first:
+      213: 1675154681524210429
+    second: idle_backpack_64
+  - first:
+      213: 4465137113193628162
+    second: idle_backpack_65
+  - first:
+      213: 8184293916115452426
+    second: idle_backpack_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: idle_backpack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 602
+        width: 437
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3ca4fced61a35a0800000000000000
+      internalID: -6540890362585889830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_1
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 964
+        width: 172
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e74b68d90f0c3420800000000000000
+      internalID: 2610978418928076777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_2
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 23
+        width: 817
+        height: 1220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c129dc154cddde0800000000000000
+      internalID: -1306672461247275957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_3
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1106
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db04b967874d12e80800000000000000
+      internalID: -8205043432241282883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_4
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1082
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da902fc1da8eb0d0800000000000000
+      internalID: -3405131634517697831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_5
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 953
+        width: 9
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250bec6bf14ae1b10800000000000000
+      internalID: 1954179744443314258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_6
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1116
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b14d0e785dfe2460800000000000000
+      internalID: 7218985809235231157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_7
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 1114
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727ab3d464c5c2f70800000000000000
+      internalID: 9163800798805337895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_8
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 1095
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c93b6846edd92510800000000000000
+      internalID: 1524993929968826820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_9
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1108
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41947e233d4e7780800000000000000
+      internalID: -8683418149305675446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_10
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 1092
+        width: 84
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde1251f238899ef0800000000000000
+      internalID: -100899764260692261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_11
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 1098
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9181002805c51ca30800000000000000
+      internalID: 4233766625553160217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_12
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 853
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871f00e38c696c870800000000000000
+      internalID: 8702809116717937016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_13
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 779
+        width: 51
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62e26277dbddcaf0800000000000000
+      internalID: -374401475618348436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_14
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 819
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f31183cd8cf4b70800000000000000
+      internalID: 8885541437984292687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_15
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 799
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95b87f3fe2c84ba0800000000000000
+      internalID: -6104414962082859618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_16
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 779
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1e75ec694eda2e0800000000000000
+      internalID: -2112781313808801374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_17
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 775
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbd2f750292f7370800000000000000
+      internalID: 8322415855295192012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_18
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 773
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c46fb2b44fc22d00800000000000000
+      internalID: 946546765664838848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_19
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 756
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f3aa55a4daa5220800000000000000
+      internalID: 2475481479969914659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_20
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 751
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdd9cd71f9fb9720800000000000000
+      internalID: 2854149604462157259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_21
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 706
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a8d80db93759830800000000000000
+      internalID: 4077292150709914227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_22
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 666
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec35362d5185bae0800000000000000
+      internalID: -1534177860976821014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_23
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 675
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2050f6e3f13dbc030800000000000000
+      internalID: 3516136065237714178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_24
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 660
+        width: 139
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8f083cc176e0990800000000000000
+      internalID: -7417878162995873576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_25
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 634
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45433488b653bbe70800000000000000
+      internalID: 9131951405387691092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_26
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 610
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767a446f86ae80ff0800000000000000
+      internalID: -69548057695049881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_27
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 499
+        width: 72
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554adfcbb34db4e30800000000000000
+      internalID: 4488914806643729493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_28
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 580
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b75d081fe4ff280800000000000000
+      internalID: -9007393930562143378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_29
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 31
+        width: 287
+        height: 565
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e94f4e583a28ae0800000000000000
+      internalID: -1548495526394814869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_30
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 561
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89ce4d59496189c0800000000000000
+      internalID: -3926741636271388276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_31
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 534
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71945fb11008344d0800000000000000
+      internalID: -3151534571976832745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_32
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 546
+        width: 41
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3fff5dc479d6be0800000000000000
+      internalID: -1482362346071395391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_33
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 31
+        width: 262
+        height: 560
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b0fad215ed2b540800000000000000
+      internalID: 5022320974711688091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_34
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 545
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4237c67d19529e0800000000000000
+      internalID: -1646749734310566688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_35
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 511
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df04346394fa7a4b0800000000000000
+      internalID: -5429178096793992963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_36
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 528
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24adc584d7f528a0800000000000000
+      internalID: -6330381209049390036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_37
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 524
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1180cad024d30d390800000000000000
+      internalID: -7795663601071814639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_38
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 528
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc0b1f6b48a31b50800000000000000
+      internalID: 6562774123949001974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_39
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 495
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0ea90d0e843b490800000000000000
+      internalID: -7731756004855324507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_40
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 481
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be568abddbcdff970800000000000000
+      internalID: 8790987705642673643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_41
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 505
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccc9738918a09d70800000000000000
+      internalID: 9047916478920772813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 298
+        width: 67
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da4c839573b94c50800000000000000
+      internalID: 6650043642357238485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_43
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 481
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14048c8cc346aab0800000000000000
+      internalID: -4997232190711135206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_44
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 429
+        width: 10
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0873497825299450800000000000000
+      internalID: 6095944426386061322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_45
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 455
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71ad43964869ad10800000000000000
+      internalID: 2137354150492348798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_46
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 449
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3874417ebe9f66ab0800000000000000
+      internalID: -5015046343440971901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_47
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 400
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7364c6ee8519ccfa0800000000000000
+      internalID: -5779084410679966153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_48
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 385
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7afb4989d23fe390800000000000000
+      internalID: -7786949320807548294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_49
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 343
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f325ee78830582b90800000000000000
+      internalID: -7266469795033361857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_50
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 320
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54906f3a6cbd2cc40800000000000000
+      internalID: 5531224938565208389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5c05e09fc898540800000000000000
+      internalID: 5010691061741307308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_52
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 178
+        width: 31
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31380fef896fb6890800000000000000
+      internalID: -7463600820463828205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_53
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 211
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfe4c7faef1b74f0800000000000000
+      internalID: -830034612280037441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_54
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 180
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a313af12cc59220800000000000000
+      internalID: 2492122415122954764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_55
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 87
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6f3d9d160eebda0800000000000000
+      internalID: -5927053348701997368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_56
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 150
+        width: 38
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b974c983c7421c580800000000000000
+      internalID: -8808719280215668837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_57
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 182
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47001e9078c6e16c0800000000000000
+      internalID: -4170776877656375180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_58
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 192
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ead5697fd072660800000000000000
+      internalID: 7360867472991170078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_59
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 168
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03565c9ec48e6dae0800000000000000
+      internalID: -1524776006781147856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_60
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 159
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058a47748116a3e60800000000000000
+      internalID: 7942767649727227984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_61
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 144
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853284ad7ef4ab400800000000000000
+      internalID: 340672579038094168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_62
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 111
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72c3e0bce011be00800000000000000
+      internalID: 1058645996174819967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_63
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 53
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029dbb236aad5ba70800000000000000
+      internalID: 8842213850762434848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_64
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 69
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa4518be485f3710800000000000000
+      internalID: 1675154681524210429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 49
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202c1511c8a57fd30800000000000000
+      internalID: 4465137113193628162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_backpack_66
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 25
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02c37754f3749170800000000000000
+      internalID: 8184293916115452426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      idle_backpack_0: -6540890362585889830
+      idle_backpack_1: 2610978418928076777
+      idle_backpack_10: -100899764260692261
+      idle_backpack_11: 4233766625553160217
+      idle_backpack_12: 8702809116717937016
+      idle_backpack_13: -374401475618348436
+      idle_backpack_14: 8885541437984292687
+      idle_backpack_15: -6104414962082859618
+      idle_backpack_16: -2112781313808801374
+      idle_backpack_17: 8322415855295192012
+      idle_backpack_18: 946546765664838848
+      idle_backpack_19: 2475481479969914659
+      idle_backpack_2: -1306672461247275957
+      idle_backpack_20: 2854149604462157259
+      idle_backpack_21: 4077292150709914227
+      idle_backpack_22: -1534177860976821014
+      idle_backpack_23: 3516136065237714178
+      idle_backpack_24: -7417878162995873576
+      idle_backpack_25: 9131951405387691092
+      idle_backpack_26: -69548057695049881
+      idle_backpack_27: 4488914806643729493
+      idle_backpack_28: -9007393930562143378
+      idle_backpack_29: -1548495526394814869
+      idle_backpack_3: -8205043432241282883
+      idle_backpack_30: -3926741636271388276
+      idle_backpack_31: -3151534571976832745
+      idle_backpack_32: -1482362346071395391
+      idle_backpack_33: 5022320974711688091
+      idle_backpack_34: -1646749734310566688
+      idle_backpack_35: -5429178096793992963
+      idle_backpack_36: -6330381209049390036
+      idle_backpack_37: -7795663601071814639
+      idle_backpack_38: 6562774123949001974
+      idle_backpack_39: -7731756004855324507
+      idle_backpack_4: -3405131634517697831
+      idle_backpack_40: 8790987705642673643
+      idle_backpack_41: 9047916478920772813
+      idle_backpack_42: 6650043642357238485
+      idle_backpack_43: -4997232190711135206
+      idle_backpack_44: 6095944426386061322
+      idle_backpack_45: 2137354150492348798
+      idle_backpack_46: -5015046343440971901
+      idle_backpack_47: -5779084410679966153
+      idle_backpack_48: -7786949320807548294
+      idle_backpack_49: -7266469795033361857
+      idle_backpack_5: 1954179744443314258
+      idle_backpack_50: 5531224938565208389
+      idle_backpack_51: 5010691061741307308
+      idle_backpack_52: -7463600820463828205
+      idle_backpack_53: -830034612280037441
+      idle_backpack_54: 2492122415122954764
+      idle_backpack_55: -5927053348701997368
+      idle_backpack_56: -8808719280215668837
+      idle_backpack_57: -4170776877656375180
+      idle_backpack_58: 7360867472991170078
+      idle_backpack_59: -1524776006781147856
+      idle_backpack_6: 7218985809235231157
+      idle_backpack_60: 7942767649727227984
+      idle_backpack_61: 340672579038094168
+      idle_backpack_62: 1058645996174819967
+      idle_backpack_63: 8842213850762434848
+      idle_backpack_64: 1675154681524210429
+      idle_backpack_65: 4465137113193628162
+      idle_backpack_66: 8184293916115452426
+      idle_backpack_7: 9163800798805337895
+      idle_backpack_8: 1524993929968826820
+      idle_backpack_9: -8683418149305675446
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

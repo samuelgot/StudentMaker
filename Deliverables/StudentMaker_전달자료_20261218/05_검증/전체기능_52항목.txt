@@ -1,0 +1,52 @@
+PASS Settings opens from title
+PASS Female admission preview
+PASS Female exhibition run created through UI
+PASS Tutorial consumes no game week
+PASS Unsaved schedule opens discard confirmation
+PASS Cancel keeps schedule editor
+PASS Schedule saves without spending resources or time
+PASS 115 percent text preference persisted
+PASS Scholarship accepted
+PASS Contest team participation saved
+PASS Linked sample quest accepted
+PASS Import flags missing fields, duplicate IDs, expired rows and invalid URLs
+PASS Valid import row opens verification
+PASS Validated sample approved into isolated catalog
+PASS CSV fixture imports successfully
+PASS TXT fixture imports successfully
+PASS JSON fixture imports successfully
+PASS XLSX fixture imports successfully
+PASS Save failure rolls back statistics and opens retry dialog
+PASS Retry commits exactly one activity
+PASS Study completes scholarship goal
+PASS Study completes approved linked goal
+PASS Duplicate activity commit rejected
+PASS Reload resumes pending outcome
+PASS Study transitions to outcome
+PASS Work transitions to outcome
+PASS First exhibition semester contains three activities
+PASS Career transitions to outcome
+PASS Study transitions to outcome
+PASS Rest transitions to outcome
+PASS Both exhibition semesters complete
+PASS Three study activities complete team contest
+PASS Career participation completes career quest
+PASS Rest completes linked academic quest
+PASS Graduation archives current run exactly once
+PASS Game developer ending from actual six-week exhibition play
+PASS Ending collection records first unlock
+PASS New male run preserves completed run and collection
+PASS Second exhibition run completes without replacing first archive
+PASS Two same-mode completed runs produce comparison rows
+PASS Replacing active run requires confirmation
+PASS Continue restores current standard run
+PASS Ending priority developer first
+PASS Ending priority entrepreneur second
+PASS Academic ending threshold
+PASS Career ending function threshold
+PASS Money ending threshold
+PASS Default ending fallback
+PASS GPA clamps at 4.5
+PASS Rest HP clamps at 100
+PASS All 24 screen IDs covered, including settings modal
+PASS Exit confirmation opens

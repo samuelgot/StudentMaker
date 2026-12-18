@@ -1,0 +1,847 @@
+fileFormatVersion: 2
+guid: 7bb5852ba6011cb4d9fc14b72c1ff7f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4799681672795337575
+    second: female_mannequin_legacy_0
+  - first:
+      213: -3422522962368658594
+    second: female_mannequin_legacy_1
+  - first:
+      213: 3250521189816399836
+    second: female_mannequin_legacy_2
+  - first:
+      213: -7977399323108441320
+    second: female_mannequin_legacy_3
+  - first:
+      213: -8849967882552118577
+    second: female_mannequin_legacy_4
+  - first:
+      213: 6808399541895175821
+    second: female_mannequin_legacy_5
+  - first:
+      213: 7633434553870228529
+    second: female_mannequin_legacy_6
+  - first:
+      213: 5309591639846324189
+    second: female_mannequin_legacy_7
+  - first:
+      213: -2272069489717493296
+    second: female_mannequin_legacy_8
+  - first:
+      213: -656020650861086422
+    second: female_mannequin_legacy_9
+  - first:
+      213: -6221216505154770955
+    second: female_mannequin_legacy_10
+  - first:
+      213: 4551958954943126689
+    second: female_mannequin_legacy_11
+  - first:
+      213: -7458654163259546450
+    second: female_mannequin_legacy_12
+  - first:
+      213: 7245902848422764315
+    second: female_mannequin_legacy_13
+  - first:
+      213: -5323092783483913981
+    second: female_mannequin_legacy_14
+  - first:
+      213: 3371669050959202236
+    second: female_mannequin_legacy_15
+  - first:
+      213: -1154791310655596453
+    second: female_mannequin_legacy_16
+  - first:
+      213: -8540901092099260148
+    second: female_mannequin_legacy_17
+  - first:
+      213: 2573669580638771399
+    second: female_mannequin_legacy_18
+  - first:
+      213: 8033504517715566442
+    second: female_mannequin_legacy_19
+  - first:
+      213: -6020703010766008987
+    second: female_mannequin_legacy_20
+  - first:
+      213: -1400384229285645404
+    second: female_mannequin_legacy_21
+  - first:
+      213: 4820069399554877847
+    second: female_mannequin_legacy_22
+  - first:
+      213: -4459009772971008252
+    second: female_mannequin_legacy_23
+  - first:
+      213: 2231518163250020620
+    second: female_mannequin_legacy_24
+  - first:
+      213: 4421073516486854160
+    second: female_mannequin_legacy_25
+  - first:
+      213: 1213112622852897093
+    second: female_mannequin_legacy_26
+  - first:
+      213: -2417909384792533388
+    second: female_mannequin_legacy_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: female_mannequin_legacy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 371
+        width: 535
+        height: 653
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7633be53d05eb9240800000000000000
+      internalID: 4799681672795337575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_1
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 937
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e530660cf71c080d0800000000000000
+      internalID: -3422522962368658594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_2
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 933
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7f2e5dccb2c1d20800000000000000
+      internalID: 3250521189816399836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_3
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 485
+        width: 399
+        height: 539
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8130eaae4959a4190800000000000000
+      internalID: -7977399323108441320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_4
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 859
+        width: 129
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc27dd699199e2580800000000000000
+      internalID: -8849967882552118577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_5
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 271
+        width: 549
+        height: 753
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e18979f4b4c7e50800000000000000
+      internalID: 6808399541895175821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_6
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 963
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c90a778486fe960800000000000000
+      internalID: 7633434553870228529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_7
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 891
+        width: 53
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd78c6b07757fa940800000000000000
+      internalID: 5309591639846324189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_8
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 863
+        width: 93
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1c26846dcf770e0800000000000000
+      internalID: -2272069489717493296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_9
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 989
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29ba1c91b855e6f0800000000000000
+      internalID: -656020650861086422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_10
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 914
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7e37bcc8cc9a9a0800000000000000
+      internalID: -6221216505154770955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_11
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 933
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac1b8d5d8ecb2f30800000000000000
+      internalID: 4551958954943126689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_12
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 933
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea42d606e898d7890800000000000000
+      internalID: -7458654163259546450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_13
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 927
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fda3d004e9e8460800000000000000
+      internalID: 7245902848422764315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_14
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 882
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309fefdf0539026b0800000000000000
+      internalID: -5323092783483913981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_15
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 935
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb70a9253239ace20800000000000000
+      internalID: 3371669050959202236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_16
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 893
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b585aaadb6b59ffe0800000000000000
+      internalID: -1154791310655596453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_17
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 903
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c018da755bf987980800000000000000
+      internalID: -8540901092099260148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_18
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 919
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8d33309d287b320800000000000000
+      internalID: 2573669580638771399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_19
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 871
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f9ee7abcdbc7f60800000000000000
+      internalID: 8033504517715566442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_20
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 847
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dca21c28a227ca0800000000000000
+      internalID: -6020703010766008987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_21
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 751
+        width: 23
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3be5886f5d09ce0800000000000000
+      internalID: -1400384229285645404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_22
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 847
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799e231c49354e240800000000000000
+      internalID: 4820069399554877847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_23
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 479
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f51108c3a6e12c0800000000000000
+      internalID: -4459009772971008252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_24
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 493
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01895642f1f7fe10800000000000000
+      internalID: 2231518163250020620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_25
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 28
+        width: 273
+        height: 460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016061c70feca5d30800000000000000
+      internalID: 4421073516486854160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_26
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 29
+        width: 351
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54970bdc087d5d010800000000000000
+      internalID: 1213112622852897093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_mannequin_legacy_27
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 0
+        width: 339
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4769b54a93cd17ed0800000000000000
+      internalID: -2417909384792533388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      female_mannequin_legacy_0: 4799681672795337575
+      female_mannequin_legacy_1: -3422522962368658594
+      female_mannequin_legacy_10: -6221216505154770955
+      female_mannequin_legacy_11: 4551958954943126689
+      female_mannequin_legacy_12: -7458654163259546450
+      female_mannequin_legacy_13: 7245902848422764315
+      female_mannequin_legacy_14: -5323092783483913981
+      female_mannequin_legacy_15: 3371669050959202236
+      female_mannequin_legacy_16: -1154791310655596453
+      female_mannequin_legacy_17: -8540901092099260148
+      female_mannequin_legacy_18: 2573669580638771399
+      female_mannequin_legacy_19: 8033504517715566442
+      female_mannequin_legacy_2: 3250521189816399836
+      female_mannequin_legacy_20: -6020703010766008987
+      female_mannequin_legacy_21: -1400384229285645404
+      female_mannequin_legacy_22: 4820069399554877847
+      female_mannequin_legacy_23: -4459009772971008252
+      female_mannequin_legacy_24: 2231518163250020620
+      female_mannequin_legacy_25: 4421073516486854160
+      female_mannequin_legacy_26: 1213112622852897093
+      female_mannequin_legacy_27: -2417909384792533388
+      female_mannequin_legacy_3: -7977399323108441320
+      female_mannequin_legacy_4: -8849967882552118577
+      female_mannequin_legacy_5: 6808399541895175821
+      female_mannequin_legacy_6: 7633434553870228529
+      female_mannequin_legacy_7: 5309591639846324189
+      female_mannequin_legacy_8: -2272069489717493296
+      female_mannequin_legacy_9: -656020650861086422
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

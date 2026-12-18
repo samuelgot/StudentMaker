@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "DEMO-F01",
+      "title": "가상 대학 학업 프로그램",
+      "category": "학사",
+      "audience": "시연용 재학생",
+      "deadline": "2027-12-31",
+      "sourceName": "전달 시연용 가상 대학",
+      "sourceUrl": "https://example.org/demo/F01",
+      "goalActivity": "study",
+      "goalCount": 1,
+      "sample": true
+    }
+  ]
+}

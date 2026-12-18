@@ -1,0 +1,1029 @@
+fileFormatVersion: 2
+guid: 0962e9ac3bbe4ab4a8d3abd929434f1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6374504794467896517
+    second: career_0
+  - first:
+      213: 8897266576525552984
+    second: career_1
+  - first:
+      213: -3119377616747108879
+    second: career_2
+  - first:
+      213: -8120845208583383353
+    second: career_3
+  - first:
+      213: 2492536829320919748
+    second: career_4
+  - first:
+      213: 1599465252252501405
+    second: career_5
+  - first:
+      213: 3145176094499592460
+    second: career_6
+  - first:
+      213: -966166347589486499
+    second: career_7
+  - first:
+      213: -8293773177441987348
+    second: career_8
+  - first:
+      213: -4555156176262316063
+    second: career_9
+  - first:
+      213: 3341916826278169785
+    second: career_10
+  - first:
+      213: -9134276964436020885
+    second: career_11
+  - first:
+      213: -1031445704301917614
+    second: career_12
+  - first:
+      213: -2890095800862349895
+    second: career_13
+  - first:
+      213: 3006035265109233389
+    second: career_14
+  - first:
+      213: 7682494424194234007
+    second: career_15
+  - first:
+      213: 5403069037905766470
+    second: career_16
+  - first:
+      213: -8207863284949187682
+    second: career_17
+  - first:
+      213: -6330772729684870342
+    second: career_18
+  - first:
+      213: -5277155684828751068
+    second: career_19
+  - first:
+      213: -5401274739688846007
+    second: career_20
+  - first:
+      213: -5426252469895887666
+    second: career_21
+  - first:
+      213: 2658607821552186763
+    second: career_22
+  - first:
+      213: -3359300532981993243
+    second: career_23
+  - first:
+      213: 7800601173485544715
+    second: career_24
+  - first:
+      213: 7754557219762526231
+    second: career_25
+  - first:
+      213: 6678370593919515353
+    second: career_26
+  - first:
+      213: -9015321497894171476
+    second: career_27
+  - first:
+      213: -8089609973560646660
+    second: career_28
+  - first:
+      213: 7314564912573950461
+    second: career_29
+  - first:
+      213: 6135266932760906794
+    second: career_30
+  - first:
+      213: 3264102390345470901
+    second: career_31
+  - first:
+      213: -145484059153585845
+    second: career_32
+  - first:
+      213: 8908558527868798242
+    second: career_33
+  - first:
+      213: -6585613376934692945
+    second: career_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: career_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 491
+        width: 661
+        height: 736
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc8845465ac67850800000000000000
+      internalID: 6374504794467896517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1175
+        width: 28
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85de2c5cfc0797b70800000000000000
+      internalID: 8897266576525552984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_2
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1203
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5eb71b59eb5b4d0800000000000000
+      internalID: -3119377616747108879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_3
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1209
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c654721f46fc4f80800000000000000
+      internalID: -8120845208583383353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_4
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1219
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca704d4a05479220800000000000000
+      internalID: 2492536829320919748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_5
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1194
+        width: 48
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95471f2c21723610800000000000000
+      internalID: 1599465252252501405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_6
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1173
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09d2bc7ef8e5ab20800000000000000
+      internalID: 3145176094499592460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_7
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 592
+        width: 566
+        height: 616
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58fdf963dc7792f0800000000000000
+      internalID: -966166347589486499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_8
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 939
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce458e6cc3996ec80800000000000000
+      internalID: -8293773177441987348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_9
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 907
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef35798795d8c0c0800000000000000
+      internalID: -4555156176262316063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_10
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 802
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc0633b5afd06e20800000000000000
+      internalID: 3341916826278169785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_11
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 741
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61f1ce0f778c3180800000000000000
+      internalID: -9134276964436020885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_12
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 744
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a4bf5c8919fa1f0800000000000000
+      internalID: -1031445704301917614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_13
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 712
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b560c67e2154e7d0800000000000000
+      internalID: -2890095800862349895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_14
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 726
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee022f952597b920800000000000000
+      internalID: 3006035265109233389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_15
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 728
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7963407a9f3bd9a60800000000000000
+      internalID: 7682494424194234007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_16
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 710
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648e84dc9ae8bfa40800000000000000
+      internalID: 5403069037905766470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_17
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 551
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9302a754dfc71e80800000000000000
+      internalID: -8207863284949187682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_18
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 617
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b37658eb39428a0800000000000000
+      internalID: -6330772729684870342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_19
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 614
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b595d3dd6c3c6b0800000000000000
+      internalID: -5277155684828751068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_20
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 624
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d4e8ecd31da05b0800000000000000
+      internalID: -5401274739688846007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_21
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 612
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4054ec02412b4b0800000000000000
+      internalID: -5426252469895887666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_22
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 29
+        width: 570
+        height: 568
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8571b05ab545e420800000000000000
+      internalID: 2658607821552186763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_23
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 570
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0f3dda6fd5161d0800000000000000
+      internalID: -3359300532981993243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_24
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 594
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05e91c107d414c60800000000000000
+      internalID: 7800601173485544715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_25
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 29
+        width: 510
+        height: 564
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718d26ab4b8bd9b60800000000000000
+      internalID: 7754557219762526231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_26
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 533
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dabcf0fba65eac50800000000000000
+      internalID: 6678370593919515353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_27
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 476
+        width: 37
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac4316ecd423e280800000000000000
+      internalID: -9015321497894171476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_28
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 457
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3e572f69eebbf80800000000000000
+      internalID: -8089609973560646660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_29
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 345
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9a184a80e828560800000000000000
+      internalID: 7314564912573950461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_30
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 248
+        width: 45
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c0a61f4c8d42550800000000000000
+      internalID: 6135266932760906794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_31
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 320
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b39b0f74db6c4d20800000000000000
+      internalID: 3264102390345470901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_32
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b492badd4032bfdf0800000000000000
+      internalID: -145484059153585845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_33
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 144
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225856218ce81ab70800000000000000
+      internalID: 8908558527868798242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: career_34
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 71
+        width: 33
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa73fb796833b94a0800000000000000
+      internalID: -6585613376934692945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      career_0: 6374504794467896517
+      career_1: 8897266576525552984
+      career_10: 3341916826278169785
+      career_11: -9134276964436020885
+      career_12: -1031445704301917614
+      career_13: -2890095800862349895
+      career_14: 3006035265109233389
+      career_15: 7682494424194234007
+      career_16: 5403069037905766470
+      career_17: -8207863284949187682
+      career_18: -6330772729684870342
+      career_19: -5277155684828751068
+      career_2: -3119377616747108879
+      career_20: -5401274739688846007
+      career_21: -5426252469895887666
+      career_22: 2658607821552186763
+      career_23: -3359300532981993243
+      career_24: 7800601173485544715
+      career_25: 7754557219762526231
+      career_26: 6678370593919515353
+      career_27: -9015321497894171476
+      career_28: -8089609973560646660
+      career_29: 7314564912573950461
+      career_3: -8120845208583383353
+      career_30: 6135266932760906794
+      career_31: 3264102390345470901
+      career_32: -145484059153585845
+      career_33: 8908558527868798242
+      career_34: -6585613376934692945
+      career_4: 2492536829320919748
+      career_5: 1599465252252501405
+      career_6: 3145176094499592460
+      career_7: -966166347589486499
+      career_8: -8293773177441987348
+      career_9: -4555156176262316063
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

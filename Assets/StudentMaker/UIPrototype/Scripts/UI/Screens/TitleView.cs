@@ -10,31 +10,28 @@ namespace StudentMaker.UI
 {
     public class TitleView : ScreenView
     {
-        public override string Heading => "타이틀";
+        public override string Heading => "대학생 키우기";
         public override string NavLockReason => "타이틀에서는 진행 메뉴가 잠겨 있습니다.";
         public override bool HideStats => true;
 
         public override void BuildBody()
         {
-            Para("대학생 키우기", 56, UIKit.TitleC, true);
-            Para("한 주의 선택이 4년의 대학생활을 만든다.", UIKit.BodySize, UIKit.Muted);
-            Gap(16);
-            var col = UIKit.Rect("Menu", body);
-            UIKit.VStack(col, 12);
-            var c = col.GetComponent<VerticalLayoutGroup>(); c.childForceExpandWidth = false; c.childControlWidth = true;
-            Btn(col, "새 게임", () => Flow.Show(ScreenId.Admission));
-            var cont = Btn(col, "이어하기", () => Flow.ResumeRun());
-            cont.interactable = Store.HasRun;
-            if (!Store.HasRun) UIKit.Text(col, Store.Root.completed.Count > 0 ? "진행 중인 회차가 없습니다. 완료한 회차는 엔딩 도감에서 볼 수 있습니다." : "저장된 진행이 없어 이어하기를 사용할 수 없습니다.", UIKit.SubSize, UIKit.Muted);
-            Btn(col, "엔딩 도감", () => Flow.Show(ScreenId.Collection));
-            Btn(col, "설정", () => Flow.OpenSettings(UnityEngine.EventSystems.EventSystem.current?.currentSelectedGameObject?.GetComponent<Selectable>()));
-            Btn(col, "종료", () => Flow.modal.Confirm("게임 종료", "게임을 종료할까요? 진행 상황은 마지막 저장 시점까지 보관됩니다.", "종료", "취소", Quit));
+            Para("한 주의 선택이 대학생활을 만든다.", 28, UIKit.Muted);
+            var top = UIKit.Rect("TitlePrimary", body); UIKit.HStack(top, 12, 0, TextAnchor.MiddleLeft, true); UIKit.LE(top, 88, 88);
+            Btn(top, "새 게임", () => Flow.Show(ScreenId.Admission));
+            var cont = Btn(top, "이어하기", () => Flow.ResumeRun()); cont.interactable = Store.HasRun;
+            Btn(top, "엔딩 도감", () => Flow.Show(ScreenId.Collection));
+            var bottom = UIKit.Rect("TitleSecondary", body); UIKit.HStack(bottom, 12, 0, TextAnchor.MiddleLeft, true); UIKit.LE(bottom, 88, 88);
+            Btn(bottom, "설정", () => Flow.OpenSettings(UnityEngine.EventSystems.EventSystem.current?.currentSelectedGameObject?.GetComponent<Selectable>()));
+            Btn(bottom, "종료", () => Flow.modal.Confirm("게임 종료", "게임을 종료할까요?", "종료", "취소", Quit));
+            if (!Store.HasRun) UIKit.Text(body, "새 게임을 눌러 캠퍼스 생활을 시작하세요.", 24, UIKit.Muted);
+
         }
 
         Button Btn(Transform p, string label, UnityEngine.Events.UnityAction a)
         {
             var b = UIKit.ActionButton(p, label, () => Flow.Guard(a), label == "새 게임" || (label == "이어하기" && Store.HasRun));
-            UIKit.LE(b, 64, 64, 420, 420);
+            UIKit.LE(b, 88, 88, 120, -1, 1);
             return b;
         }
 

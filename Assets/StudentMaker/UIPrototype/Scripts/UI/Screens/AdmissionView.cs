@@ -16,6 +16,8 @@ namespace StudentMaker.UI
 
         const string DefaultName = "대학생";
         string nameValue = DefaultName, majorValue = Rules.GameMajor, nameError;
+        CharacterGender gender = CharacterGender.Male;
+        public override CharacterGender? GenderPreview => gender;
         Goal goal = Goal.Balance;
         GameMode mode = GameMode.Standard;
         TMP_InputField nameField;
@@ -25,8 +27,17 @@ namespace StudentMaker.UI
         {
             UIKit.Label(body, "이름 (1~12자)");
             nameField = UIKit.Input(body, "NameField", nameValue, "이름을 입력하세요", 12);
-            nameField.onValueChanged.AddListener(v => { nameValue = v; if (nameError != null) { nameError = null; errorText.text = ""; } });
+            nameField.onValueChanged.AddListener(v => { nameValue = v; if (nameError != null) { nameError = null; errorText.text = ""; errorText.gameObject.SetActive(false); } });
             errorText = UIKit.Text(body, nameError ?? "", UIKit.SubSize, UIKit.Bad, false, TextAlignmentOptions.TopLeft, "NameError");
+            errorText.gameObject.SetActive(!string.IsNullOrEmpty(nameError));
+            UIKit.Label(body, "캐릭터 성별");
+            var gg = UIKit.Rect("GenderGroup", body); UIKit.HStack(gg, 12, 0, TextAnchor.MiddleLeft, true); UIKit.LE(gg, 96, 96);
+            var gt = gg.gameObject.AddComponent<ToggleGroup>(); gt.allowSwitchOff = false;
+            foreach (CharacterGender value in Enum.GetValues(typeof(CharacterGender)))
+            {
+                var selected = value;
+                UIKit.ChoiceRow(gg, gt, "gender_" + value, value == CharacterGender.Female ? "여자 대학생" : "남자 대학생", null, gender == value, on => { if (on) { gender = selected; RefreshSide(); } });
+            }
             UIKit.Label(body, "전공");
             var major = UIKit.Input(body, "MajorField", majorValue, "전공 (기본 게임공학)", 20);
             major.onValueChanged.AddListener(v => { majorValue = v; RefreshSide(); });
@@ -65,12 +76,13 @@ namespace StudentMaker.UI
             {
                 nameError = "이름은 12자 이하로 입력하세요.";
                 errorText.text = nameError;
+                errorText.gameObject.SetActive(true);
                 nameField.Select();
                 return;
             }
             void Create()
             {
-                Flow.Handle(Store.NewRun(n, majorValue, goal, mode), Create, () =>
+                Flow.Handle(Store.NewRun(n, majorValue, goal, mode, gender), Create, () =>
                 {
                     nameValue = DefaultName; majorValue = Rules.GameMajor; nameError = null;
                     Flow.ClearBack();
@@ -84,6 +96,9 @@ namespace StudentMaker.UI
 
         public override void BuildContext()
         {
+            CtxHeading("선택한 캐릭터");
+            CtxLine(gender == CharacterGender.Female ? "여자 대학생" : "남자 대학생");
+            CtxGap();
             CtxHeading("입학 조건");
             CtxLine($"초기 자금 {Rules.Won(Rules.StartMoney)}");
             CtxLine($"체력 {Rules.StartHp} · 스트레스 {Rules.StartStress} · 학점 {Rules.Gpa(Rules.StartGpa10)}");

@@ -52,12 +52,12 @@ namespace StudentMaker.UI
             int maxTerm = src.Max(h => h.term);
             for (int t = 1; t <= maxTerm; t++) terms.Add(Rules.TermLabel(t));
             var dd = UIKit.Dropdown(filters, "TermFilter", terms, termFilter, v => { termFilter = v; expanded = -1; Rebuild(); });
-            UIKit.LE(dd, 56, 56, 220, 240);
+            UIKit.LE(dd, 84, 84, 220, 240);
             foreach (var f in ActFilters)
             {
                 var cap = f;
                 var b = UIKit.ActionButton(filters, f, () => { actFilter = cap; expanded = -1; Rebuild(); }, actFilter == f, true, "Tab_" + f);
-                UIKit.LE(b, 56, 56, 90, -1);
+                UIKit.LE(b, 84, 84, 90, -1);
             }
             var list = src.Where(Match).OrderBy(h => h.seq).ToList();
             if (list.Count == 0) { UIKit.EmptyState(body, "조건에 맞는 기록이 없습니다.", "필터 초기화", () => { termFilter = 0; actFilter = "전체"; Rebuild(); }); return; }

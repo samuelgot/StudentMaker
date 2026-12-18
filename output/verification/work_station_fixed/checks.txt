@@ -1,0 +1,44 @@
+PASS Male corrected work master loaded
+PASS Male entire single pose used
+PASS Male separate brewing effects active in result
+PASS Male effects never intercept input
+PASS Male sample 0 same immutable station sprite
+PASS Male sample 0 no station translation or resize
+PASS Male sample 1 same immutable station sprite
+PASS Male sample 1 no station translation or resize
+PASS Male sample 2 same immutable station sprite
+PASS Male sample 2 no station translation or resize
+PASS Male sample 3 same immutable station sprite
+PASS Male sample 3 no station translation or resize
+PASS Male sample 4 same immutable station sprite
+PASS Male sample 4 no station translation or resize
+PASS Male sample 5 same immutable station sprite
+PASS Male sample 5 no station translation or resize
+PASS Male sample 6 same immutable station sprite
+PASS Male sample 6 no station translation or resize
+PASS Male sample 7 same immutable station sprite
+PASS Male sample 7 no station translation or resize
+PASS Male brewing effects actually animate
+PASS Male selection shows stationary pose without effects
+PASS Female corrected work master loaded
+PASS Female entire single pose used
+PASS Female separate brewing effects active in result
+PASS Female effects never intercept input
+PASS Female sample 0 same immutable station sprite
+PASS Female sample 0 no station translation or resize
+PASS Female sample 1 same immutable station sprite
+PASS Female sample 1 no station translation or resize
+PASS Female sample 2 same immutable station sprite
+PASS Female sample 2 no station translation or resize
+PASS Female sample 3 same immutable station sprite
+PASS Female sample 3 no station translation or resize
+PASS Female sample 4 same immutable station sprite
+PASS Female sample 4 no station translation or resize
+PASS Female sample 5 same immutable station sprite
+PASS Female sample 5 no station translation or resize
+PASS Female sample 6 same immutable station sprite
+PASS Female sample 6 no station translation or resize
+PASS Female sample 7 same immutable station sprite
+PASS Female sample 7 no station translation or resize
+PASS Female brewing effects actually animate
+PASS Female selection shows stationary pose without effects

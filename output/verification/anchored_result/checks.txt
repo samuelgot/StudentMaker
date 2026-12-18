@@ -1,0 +1,98 @@
+PASS idle uses anchored female motion
+PASS idle loads corrected atlas
+PASS idle frame 0 no whole-body translation/scale
+PASS idle frame 0 body/feet/furniture remain identical
+PASS idle frame 1 no whole-body translation/scale
+PASS idle frame 1 body/feet/furniture remain identical
+PASS idle frame 2 no whole-body translation/scale
+PASS idle frame 2 body/feet/furniture remain identical
+PASS idle frame 3 no whole-body translation/scale
+PASS idle frame 3 body/feet/furniture remain identical
+PASS idle animation excludes feet and ground
+PASS study uses anchored female motion
+PASS study loads corrected atlas
+PASS study frame 0 no whole-body translation/scale
+PASS study frame 0 body/feet/furniture remain identical
+PASS study frame 1 no whole-body translation/scale
+PASS study frame 1 body/feet/furniture remain identical
+PASS study frame 2 no whole-body translation/scale
+PASS study frame 2 body/feet/furniture remain identical
+PASS study frame 3 no whole-body translation/scale
+PASS study frame 3 body/feet/furniture remain identical
+PASS study animation excludes feet and ground
+PASS work uses anchored female motion
+PASS work loads corrected atlas
+PASS work frame 0 no whole-body translation/scale
+PASS work frame 0 body/feet/furniture remain identical
+PASS work frame 1 no whole-body translation/scale
+PASS work frame 1 body/feet/furniture remain identical
+PASS work frame 2 no whole-body translation/scale
+PASS work frame 2 body/feet/furniture remain identical
+PASS work frame 3 no whole-body translation/scale
+PASS work frame 3 body/feet/furniture remain identical
+PASS work animation excludes feet and ground
+PASS rest uses anchored female motion
+PASS rest loads corrected atlas
+PASS rest frame 0 no whole-body translation/scale
+PASS rest frame 0 body/feet/furniture remain identical
+PASS rest frame 1 no whole-body translation/scale
+PASS rest frame 1 body/feet/furniture remain identical
+PASS rest frame 2 no whole-body translation/scale
+PASS rest frame 2 body/feet/furniture remain identical
+PASS rest frame 3 no whole-body translation/scale
+PASS rest frame 3 body/feet/furniture remain identical
+PASS rest animation excludes feet and ground
+PASS career uses anchored female motion
+PASS career loads corrected atlas
+PASS career frame 0 no whole-body translation/scale
+PASS career frame 0 body/feet/furniture remain identical
+PASS career frame 1 no whole-body translation/scale
+PASS career frame 1 body/feet/furniture remain identical
+PASS career frame 2 no whole-body translation/scale
+PASS career frame 2 body/feet/furniture remain identical
+PASS career frame 3 no whole-body translation/scale
+PASS career frame 3 body/feet/furniture remain identical
+PASS career animation excludes feet and ground
+PASS class uses anchored female motion
+PASS class loads corrected atlas
+PASS class frame 0 no whole-body translation/scale
+PASS class frame 0 body/feet/furniture remain identical
+PASS class frame 1 no whole-body translation/scale
+PASS class frame 1 body/feet/furniture remain identical
+PASS class frame 2 no whole-body translation/scale
+PASS class frame 2 body/feet/furniture remain identical
+PASS class frame 3 no whole-body translation/scale
+PASS class frame 3 body/feet/furniture remain identical
+PASS class animation excludes feet and ground
+PASS assignment uses anchored female motion
+PASS assignment loads corrected atlas
+PASS assignment frame 0 no whole-body translation/scale
+PASS assignment frame 0 body/feet/furniture remain identical
+PASS assignment frame 1 no whole-body translation/scale
+PASS assignment frame 1 body/feet/furniture remain identical
+PASS assignment frame 2 no whole-body translation/scale
+PASS assignment frame 2 body/feet/furniture remain identical
+PASS assignment frame 3 no whole-body translation/scale
+PASS assignment frame 3 body/feet/furniture remain identical
+PASS assignment animation excludes feet and ground
+PASS Male original sheet and playback preserved
+PASS Study result central panel fully transparent
+PASS Study correct result environment
+PASS Study central action actor
+PASS Study central actor does not block input
+PASS Study next choice restores white panel
+PASS Work result central panel fully transparent
+PASS Work correct result environment
+PASS Work central action actor
+PASS Work central actor does not block input
+PASS Work next choice restores white panel
+PASS Rest result central panel fully transparent
+PASS Rest correct result environment
+PASS Rest central action actor
+PASS Rest central actor does not block input
+PASS Rest next choice restores white panel
+PASS Career result central panel fully transparent
+PASS Career correct result environment
+PASS Career central action actor
+PASS Career central actor does not block input
+PASS Career next choice restores white panel

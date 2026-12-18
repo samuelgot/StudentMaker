@@ -1,0 +1,6 @@
+Character=female:study
+Texture=study
+WholeFrame=True
+LegacyStitcher=False
+Animated=False
+SavedGender=Female
