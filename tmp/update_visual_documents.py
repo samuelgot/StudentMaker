@@ -1,6 +1,6 @@
 from pathlib import Path
 
-root=Path('C:/GitHub/StudentMaker');docs=root/'docs'
+root=Path('C:/[C]GitHub/StudentMaker');docs=root/'docs'
 asset=docs/'에셋_리소스_관리.md'
 s=asset.read_text(encoding='utf-8')
 overview='''## 실제 적용을 먼저 보기

@@ -2,7 +2,7 @@ from pathlib import Path
 from PIL import Image
 import json
 
-root=Path('C:/GitHub/StudentMaker')
+root=Path('C:/[C]GitHub/StudentMaker')
 base=root/'Assets/StudentMaker/UIPrototype'
 docs=root/'docs'
 asset_path=docs/'에셋_리소스_관리.md'

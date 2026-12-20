@@ -1,7 +1,7 @@
 from pathlib import Path
 import json
 from PIL import Image, ImageChops
-root=Path('C:/GitHub/StudentMaker')
+root=Path('C:/[C]GitHub/StudentMaker')
 docs=root/'docs'
 manifest=docs/'asset_generation_prompts.json'
 data=json.loads(manifest.read_text(encoding='utf-8-sig'))

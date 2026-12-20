@@ -23,7 +23,7 @@ spec=[
 assets={k:shot(k,t) for k,t in spec}
 assets['work24_verify']=shot('work24_verify','고용24 출처와 시연용 기한 검증')
 for key in ['study','work','rest','career','idle_backpack']:
- p=Path('C:/GitHub/StudentMaker/Assets/StudentMaker/UIPrototype/Resources/ActivitySheets')/(key+'.png')
+ p=Path('C:/[C]GitHub/StudentMaker/Assets/StudentMaker/UIPrototype/Resources/ActivitySheets')/(key+'.png')
  im=Image.open(p).convert('RGBA');im=im.crop((0,0,im.width//2,im.height//2));bbox=im.getbbox()
  if bbox: im=im.crop(bbox)
  im.save(root/f'sprite_{key}.png');assets['sprite_'+key]=str(root/f'sprite_{key}.png')

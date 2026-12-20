@@ -2,7 +2,7 @@ import zipfile,xml.etree.ElementTree as E,json
 from pathlib import Path
 from PIL import Image,ImageOps,ImageDraw
 root=Path(__file__).parent
-z=zipfile.ZipFile('C:/GitHub/StudentMaker_Expo_v2.pptx')
+z=zipfile.ZipFile('C:/[C]GitHub/StudentMaker_Expo_v2.pptx')
 ns={'a':'http://schemas.openxmlformats.org/drawingml/2006/main','p':'http://schemas.openxmlformats.org/presentationml/2006/main','r':'http://schemas.openxmlformats.org/officeDocument/2006/relationships'}
 items=[]
 for i in range(1,9):

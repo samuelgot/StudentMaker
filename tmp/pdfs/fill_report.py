@@ -7,7 +7,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.utils import ImageReader
 from pypdf import PdfReader,PdfWriter
 from PIL import Image
-ROOT=Path('C:/GitHub/StudentMaker')
+ROOT=Path('C:/[C]GitHub/StudentMaker')
 SOURCE=Path('C:/Users/USER/Downloads/[붙임5] 블랜디드매시업프로젝트 과제 지원 활동보고서(양식).pdf')
 OUT=ROOT/'output/pdf/CampusForge_과제지원_활동보고서_작성본.pdf'
 pdfmetrics.registerFont(TTFont('Malgun','C:/Windows/Fonts/malgun.ttf'))

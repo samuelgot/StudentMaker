@@ -1,7 +1,7 @@
 from pathlib import Path
 from PIL import Image
 import json, hashlib
-root=Path('C:/GitHub/StudentMaker'); base=root/'Assets/StudentMaker/UIPrototype'
+root=Path('C:/[C]GitHub/StudentMaker'); base=root/'Assets/StudentMaker/UIPrototype'
 generation=json.loads((root/'tmp/female_rig_generation.json').read_text(encoding='utf-8'))
 manifest=root/'docs/asset_generation_prompts.json'
 data=json.loads(manifest.read_text(encoding='utf-8-sig'))

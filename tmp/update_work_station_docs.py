@@ -1,7 +1,7 @@
 from pathlib import Path
 from PIL import Image,ImageChops
 import json,hashlib
-root=Path('C:/GitHub/StudentMaker');base=root/'Assets/StudentMaker/UIPrototype'
+root=Path('C:/[C]GitHub/StudentMaker');base=root/'Assets/StudentMaker/UIPrototype'
 prompts=json.loads((root/'tmp/work_station_prompts.json').read_text(encoding='utf-8'))
 path=root/'docs/asset_generation_prompts.json';data=json.loads(path.read_text(encoding='utf-8'))
 entry={'tool':'built-in image_gen','transparent_background':True,'rendering':'immutable complete station pose plus independent steam/coffee effects; four effect steps, no pose frame switching','steam':{'asset':'Resources/ActivitySheets/WorkStations/steam.png','prompt':prompts['steamPrompt']},'characters':[]}

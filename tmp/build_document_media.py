@@ -2,7 +2,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 import json, shutil
 
-root=Path('C:/GitHub/StudentMaker')
+root=Path('C:/[C]GitHub/StudentMaker')
 source=root/'output/documentation_capture/current'
 dest=root/'docs/media'
 dest.mkdir(parents=True,exist_ok=True)

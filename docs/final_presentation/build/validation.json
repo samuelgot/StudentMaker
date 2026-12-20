@@ -173,7 +173,7 @@
     "--cover-role",
     "preserve",
     "--cover-exhibit-source",
-    "C:\\GitHub\\StudentMaker\\docs\\presentation_refresh\\output\\StudentMaker_Expo_v3.pptx",
+    "C:\\[C]GitHub\\StudentMaker\\docs\\presentation_refresh\\output\\StudentMaker_Expo_v3.pptx",
     "--expected-slide-count",
     "16",
     "--require-semantic-heading-punctuation",
