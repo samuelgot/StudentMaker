@@ -153,16 +153,30 @@ namespace StudentMaker.UI
             Apply(flow);
         }
 
-        public static void Apply(GameFlow flow)
+        static RectTransform layoutRoot;
+        static Rect lastSafe;
+        static Vector2Int lastScreen;
+        static Vector2 lastSize;
+
+        public static void Apply(GameFlow flow, bool force = true)
         {
             if (!safeRoot) return;
             var safe = Screen.safeArea;
 #if UNITY_EDITOR
             if (PreviewSafeArea.HasValue) safe = PreviewSafeArea.Value;
 #endif
-            safeRoot.anchorMin = new Vector2(safe.xMin/Screen.width, safe.yMin/Screen.height);
-            safeRoot.anchorMax = new Vector2(safe.xMax/Screen.width, safe.yMax/Screen.height);
+            var screen = new Vector2Int(Screen.width, Screen.height);
+            if (screen.x <= 0 || screen.y <= 0) return;
+            // CanvasScaler can resize the canvas a frame after the display changes.
+            if (!force && layoutRoot == safeRoot && lastScreen == screen &&
+                lastSafe.Equals(safe) && lastSize.Equals(safeRoot.rect.size)) return;
+            layoutRoot = safeRoot;
+            lastScreen = screen;
+            lastSafe = safe;
+            safeRoot.anchorMin = new Vector2(safe.xMin/screen.x, safe.yMin/screen.y);
+            safeRoot.anchorMax = new Vector2(safe.xMax/screen.x, safe.yMax/screen.y);
             safeRoot.offsetMin = safeRoot.offsetMax = Vector2.zero;
+            lastSize = safeRoot.rect.size;
             Anchor(flow.headerRect, new Vector2(0,1), Vector2.one, new Vector2(16,-112), new Vector2(-292,-12));
             Anchor(rightHeader, new Vector2(1,1), Vector2.one, new Vector2(-276,-112), new Vector2(-16,-12));
             Anchor(flow.navRect, Vector2.zero, new Vector2(1,0), new Vector2(16,12), new Vector2(-16,124));

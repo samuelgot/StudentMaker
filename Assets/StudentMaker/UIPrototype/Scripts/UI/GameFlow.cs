@@ -73,6 +73,17 @@ namespace StudentMaker.UI
             UIKit.Scale = store.Settings.fontScalePercent / 100f;
 
             MobileShellBuilder.Build(this);   // Rebuild legacy serialized shells into the touch layout.
+            // The generated camera only clears the background behind the overlay UI.
+            var background = Camera.main;
+            if (background && background.gameObject.scene == gameObject.scene &&
+                background.orthographic && background.clearFlags == CameraClearFlags.SolidColor &&
+                !background.targetTexture && canvas.renderMode == RenderMode.ScreenSpaceOverlay)
+            {
+                background.cullingMask = 0;
+                background.useOcclusionCulling = false;
+                background.allowHDR = false;
+                background.allowMSAA = false;
+            }
             RefreshViewList();
             activityBackdrop = ActivityBackdrop.Install(this);
 
@@ -350,7 +361,7 @@ namespace StudentMaker.UI
 
         void ApplyResponsive(bool force)
         {
-            MobileShellBuilder.Apply(this);
+            MobileShellBuilder.Apply(this, force);
         }
 
         public void OpenInfo()
@@ -384,9 +395,8 @@ namespace StudentMaker.UI
         void Update()
         {
             ApplyResponsive(false);
-            KeepSelectedVisible();
             var kb = Keyboard.current;
-            if (kb == null) return;
+            if (kb == null) { KeepSelectedVisible(); return; }
             if (kb.escapeKey.wasPressedThisFrame) Back();
             else if (kb.tabKey.wasPressedThisFrame) MoveFocus(kb.shiftKey.isPressed ? -1 : 1);
             else if ((kb.upArrowKey.wasPressedThisFrame || kb.downArrowKey.wasPressedThisFrame) && EventSystem.current && EventSystem.current.currentSelectedGameObject == null)

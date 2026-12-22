@@ -41,6 +41,7 @@ namespace StudentMaker.UI
         static int cacheGeneration;
         int frameGeneration = -1;
         string current;
+        bool currentFemale;
         public CharacterGender? PreviewGender { get; set; }
         string activity;
         Sprite[] frames;
@@ -80,13 +81,18 @@ namespace StudentMaker.UI
         public void Show(string key)
         {
             if (image == null) return;
+            var gender = PreviewGender;
+            if (!gender.HasValue)
+            {
+                var store = GameFlow.Instance ? GameFlow.Instance.Store : FindAnyObjectByType<RunStore>();
+                gender = store != null && store.Run != null ? store.Run.gender : CharacterGender.Male;
+            }
+            bool female = gender == CharacterGender.Female;
+            if (activity == key && female == currentFemale && frameGeneration == cacheGeneration && FramesAlive(frames)) return;
             activity = key;
-            var store = GameFlow.Instance ? GameFlow.Instance.Store : FindAnyObjectByType<RunStore>();
-            var female = (PreviewGender ?? (store != null && store.Run != null ? store.Run.gender : CharacterGender.Male)) == CharacterGender.Female;
-            key = (female ? "female:" : "") + key;
-            if (key == current && frameGeneration == cacheGeneration && FramesAlive(frames)) return;
-            current = key;
-            frames = LoadFrames(key);
+            currentFemale = female;
+            current = female ? "female:" + key : key ?? "";
+            frames = LoadFrames(current);
             frameGeneration = cacheGeneration;
             index = 0;
             timer = 0f;
@@ -115,7 +121,7 @@ namespace StudentMaker.UI
         void LateUpdate()
         {
             if (!image || current == null) return;
-            if (frameGeneration != cacheGeneration || !FramesAlive(frames)) { Show(activity ?? ActivityKey.Idle); return; }
+            if (activity == null || frameGeneration != cacheGeneration) Show(activity ?? ActivityKey.Idle);
             brewing?.RefreshLayout();
         }
 
@@ -132,7 +138,7 @@ namespace StudentMaker.UI
             var rect = image.rectTransform;
             var origin = rect.anchoredPosition - appliedOffset;
             appliedOffset = Vector2.zero;
-            if (current.StartsWith("female:") && activity != ActivityKey.Work)
+            if (currentFemale && activity != ActivityKey.Work)
             {
                 if (registration == null)
                 {
@@ -150,7 +156,7 @@ namespace StudentMaker.UI
             }
             rect.anchoredPosition = origin + appliedOffset;
             if (activity == ActivityKey.Work && brewing == null) brewing = new WorkBrewingEffect(image);
-            brewing?.Show(activity == ActivityKey.Work && animated, index, current.StartsWith("female:"));
+            brewing?.Show(activity == ActivityKey.Work && animated, index, currentFemale);
         }
 
         static Sprite[] LoadFrames(string key)

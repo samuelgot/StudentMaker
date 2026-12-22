@@ -13,6 +13,9 @@ namespace StudentMaker.UI
         Sprite puff;
         bool female;
         int frame;
+        Rect lastArea;
+        Vector2 lastCell;
+        bool layoutDirty = true;
         static readonly float[] opacity={.15f,.8f,.55f,.25f};
         public WorkBrewingEffect(Image image)
         {
@@ -33,7 +36,9 @@ namespace StudentMaker.UI
         public void Show(bool active,int index,bool isFemale)
         {
             if(!root) return;
-            root.gameObject.SetActive(active);frame=index;female=isFemale;
+            if(root.gameObject.activeSelf != active) root.gameObject.SetActive(active);
+            frame=index;female=isFemale;
+            layoutDirty=true;
             if(!active) return;
             if(!puff || !puff.texture)
             {
@@ -47,6 +52,10 @@ namespace StudentMaker.UI
             if(!root || !root.gameObject.activeSelf || !host || !host.sprite) return;
             var cell=host.sprite.rect.size;
             var area=host.rectTransform.rect;
+            if(!layoutDirty && lastArea.Equals(area) && lastCell.Equals(cell)) return;
+            layoutDirty=false;
+            lastArea=area;
+            lastCell=cell;
             float fit=Mathf.Min(area.width/cell.x,area.height/cell.y);
             root.sizeDelta=cell*fit;root.anchoredPosition=area.center;
             var size=root.sizeDelta;
