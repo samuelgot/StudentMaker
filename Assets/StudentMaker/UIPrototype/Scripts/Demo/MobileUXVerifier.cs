@@ -58,10 +58,10 @@ namespace StudentMaker.UI
         IEnumerator Run()
         {
             status="running"; FreshRun();
-            Check(UIKit.Font.name=="CampusPixelKorean","Generated Korean pixel font selected");
-            Check(UIKit.Font.material.shader.name=="TextMeshPro/Bitmap","Bitmap text material selected");
+            Check(UIKit.Font.name=="CampusMobile","Generated Korean pixel font selected");
+            Check(UIKit.Font.material.shader.name.Contains("Distance Field"),"Distance field text material selected");
             Check(FontService.MissingGlyphs(UIKit.Font)=="","Korean, numbers and UI symbols covered");
-            Check(UIKit.Font.atlasTextures.All(t=>t.filterMode==FilterMode.Point),"Pixel font atlases use Point filtering");
+            Check(UIKit.Font.atlasTextures.All(t=>t.filterMode==FilterMode.Bilinear),"Pixel font atlases use bilinear filtering");
             Check(UIKit.Font.fontWeightTable[7].regularTypeface!=null,"Real bold pixel typeface connected");
             int previewWeek=0;
             foreach(var size in new[]{new Vector2Int(844,390),new Vector2Int(1280,720),new Vector2Int(1920,900)})

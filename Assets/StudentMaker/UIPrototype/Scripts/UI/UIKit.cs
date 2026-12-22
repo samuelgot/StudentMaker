@@ -14,9 +14,9 @@ namespace StudentMaker.UI
         public static readonly Color Panel = Hex("#FFF4DC");
         public static readonly Color TitleC = Hex("#233B3E");
         public static readonly Color BodyC = Hex("#273B3B");
-        public static readonly Color Selected = Hex("#34766C");
+        public static readonly Color Selected = Hex("#286457");
         public static readonly Color BorderC = Hex("#768B80");
-        public static readonly Color Muted = Hex("#5E6B7A");
+        public static readonly Color Muted = Hex("#445665");
         public static readonly Color Good = Hex("#1F7A4D");
         public static readonly Color Bad = Hex("#B3261E");
         public static readonly Color SoftBlue = Hex("#E0ECD6");
@@ -114,9 +114,11 @@ namespace StudentMaker.UI
             t.raycastTarget = false;
             var tag = rt.gameObject.AddComponent<FontTag>();
             tag.baseSize = size;
-            t.fontSize = size * Scale;
+            t.fontSize = MobileSize(size);
             return t;
         }
+
+        static float MobileSize(float size) => Mathf.Max(24f, size) * Scale;
 
         public static void ApplyFontAndScale(Transform root)
         {
@@ -125,7 +127,7 @@ namespace StudentMaker.UI
                 if (Font && t.font != Font) t.font = Font;
                 var tag = t.GetComponent<FontTag>();
                 if (tag == null) { tag = t.gameObject.AddComponent<FontTag>(); tag.baseSize = t.fontSize; }
-                t.fontSize = tag.baseSize * Scale;
+                t.fontSize = MobileSize(tag.baseSize);
             }
         }
 
@@ -149,7 +151,7 @@ namespace StudentMaker.UI
             cb.selectedColor = Color.Lerp(normal, Selected, 0.22f);
             cb.pressedColor = Color.Lerp(normal, Selected, 0.35f);
             cb.disabledColor = Disabled;
-            cb.colorMultiplier = 1; cb.fadeDuration = 0.05f;
+            cb.colorMultiplier = 1; cb.fadeDuration = 0f;
             s.colors = cb;
         }
 

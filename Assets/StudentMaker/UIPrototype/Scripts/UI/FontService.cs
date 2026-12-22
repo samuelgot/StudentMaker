@@ -15,7 +15,7 @@ namespace StudentMaker.UI
 
         public static TMP_FontAsset Resolve(TMP_FontAsset preferred)
         {
-            var pixel = Resources.Load<TMP_FontAsset>("PixelFonts/CampusPixelKorean");
+            var pixel = Resources.Load<TMP_FontAsset>("PixelFonts/CampusMobile");
             if (pixel) return pixel;
             if (preferred) return preferred;
             if (cached) return cached;

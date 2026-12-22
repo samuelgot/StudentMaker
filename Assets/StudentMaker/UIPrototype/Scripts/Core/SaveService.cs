@@ -16,6 +16,9 @@ namespace StudentMaker.Core
         public static string EditorFolderOverride;
         public static string Folder => string.IsNullOrEmpty(EditorFolderOverride)
             ? Path.Combine(Application.persistentDataPath, "StudentMakerUI") : EditorFolderOverride;
+#elif UNITY_STANDALONE_WIN
+        public static string Folder => GraduationCheck.Enabled
+            ? GraduationCheck.Profile : Path.Combine(Application.persistentDataPath, "StudentMakerUI");
 #else
         public static string Folder => Path.Combine(Application.persistentDataPath, "StudentMakerUI");
 #endif
